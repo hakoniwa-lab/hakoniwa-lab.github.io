@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>祖父の軍歴の調べ方｜兵籍簿・軍歴証明書の請求先（陸軍は県・海軍は厚生労働省）</title>
+<meta name="description" content="祖父や大おじが戦争でどこにいたかを、軍の記録を取り寄せて確かめる段取りを出します。陸軍は終戦当時の本籍地の都道府県、海軍は厚生労働省。請求できる親族の範囲（親等の早見）、軍歴証明書と兵籍簿の写しの違い、全国の担当課の一覧つき。無料・登録不要。">
+<link rel="canonical" href="https://hakoniwalab.com/mukashi/gunreki/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="軍歴の取り寄せ方 | HAKONIWA LAB">
+<meta property="og:description" content="祖父の軍歴は陸軍なら県、海軍なら厚生労働省へ。だれが請求できるか、どこに出すかを段取りにします。">
+<meta property="og:url" content="https://hakoniwalab.com/mukashi/gunreki/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 配置: 冒頭で「陸軍は本籍地の都道府県、海軍は厚生労働省」の分かれ道。その下で4つ選ぶと
+   請求できるか・出す先・段取り・出す書類が出る。親等の早見、証明書と写しのちがい、資料がないとき、全国の窓口、出典 */
+:root {
+  --bg: #f1f2ee;
+  --surface: #ffffff;
+  --ink: #1d211d;
+  --muted: #586058;
+  --line: #d6dbd3;
+  --accent: #2f5443;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2ece6;
+  --stamp: #8f3a2b;
+  --stamp-soft: #f6e3de;
+  --ok: #2c6a3f;
+  --ok-soft: #e1f0e4;
+  --font-head: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-body: "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif;
+  --radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141614; --surface: #1c1f1c; --ink: #e6e9e4; --muted: #a3aaa2; --line: #343a34;
+    --accent: #9cc9b1; --accent-ink: #0f1d16; --accent-soft: #223029;
+    --stamp: #f0917d; --stamp-soft: #3a221d; --ok: #8fd4a1; --ok-soft: #1d3324;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141614; --surface: #1c1f1c; --ink: #e6e9e4; --muted: #a3aaa2; --line: #343a34;
+  --accent: #9cc9b1; --accent-ink: #0f1d16; --accent-soft: #223029;
+  --stamp: #f0917d; --stamp-soft: #3a221d; --ok: #8fd4a1; --ok-soft: #1d3324;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.75; }
+.wrap {
+  max-width: 960px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px; display: grid; gap: 22px;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.8rem, 5.4vw, 2.5rem); line-height: 1.25; letter-spacing: 0.06em; }
+h2 { font-size: 1.22rem; }
+h3 { font-size: 1.02rem; }
+p { margin: 0; }
+a { color: var(--accent); }
+.head { display: grid; gap: 12px; }
+.lede { color: var(--muted); max-width: 46em; }
+.fork { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.fork > div { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 2px; }
+.fork .k { font-size: 13px; color: var(--muted); }
+.fork .v { font-family: var(--font-head); font-size: clamp(1.1rem, 3.8vw, 1.35rem); line-height: 1.4; }
+.fork .s { font-size: 13px; }
+@media (max-width: 520px) { .fork { grid-template-columns: minmax(0, 1fr); } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 14px; min-width: 0; }
+@media (max-width: 480px) { .card { padding: 16px; } }
+.cap { font-size: 13px; color: var(--muted); }
+.form { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 640px) { .form { grid-template-columns: minmax(0, 1fr); } }
+.field { display: grid; gap: 6px; align-content: start; min-width: 0; }
+.field .lab { font-size: 13px; font-weight: 700; }
+select { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; width: 100%; min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip, .btn {
+  appearance: none; font: inherit; font-size: 14px; cursor: pointer; color: var(--ink); line-height: 1.5;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px 13px;
+}
+.chip:hover, .btn:hover { border-color: var(--accent); color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chip:focus-visible, .btn:focus-visible, select:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn.sm { font-size: 12.5px; padding: 1px 10px; }
+.example { font-size: 12.5px; color: var(--muted); }
+
+/* 結果 */
+.result { display: grid; gap: 14px; }
+.verdict { display: grid; gap: 4px; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line); }
+.verdict.yes { background: var(--ok-soft); border-color: transparent; }
+.verdict.no { background: var(--stamp-soft); border-color: transparent; }
+.verdict .pill { justify-self: start; font-size: 12.5px; font-weight: 700; border-radius: 999px; padding: 1px 10px; }
+.verdict.yes .pill { background: var(--ok); color: var(--surface); }
+.verdict.no .pill { background: var(--stamp); color: var(--surface); }
+.verdict .path { font-size: 13px; color: var(--muted); }
+.dest { display: grid; gap: 6px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.dest .name { font-family: var(--font-head); font-size: 1.15rem; line-height: 1.45; }
+.dest dl { margin: 0; display: grid; grid-template-columns: 4.5em minmax(0, 1fr); gap: 2px 10px; font-size: 14.5px; }
+.dest dt { color: var(--muted); }
+.dest dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; min-width: 0; overflow-wrap: anywhere; }
+.tel { font-variant-numeric: tabular-nums; }
+ol.steps { margin: 0; padding-left: 1.5em; display: grid; gap: 10px; }
+ol.steps li b { display: block; }
+ol.steps li span { font-size: 14px; color: var(--muted); }
+ul.docs, ul.notes { margin: 0; padding-left: 1.2em; display: grid; gap: 5px; font-size: 14.5px; }
+.two { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 720px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.panel { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.panel h3 { padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.src { font-size: 12.5px; color: var(--muted); }
+.ask { border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; }
+
+/* 早見表・一覧 */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+td.n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+td .y { color: var(--ok); font-weight: 700; }
+td .x { color: var(--stamp); font-weight: 700; }
+tr.hit td { background: var(--accent-soft); }
+.mark { font-size: 11.5px; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 0 7px; white-space: nowrap; }
+.kinds { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 640px) { .kinds { grid-template-columns: minmax(0, 1fr); } }
+.kinds section { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; }
+.kinds .w { font-family: var(--font-head); font-size: 1.08rem; }
+.kinds p { font-size: 14px; }
+details summary { cursor: pointer; font-weight: 700; }
+.toast { font-size: 12.5px; color: var(--ok); min-height: 1.2em; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "祖父の軍歴はどこに請求しますか？", "acceptedAnswer": {"@type": "Answer", "text": "陸軍か海軍かで分かれます。陸軍だった人は終戦当時の本籍地の都道府県（旧陸軍の兵籍簿などを引き継いでいます）、海軍だった人は厚生労働省（旧海軍の履歴原表などを持っています）です。"}}, {"@type": "Question", "name": "孫やおい・めいでも請求できますか？", "acceptedAnswer": {"@type": "Answer", "text": "本人が亡くなっていれば、民法725条の「親族」が請求できる、という県がほとんどです。親族は6親等内の血族・配偶者・3親等内の姻族です。このページの親等の早見で、調べたい人とのつながりから確かめられます。"}}, {"@type": "Question", "name": "軍歴証明書と兵籍簿の写しはどう違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "軍歴証明書は、県が兵籍簿などを調べて入隊から除隊までを書面にまとめたもので、もとは恩給や年金の請求に使う書類です。兵籍簿などの写しは、残っている資料そのもののコピーで、家族の記録や慰霊のために知りたいときはこちら、と分けている府県があります。"}}, {"@type": "Question", "name": "陸軍か海軍か分からないときは？", "acceptedAnswer": {"@type": "Answer", "text": "このページでは、まず本籍地の県に聞くことを提案しています（公的な決まりではありません）。厚生労働省は、昭和20年当時に外地にいた陸軍部隊の留守名簿なども持っているので、県に資料がなかった陸軍の人も、厚生労働省に聞く価値があります。"}}, {"@type": "Question", "name": "資料が見つからないこともありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。県が持っているのは引き継いだ資料の一部です。宮城県は昭和26年の二日町大火で兵籍簿などを焼失しています。本籍地が分からないときは、まず戸籍をさかのぼります。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">昔を調べる道具</a> &raquo;
+    <span aria-current="page">軍歴の取り寄せ方</span>
+  </nav>
+
+  <header class="head">
+    <h1>軍歴の取り寄せ方</h1>
+    <p class="lede">祖父や大おじが戦争でどこにいたかは、軍の記録を役所から取り寄せて確かめられます。出す先は、陸軍か海軍かで分かれます。</p>
+    <div class="fork" aria-label="出す先の分かれ道">
+      <div><span class="k">陸軍だった人</span><span class="v">終戦当時の本籍地の都道府県</span><span class="s">都道府県が旧陸軍の兵籍簿などを引き継いでいます</span></div>
+      <div><span class="k">海軍だった人</span><span class="v">厚生労働省</span><span class="s">旧海軍の履歴原表などを持っています</span></div>
+    </div>
+  </header>
+
+  <section class="card" aria-labelledby="h-you">
+    <h2 id="h-you">あなたの場合の段取り</h2>
+    <p class="example" id="exampleNote">はじめは例として「広島県に本籍があった、亡くなった祖父（陸軍）」を表示しています。</p>
+    <div class="form">
+      <div class="field">
+        <span class="lab" id="lab-branch">調べたい人は</span>
+        <div class="chips" role="group" aria-labelledby="lab-branch" id="branch">
+          <button type="button" class="chip" data-v="army" aria-pressed="true">陸軍</button>
+          <button type="button" class="chip" data-v="navy" aria-pressed="false">海軍</button>
+          <button type="button" class="chip" data-v="unknown" aria-pressed="false">分からない</button>
+        </div>
+      </div>
+      <div class="field">
+        <span class="lab" id="lab-alive">調べたい人は今</span>
+        <div class="chips" role="group" aria-labelledby="lab-alive" id="alive">
+          <button type="button" class="chip" data-v="no" aria-pressed="true">亡くなっている</button>
+          <button type="button" class="chip" data-v="yes" aria-pressed="false">生きている</button>
+        </div>
+      </div>
+      <div class="field">
+        <label class="lab" for="pref">終戦（戦没）当時の本籍地</label>
+        <select id="pref"></select>
+      </div>
+      <div class="field">
+        <label class="lab" for="rel">調べたい人は、あなたの</label>
+        <select id="rel"></select>
+      </div>
+    </div>
+    <div class="result" id="result" aria-live="polite"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-kin">
+    <h2 id="h-kin">だれが請求できるか（親等の早見）</h2>
+    <p>本人が亡くなっていれば、民法725条の「親族」が請求できる、という県がほとんどです。親族は<b>6親等内の血族・配偶者・3親等内の姻族</b>です。親等は世代を数えます。横の親戚は、共通の祖先までさかのぼって下りた数です（民法726条）。</p>
+    <div class="scroll">
+      <table id="kinTable">
+        <thead><tr><th>調べたい人は、あなたの</th><th>つながり</th><th>親等</th><th>親族か</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <ul class="notes">
+      <li>姻族は結婚でつながった人です。離婚すると姻族ではなくなります。配偶者が亡くなったあと「姻族関係終了届」を出したときも同じです（民法728条）。</li>
+      <li>養子縁組をした日から、養子と養親の血族は血のつながった親族と同じ扱いです（民法727条）。</li>
+      <li>大阪府は、祖先の祭祀を主宰する人も「兵籍簿等の写し」を請求できるとしています。</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-kinds">
+    <h2 id="h-kinds">「軍歴証明書」と「資料の写し」</h2>
+    <div class="kinds">
+      <section>
+        <span class="w">軍歴証明書（軍歴確認書）</span>
+        <p>県が兵籍簿などを調べて、入隊から除隊までを書面にまとめたもの。もとは恩給や年金の請求に使う書類です。東京都は1部400円、広島県は1部800円、千葉県は1通100円と案内しています。</p>
+      </section>
+      <section>
+        <span class="w">兵籍簿などの写し</span>
+        <p>残っている資料そのもののコピー。家族の記録や慰霊のために知りたいときはこちら、と分けている府県があります（大阪府）。東京都・福岡県は1枚10円です。北海道は令和8年6月から写しも選べるようになりました。</p>
+      </section>
+    </div>
+    <p class="cap">東京都は、恩給を請求するために軍歴を調べるときは、軍歴証明書を別に請求しなくてよいとしています。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-none">
+    <h2 id="h-none">資料が見つからないとき</h2>
+    <ul class="notes">
+      <li>県が持っているのは引き継いだ資料の一部で、ないこともあります（北海道・埼玉県）。宮城県は昭和26年の二日町大火で兵籍簿などを焼失しています。</li>
+      <li>厚生労働省は、昭和20年当時に外地にいた陸軍部隊の連名簿（留守名簿）なども持っています。県に資料がなかった陸軍の人も、厚生労働省に聞く価値があります。</li>
+      <li>厚生労働省は、留守名簿・海軍の軍人履歴原票などの一部を国立公文書館へ移しています（令和8年8月現在の一覧あり）。それでも写しの申請は、厚生労働省のページで今も厚生労働省あてに案内されています。</li>
+      <li>本籍地が分からないときは、まず戸籍をさかのぼります。直系の祖父母などの戸籍は、本籍地でない市区町村の窓口でもまとめて請求できます（戸籍の広域交付）。</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-list">
+    <h2 id="h-list">全国の担当課（厚生労働省の一覧・令和8年4月現在）</h2>
+    <p class="cap"><span class="mark">確認済</span> は、県の案内ページの本文で手続きを確かめた道府県です（2026年11月17日）。電話番号はこの一覧のとおりで、県のページでは別の番号が載っていることもあります。</p>
+    <div class="scroll">
+      <table id="prefTable">
+        <thead><tr><th>都道府県</th><th>担当</th><th>電話</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-scope">
+    <h2 id="h-scope">このページで分かること・分からないこと</h2>
+    <ul class="notes">
+      <li>窓口は厚生労働省の一覧（令和8年4月現在）、手続きの中身は各県のページの記載（2026年11月17日に確認）によります。手数料・様式・切手代は変わることがあるので、送る前に県のページか電話で確かめてください。</li>
+      <li>案内ページを確かめたのは北海道・宮城・埼玉・千葉・東京・大阪・兵庫・広島・福岡の9道府県です。愛知県のページは自動の読み取りが止められていて、中身を確かめられていません。</li>
+      <li>朝鮮・台湾・満州など外地に本籍があった人の扱いは、このページでは扱っていません。</li>
+      <li>「陸軍か海軍か分からないときは県が先」は、このページの提案です。公的な決まりではありません。</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-src">
+    <h2 id="h-src">出典</h2>
+    <ul class="notes" id="sources"></ul>
+  </section>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../senzo/">ご先祖さかのぼり計算</a></li>
+      <li><a href="../kokumei/">旧国名と今の都道府県</a></li>
+      <li><a href="../../birthday-fortune/kyureki-koseki/">古い戸籍の日付換算</a></li>
+      <li><a href="../">昔を調べる道具 一覧</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>祖父の軍歴はどこに請求しますか？</summary>
+      <p>陸軍か海軍かで分かれます。陸軍だった人は終戦当時の本籍地の都道府県（旧陸軍の兵籍簿などを引き継いでいます）、海軍だった人は厚生労働省（旧海軍の履歴原表などを持っています）です。</p>
+    </details>
+    <details>
+      <summary>孫やおい・めいでも請求できますか？</summary>
+      <p>本人が亡くなっていれば、民法725条の「親族」が請求できる、という県がほとんどです。親族は6親等内の血族・配偶者・3親等内の姻族です。このページの親等の早見で、調べたい人とのつながりから確かめられます。</p>
+    </details>
+    <details>
+      <summary>軍歴証明書と兵籍簿の写しはどう違いますか？</summary>
+      <p>軍歴証明書は、県が兵籍簿などを調べて入隊から除隊までを書面にまとめたもので、もとは恩給や年金の請求に使う書類です。兵籍簿などの写しは、残っている資料そのもののコピーで、家族の記録や慰霊のために知りたいときはこちら、と分けている府県があります。</p>
+    </details>
+    <details>
+      <summary>陸軍か海軍か分からないときは？</summary>
+      <p>このページでは、まず本籍地の県に聞くことを提案しています（公的な決まりではありません）。厚生労働省は、昭和20年当時に外地にいた陸軍部隊の留守名簿なども持っているので、県に資料がなかった陸軍の人も、厚生労働省に聞く価値があります。</p>
+    </details>
+    <details>
+      <summary>資料が見つからないこともありますか？</summary>
+      <p>あります。県が持っているのは引き継いだ資料の一部です。宮城県は昭和26年の二日町大火で兵籍簿などを焼失しています。本籍地が分からないときは、まず戸籍をさかのぼります。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>窓口は厚生労働省の一覧（令和8年4月現在）、手続きの中身は9道府県の案内ページ（2026年11月17日に確認）によります。手数料・様式は変わることがあるので、送る前に県のページか電話で確かめてください。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+<script>
+// 軍歴の取り寄せ：だれが請求できるか（民法725条・726条）と、どこへ何を出すかの段取り。
+// ブラウザでは window.GUNREKI、node では module.exports。
+(function (root) {
+  'use strict';
+
+  // 「調べたい人は、あなたの◯◯」。kind: self / spouse / blood（血族）/ affinal（姻族）
+  // 親等は民法726条（世代を数える。傍系は共通の祖先までさかのぼって下る）
+  const RELATIONS = [
+    { id: 'self', label: '本人（自分の軍歴）', kind: 'self', deg: 0, group: '本人' },
+    { id: 'spouse', label: '夫・妻', kind: 'spouse', deg: 0, group: '配偶者' },
+    { id: 'parent', label: '父・母', kind: 'blood', deg: 1, group: '血のつながった人（まっすぐ上）', path: 'あなた→父母' },
+    { id: 'gp', label: '祖父・祖母', kind: 'blood', deg: 2, group: '血のつながった人（まっすぐ上）', path: 'あなた→父母→祖父母' },
+    { id: 'ggp', label: '曾祖父・曾祖母（ひいおじいさん）', kind: 'blood', deg: 3, group: '血のつながった人（まっすぐ上）', path: 'あなた→父母→祖父母→曾祖父母' },
+    { id: 'gggp', label: '高祖父・高祖母', kind: 'blood', deg: 4, group: '血のつながった人（まっすぐ上）', path: 'あなた→父母→祖父母→曾祖父母→高祖父母' },
+    { id: 'child', label: '子', kind: 'blood', deg: 1, group: '血のつながった人（まっすぐ下）', path: 'あなた→子' },
+    { id: 'sib', label: '兄弟姉妹', kind: 'blood', deg: 2, group: '血のつながった人（横）', path: 'あなた→父母→兄弟姉妹' },
+    { id: 'uncle', label: 'おじ・おば（親の兄弟姉妹）', kind: 'blood', deg: 3, group: '血のつながった人（横）', path: 'あなた→父母→祖父母→おじ・おば' },
+    { id: 'guncle', label: '大おじ・大おば（祖父母の兄弟姉妹）', kind: 'blood', deg: 4, group: '血のつながった人（横）', path: 'あなた→父母→祖父母→曾祖父母→大おじ・大おば' },
+    { id: 'gguncle', label: '曾祖父母の兄弟姉妹', kind: 'blood', deg: 5, group: '血のつながった人（横）', path: 'あなた→父母→祖父母→曾祖父母→高祖父母→その兄弟姉妹' },
+    { id: 'cousin', label: 'いとこ', kind: 'blood', deg: 4, group: '血のつながった人（横）', path: 'あなた→父母→祖父母→おじ・おば→いとこ' },
+    { id: 'pcousin', label: '親のいとこ', kind: 'blood', deg: 5, group: '血のつながった人（横）', path: 'あなた→父母→祖父母→曾祖父母→大おじ・大おば→親のいとこ' },
+    { id: 'gpcousin', label: '祖父母のいとこ', kind: 'blood', deg: 6, group: '血のつながった人（横）', path: 'あなた→父母→祖父母→曾祖父母→高祖父母→その子→祖父母のいとこ' },
+    { id: 'nephew', label: '甥・姪', kind: 'blood', deg: 3, group: '血のつながった人（横）', path: 'あなた→父母→兄弟姉妹→甥・姪' },
+    { id: 'gpstep', label: '祖母の夫・祖父の妻（血のつながらない祖父母）', kind: 'affinal', deg: 2, group: '結婚でつながった人', path: '祖父母（2親等）の配偶者' },
+    { id: 'uncleSp', label: 'おばの夫・おじの妻', kind: 'affinal', deg: 3, group: '結婚でつながった人', path: 'おじ・おば（3親等）の配偶者' },
+    { id: 'guncleSp', label: '大おばの夫・大おじの妻', kind: 'affinal', deg: 4, group: '結婚でつながった人', path: '大おじ・大おば（4親等）の配偶者' },
+    { id: 'spParent', label: '夫や妻の父母', kind: 'affinal', deg: 1, group: '結婚でつながった人', path: '配偶者→その父母' },
+    { id: 'spGp', label: '夫や妻の祖父母', kind: 'affinal', deg: 2, group: '結婚でつながった人', path: '配偶者→その父母→その祖父母' },
+    { id: 'spGgp', label: '夫や妻の曾祖父母', kind: 'affinal', deg: 3, group: '結婚でつながった人', path: '配偶者→父母→祖父母→曾祖父母' },
+    { id: 'spUncle', label: '夫や妻のおじ・おば', kind: 'affinal', deg: 3, group: '結婚でつながった人', path: '配偶者→父母→祖父母→おじ・おば' },
+    { id: 'spGuncle', label: '夫や妻の大おじ・大おば', kind: 'affinal', deg: 4, group: '結婚でつながった人', path: '配偶者→父母→祖父母→曾祖父母→大おじ・大おば' },
+  ];
+  const REL = Object.fromEntries(RELATIONS.map(r => [r.id, r]));
+
+  // 民法725条：六親等内の血族・配偶者・三親等内の姻族
+  function kinOf(id) {
+    const r = REL[id];
+    if (!r) throw new Error('unknown relation ' + id);
+    if (r.kind === 'self') return { ok: true, r, text: '本人' };
+    if (r.kind === 'spouse') return { ok: true, r, text: '配偶者（725条2号）' };
+    if (r.kind === 'blood') {
+      const ok = r.deg <= 6;
+      return { ok, r, text: r.deg + '親等の血族' + (ok ? '（725条1号：6親等内）' : '（6親等をこえる）') };
+    }
+    const ok = r.deg <= 3;
+    return { ok, r, text: r.deg + '親等の姻族' + (ok ? '（725条3号：3親等内）' : '（3親等をこえる）') };
+  }
+
+  // 請求できるか（多くの県のページの書き方：本人が生きていれば本人だけ、亡くなっていれば民法725条の親族）
+  function canRequest({ relation, alive }) {
+    const k = kinOf(relation);
+    if (k.r.kind === 'self') return { ok: true, k, why: '本人は請求できます。' };
+    if (alive === 'yes') return { ok: false, k, why: '本人が生きているあいだは、原則として本人だけが請求できます（本人から委任を受けた代理人として出せる県もあります）。' };
+    if (k.ok) return { ok: true, k, why: 'あなたは' + k.text + 'にあたるので、民法725条の「親族」です。本人が亡くなっていれば請求できます。' };
+    return {
+      ok: false, k,
+      why: 'あなたは' + k.r.deg + '親等の' + (k.r.kind === 'blood' ? '血族' : '姻族') + 'で、民法725条の「親族」に入りません。'
+        + '親族にあたる人から委任を受けて代理で出す方法がある県もあります（宮城・埼玉・東京・広島などのページに委任の記載）。',
+    };
+  }
+
+  // どこへ出すか。branch: army / navy / unknown
+  function where({ branch, pref }, data) {
+    const t = data.tantouka.find(x => x.pref === pref) || null;
+    if (branch === 'navy') return { main: 'mhlw', pref: t };
+    if (branch === 'army') return { main: t ? 'pref' : 'unknownPref', pref: t };
+    return { main: t ? 'prefFirst' : 'unknownPref', pref: t };
+  }
+
+  // 段取り（手順の配列）
+  function plan(input, data) {
+    const w = where(input, data);
+    const c = canRequest(input);
+    const steps = [];
+    const prefName = w.pref ? w.pref.pref : '終戦当時の本籍地の都道府県';
+    steps.push({
+      t: '戸籍で、終戦（戦没）当時の本籍地・生年月日・亡くなった日を確かめる',
+      d: '窓口は「終戦（戦没）当時の本籍地」で決まります。今の本籍とちがうことがあるので、除籍謄本や改製原戸籍で確かめます。'
+        + '同じ戸籍の書類が、続柄の証明にもそのまま使えます。',
+    });
+    if (w.main === 'mhlw') {
+      steps.push({ t: '厚生労働省に申請書と書類を郵送する', d: '旧海軍の資料は厚生労働省が持っています。下の「出す書類」をそろえて送ります。身元確認書類は資料と一緒に返送されます。' });
+    } else if (w.main === 'prefFirst') {
+      steps.push({ t: prefName + 'の担当課に電話し、陸軍の資料があるか聞く', d: '陸軍か海軍か分からないときは、まず本籍地の都道府県に資料があるか聞き、なければ厚生労働省に聞く順が手間が少なくてすみます（このページの提案です）。' });
+      steps.push({ t: '案内にしたがって申請書と書類を送る', d: '県によって申請書の名前と手数料がちがいます。' });
+    } else {
+      steps.push({ t: prefName + 'の担当課に電話して、資料があるか聞く', d: '資料が焼けて残っていない県もあります。多くの県が、申請の前に電話で確かめるよう案内しています。' });
+      steps.push({ t: '案内にしたがって申請書と書類を送る', d: '県によって申請書の名前と手数料がちがいます。' });
+    }
+    steps.push({ t: '1〜2か月ほど待つ', d: '北海道・宮城県は1〜2か月と案内しています。調べる資料が多いともっとかかります。' });
+    return { where: w, can: c, steps };
+  }
+
+  function mhlwDocs(relation, data) {
+    return relation === 'self' ? data.mhlw.docsSelf : data.mhlw.docsFamily;
+  }
+
+  const api = { RELATIONS, REL, kinOf, canRequest, where, plan, mhlwDocs };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.GUNREKI = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+const DATA = {"asOf":"令和8年4月現在","checkedOn":"2026-11-17","tantouka":[{"no":1,"pref":"北海道","bu":"保健福祉部福祉局","ka":"地域福祉課","kakari":"援護係","tel":"011-231-4111(内)25-622","zip":"060-8588","addr":"札幌市中央区北３条西６丁目"},{"no":2,"pref":"青森県","bu":"健康医療福祉部","ka":"健康医療福祉政策課","kakari":"保護・援護グループ","tel":"017-734-9278","zip":"030-8570","addr":"青森市長島一丁目１－１"},{"no":3,"pref":"岩手県","bu":"保健福祉部","ka":"地域福祉課","kakari":"生活福祉担当","tel":"019-629-5481","zip":"020-8570","addr":"盛岡市内丸１０－１"},{"no":4,"pref":"宮城県","bu":"保健福祉部","ka":"社会福祉課","kakari":"援護恩給班","tel":"022-211-2582","zip":"980-8570","addr":"仙台市青葉区本町三丁目８番１号"},{"no":5,"pref":"秋田県","bu":"健康福祉部","ka":"福祉政策課","kakari":"援護チーム","tel":"018-860-1318","zip":"010-8570","addr":"秋田市山王４－１－１"},{"no":6,"pref":"山形県","bu":"健康福祉部","ka":"地域福祉推進課","kakari":"援護恩給係","tel":"023-630-2243","zip":"990-8570","addr":"山形市松波二丁目８番１号"},{"no":7,"pref":"福島県","bu":"保健福祉部","ka":"社会福祉課","kakari":"援護担当","tel":"024-521-7923","zip":"960-8670","addr":"福島市杉妻町２－１６"},{"no":8,"pref":"茨城県","bu":"福祉部","ka":"長寿福祉課","kakari":"長寿企画・援護担当","tel":"029-301-3337","zip":"310-8555","addr":"水戸市笠原町９７８－６"},{"no":9,"pref":"栃木県","bu":"保健福祉部","ka":"地域福祉課","kakari":"総務援護担当","tel":"028-623-3054","zip":"320-8501","addr":"宇都宮市塙田１－１－２０"},{"no":10,"pref":"群馬県","bu":"健康福祉部福祉局","ka":"地域福祉課","kakari":"援護係","tel":"027-226-2678","zip":"371-8570","addr":"前橋市大手町１－１－１"},{"no":11,"pref":"埼玉県","bu":"福祉部","ka":"社会福祉課","kakari":"援護恩給担当","tel":"048-830-3277","zip":"330-9301","addr":"さいたま市浦和区高砂３－１５－１"},{"no":12,"pref":"千葉県","bu":"健康福祉部","ka":"健康福祉指導課","kakari":"援護班","tel":"043-223-2354","zip":"260-8667","addr":"千葉市中央区市場町１－１"},{"no":13,"pref":"東京都","bu":"福祉局生活福祉部","ka":"企画課","kakari":"援護恩給担当","tel":"03-5320-4078","zip":"163-8001","addr":"新宿区西新宿二丁目８番１号"},{"no":14,"pref":"神奈川県","bu":"福祉子どもみらい局福祉部","ka":"生活援護課","kakari":"援護グループ","tel":"045-210-4903","zip":"231-8588","addr":"横浜市中区日本大通１"},{"no":15,"pref":"新潟県","bu":"福祉保健部","ka":"福祉保健総務課","kakari":"援護恩給室","tel":"025-280-5180","zip":"950-8570","addr":"新潟市中央区新光町４番地１"},{"no":16,"pref":"富山県","bu":"厚生部","ka":"厚生企画課","kakari":"恩給援護・保護係","tel":"076-444-3199","zip":"930-8501","addr":"富山市新総曲輪１－７"},{"no":17,"pref":"石川県","bu":"健康福祉部","ka":"厚生政策課","kakari":"管理・援護グループ","tel":"076-225-1411","zip":"920-8580","addr":"金沢市鞍月１丁目１番地"},{"no":18,"pref":"福井県","bu":"健康福祉部","ka":"地域福祉課","kakari":"保護・恩給グループ","tel":"0776-20-0327","zip":"910-8580","addr":"福井市大手３丁目１７番１号"},{"no":19,"pref":"山梨県","bu":"福祉保健部","ka":"国保援護課","kakari":"保険指導・援護恩給担当","tel":"055-223-1465","zip":"400-8501","addr":"甲府市丸の内１丁目６番１号"},{"no":20,"pref":"長野県","bu":"健康福祉部","ka":"地域福祉課","kakari":"自立支援・援護係","tel":"026-235-7094","zip":"380-8570","addr":"長野市大字南長野字幅下６９２－２"},{"no":21,"pref":"岐阜県","bu":"健康福祉部","ka":"地域福祉課","kakari":"管理援護係","tel":"058-272-8349","zip":"500-8570","addr":"岐阜市薮田南２－１－１"},{"no":22,"pref":"静岡県","bu":"健康福祉部福祉長寿局","ka":"地域福祉課","kakari":"福祉・援護恩給班","tel":"054-221-3625","zip":"420-8601","addr":"静岡市葵区追手町９－６"},{"no":23,"pref":"愛知県","bu":"福祉局福祉部","ka":"地域福祉課","kakari":"恩給援護グループ","tel":"052-954-6264","zip":"460-8501","addr":"名古屋市中区三の丸三丁目１番２号"},{"no":24,"pref":"三重県","bu":"子ども・福祉部","ka":"地域福祉課","kakari":"援護班","tel":"059-224-3092","zip":"514-8570","addr":"津市広明町１３番地"},{"no":25,"pref":"滋賀県","bu":"健康医療福祉部","ka":"健康福祉政策課","kakari":"援護係","tel":"077-528-3514","zip":"520-8577","addr":"大津市京町四丁目１番１号"},{"no":26,"pref":"京都府","bu":"健康福祉部","ka":"地域福祉推進課","kakari":"恩給・援護係","tel":"075-414-4616、4620","zip":"602-8570","addr":"京都市上京区下立売通新町西入薮ノ内町"},{"no":27,"pref":"大阪府","bu":"福祉部","ka":"地域福祉推進室社会援護課","kakari":"恩給援護グループ","tel":"06-6944-6662","zip":"540-8570","addr":"大阪市中央区大手前２丁目"},{"no":28,"pref":"兵庫県","bu":"福祉部","ka":"地域福祉課","kakari":"恩給援護班","tel":"078-341-7711(内)73468、73469、73679","zip":"650-8567","addr":"神戸市中央区下山手通５－１０－１"},{"no":29,"pref":"奈良県","bu":"福祉保険部","ka":"地域福祉課","kakari":"地域福祉推進係","tel":"0742-27-8509","zip":"630-8501","addr":"奈良市登大路町３０"},{"no":30,"pref":"和歌山県","bu":"福祉保健部福祉保健政策局","ka":"社会福祉課","kakari":"地域福祉班","tel":"073-441-2485","zip":"640-8585","addr":"和歌山市小松原通一丁目１番地"},{"no":31,"pref":"鳥取県","bu":"福祉保健部ささえあい福祉局","ka":"福祉保健課","kakari":"援護担当","tel":"0857-26-7145","zip":"680-8570","addr":"鳥取市東町一丁目２２０番地"},{"no":32,"pref":"島根県","bu":"健康福祉部","ka":"高齢者福祉課","kakari":"援護・恩給係","tel":"0852-22-5246、6758","zip":"690-8501","addr":"松江市殿町１番地"},{"no":33,"pref":"岡山県","bu":"子ども・福祉部","ka":"福祉企画課","kakari":"援護班","tel":"086-226-7320","zip":"700-8570","addr":"岡山市北区内山下２－４－６"},{"no":34,"pref":"広島県","bu":"健康福祉局","ka":"社会援護課","kakari":"援護恩給グループ","tel":"082-513-3036","zip":"730-8511","addr":"広島市中区基町１０－５２"},{"no":35,"pref":"山口県","bu":"健康福祉部","ka":"長寿社会課","kakari":"援護班","tel":"083-933-2800","zip":"753-8501","addr":"山口市滝町１－１"},{"no":36,"pref":"徳島県","bu":"保健福祉部","ka":"保健福祉政策課","kakari":"総務・援護担当","tel":"088-621-2170、2171","zip":"770-8570","addr":"徳島市万代町１－１"},{"no":37,"pref":"香川県","bu":"健康福祉部","ka":"長寿社会対策課","kakari":"総務・援護グループ","tel":"087-832-3265","zip":"760-8570","addr":"高松市番町四丁目１番１０号"},{"no":38,"pref":"愛媛県","bu":"保健福祉部生きがい推進局","ka":"長寿介護課","kakari":"援護恩給係","tel":"089-912-2434","zip":"790-8570","addr":"松山市一番町４－４－２"},{"no":39,"pref":"高知県","bu":"子ども・福祉政策部","ka":"地域福祉政策課","kakari":"調整・援護調査担当","tel":"088-823-9662","zip":"780-8570","addr":"高知市丸ノ内１丁目２番２０号"},{"no":40,"pref":"福岡県","bu":"福祉こども政策部","ka":"保護・援護課","kakari":"援護恩給係","tel":"092-643-3301","zip":"812-8577","addr":"福岡市博多区東公園７－７"},{"no":41,"pref":"佐賀県","bu":"健康福祉部","ka":"社会福祉課","kakari":"援護恩給担当","tel":"0952-25-7602","zip":"840-8570","addr":"佐賀市城内一丁目１番５９号"},{"no":42,"pref":"長崎県","bu":"福祉保健部","ka":"原爆被爆者援護課","kakari":"恩給援護班","tel":"095-895-2427","zip":"850-8570","addr":"長崎市尾上町３－１"},{"no":43,"pref":"熊本県","bu":"健康福祉部長寿社会局","ka":"社会福祉課","kakari":"援護恩給班","tel":"096-333-2199","zip":"862-8570","addr":"熊本市中央区水前寺６丁目１８番１号"},{"no":44,"pref":"大分県","bu":"福祉保健部","ka":"高齢者福祉課","kakari":"長寿・援護班","tel":"097-506-2688","zip":"870-8501","addr":"大分市大手町３丁目１番１号"},{"no":45,"pref":"宮崎県","bu":"福祉保健部","ka":"指導監査・援護課","kakari":"法人指導・援護担当","tel":"0985-26-7061","zip":"880-8501","addr":"宮崎市橘通東２－１０－１"},{"no":46,"pref":"鹿児島県","bu":"保健福祉部","ka":"社会福祉課","kakari":"恩給係","tel":"099-286-2828","zip":"890-8577","addr":"鹿児島市鴨池新町１０番１号"},{"no":47,"pref":"沖縄県","bu":"生活福祉部","ka":"保護・援護課","kakari":"援護班","tel":"098-866-2428","zip":"900-8570","addr":"那覇市泉崎１－２－２"}],"checked":{"北海道":{"url":"https://www.pref.hokkaido.lg.jp/hf/feg/gunreki.html","who":"本人が生きていれば本人。亡くなっていれば民法725条の親族（6親等内の血族・配偶者・3親等内の姻族）","first":"電話・電子申請・メールで先に連絡し、北海道に資料があるか確かめる。旧軍人の氏名・生年月日・除隊時の本籍地（市町村名）を伝える","docs":["軍歴照会票（北海道のページからダウンロード）","本人確認書類の写し（マイナンバーカードは表面だけ、健康保険証は記号・番号を隠す）","親族のときは、旧軍人との関係が分かる戸籍（同じ戸籍なら全部事項証明書、別の戸籍ならつながりが分かる複数の戸籍）。旧軍人の生年月日と死亡年月日が載ったものを必ず入れる"],"fee":"返信用の切手110円分（返信用封筒はいらない）","time":"受け付けてから1〜2か月","note":["樺太・千島に本籍があった人も北海道","令和8年6月から、軍歴証明書のほかに資料の写しも選べる"]},"宮城県":{"url":"https://www.pref.miyagi.jp/soshiki/syahuku/gunreki.html","who":"本人、旧軍人の親族（6親等内の血族・3親等内の姻族）、本人か親族から委任を受けた人","first":"","docs":["軍歴証明願（戦没者用・復員者用の2種類）","申請者の本人確認書類の写し","申請者と旧軍人の続柄が分かる戸籍（郵送するときはコピー不可、原本）","委任を受けたときは委任状と受任者の本人確認書類の写し"],"fee":"","time":"書類がそろってから1〜2か月","note":["電子申請もできる（書類はアップロードか郵送）","昭和26年の二日町大火で兵籍簿などを焼失しており、軍歴の一部か全部が分からないことがある"]},"埼玉県":{"url":"https://www.pref.saitama.lg.jp/a0602/engo/gunreki.html","who":"本人、本人の6親等以内の家族（本人が生きている間は家族は申請できない）、どちらかから委任を受けた人","first":"まず援護恩給担当に電話する","docs":["本人確認書類の写し（運転免許証、マイナンバーカードなど）","旧陸軍軍人・軍属本人の生年月日と終戦当時の本籍地が分かる戸籍（写し可）","本人と申請者の続柄が分かる戸籍（婚姻などで名字が変わったことが分かるものを含む。写し可）","委任のときは受任者の本人確認書類の写し"],"fee":"返信用封筒の切手は「通常の送料＋特定記録」の額（令和8年11月2日の受付分から）","time":"","note":["書類を送るときも特定記録など記録が残る方法で","埼玉県が持っているのは軍歴資料の一部で、ないこともある"]},"千葉県":{"url":"https://www.pref.chiba.lg.jp/kenshidou/shien/book/ikusashoubyou.html","who":"遺族","first":"氏名・生年月日・本籍地・死没年月日・死没場所などを確かめてから、健康福祉指導課援護班（043-223-2354）に電話で照会する。資料があれば申請の手続きを案内される","docs":["申請書と添付書類（電話のときに案内される）"],"fee":"軍歴証明書1通100円（ページには「千葉県収入証紙」とある。払い方は電話で確かめる）","time":"","note":["対象は退職か死亡のときの本籍地が千葉県だった旧陸軍の軍人・軍属"]},"東京都":{"url":"https://www.fukushi.metro.tokyo.lg.jp/seikatsu/senso/gunrekishomei","who":"本人、親族等（6親等内の血族・配偶者・3親等内の姻族、成年後見人・法定代理人。兵籍資料の提供は本人が故人のときだけ）、委任による代理人","first":"問い合わせのときに、旧陸軍軍人の名前・生年月日・除隊時の本籍地（原則として番地まで）が要る","docs":["申請書（問い合わせのあとで案内される）","関係が分かる戸籍（確かめたあと返してもらえる）"],"fee":"軍歴証明（確認）書は1部400円。資料の写しは1枚10円","time":"","note":["恩給を請求するために軍歴を調べるときは、軍歴証明書を別に請求しなくてよい","入隊から除隊までの記録が確かめられないと、証明書を出せないことがある"]},"大阪府":{"url":"https://www.pref.osaka.lg.jp/o090030/shakaiengo/onkyuengo/heisekibogunreki.html","who":"供養・慰霊のための「兵籍簿等の写し」は、本人か、亡くなっていれば民法725条の親族と祖先の祭祀を主宰する人。恩給・年金などのための「軍歴証明」は本人か、扶助料・遺族年金などを請求する人","first":"連絡するときに旧軍人の氏名・生年月日・本籍地などを伝える","docs":["兵籍簿等の個人に関する提供申請書（遺族用・本人用がある）","申請者の身分証明書の写し","本人でないときは、旧軍人との続柄が分かる原戸籍謄本などの原本（発行から3か月以内）。原本を返してほしいときはコピーも付け、その旨をメモで","民法725条の親族でないときは、祖先の祭祀を主宰すべき者であることの申立書"],"fee":"","time":"","note":["目的で手続きが分かれる。慰霊のために軍歴を知りたいなら「兵籍簿等の写し」、恩給などの申請に出すなら「軍歴証明」"]},"兵庫県":{"url":"https://web.pref.hyogo.lg.jp/kf03/hw16_000000046.html","who":"兵籍簿などの写しは、調べる人の遺族（6親等内の血族・配偶者・3親等内の姻族）。本人が申請するときは個人情報保護法の開示請求","first":"申請の前に電話などで資料があるか確かめる","docs":[],"fee":"","time":"","note":[]},"広島県":{"url":"https://www.pref.hiroshima.lg.jp/soshiki/61/gunreki20260601.html","who":"原則は本人。亡くなっていれば配偶者・6親等内の血族・3親等内の姻族","first":"資料がないこともあるので、申請の前に電話で確かめる（必須）","docs":["広島県軍歴等証明書交付申請書","申請者の本人確認書類の写し","亡くなった人のときは、死亡年月日が分かる戸籍（戦没者はいらない）と、申請者との続柄が分かる戸籍","終戦や引揚げのあと名前が変わった人は、それが分かる戸籍","代理のときは委任状と受任者の本人確認書類"],"fee":"証明書1部800円（郵送は定額小為替、何も書き込まない）","time":"申請順に調べて郵送","note":["閲覧は無料（7日前までに予約。写しを渡すことと撮影はできない）"]},"福岡県":{"url":"https://www.pref.fukuoka.lg.jp/uploaded/life/808110_62816725_misc.pdf","who":"本人が生きていれば原則本人だけ。亡くなっていれば民法上の親族（6親等内の血族・配偶者・3親等内の姻族）","first":"","docs":["閲覧及び写しの交付依頼書（押印不要）","本人確認書類の写し","親族のときは、旧軍人の死亡が分かる戸籍と、旧軍人との親族関係が分かる戸籍（原本。返してほしいときは依頼書に書く）"],"fee":"写し1枚10円（定額小為替・為替・現金書留。切手は不可）。返信用封筒は4枚以下なら110円切手の長形3号、5枚以上なら180円切手のA4","time":"","note":[]}},"unreadable":{"愛知県":"https://www.pref.aichi.jp/soshiki/chiikifukushi/0000038944.html"},"mhlw":{"url":"https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000093051.html","ikanUrl":"https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hokabunya/senbotsusha/shiryou_ikan/index.html","listUrl":"https://www.mhlw.go.jp/content/12100000/001706506.pdf","formUrl":"https://www.mhlw.go.jp/content/12100000/001335571.xlsx","to":"厚生労働省 社会・援護局 援護・業務課 調査資料室","han":{"army":"旧陸軍：資料第一班（内線3497）","navy":"旧海軍：資料第二班（内線3487）"},"zip":"100-8916","addr":"東京都千代田区霞が関1-2-2","tel":"03-5253-1111（代表）","holds":"旧陸軍から引き継いだ昭和20年当時外地にあった部隊別の連名簿（留守名簿）など、旧海軍から引き継いだ履歴原表など","docsSelf":["旧軍人軍属の個人情報開示申請書","本人の身元確認書類（氏名と住所が載った運転免許証やマイナンバーカードなどのコピー）。終戦のときから名字が変わっていれば、それが分かる戸籍など","本人の住民票（申請日前30日以内に作ったもの）"],"docsFamily":["旧軍人軍属の個人情報開示申請書","遺族（申請者）の身元確認書類（氏名と住所が載った運転免許証やマイナンバーカードなどのコピー）","遺族関係（続柄）が分かる戸籍（婚姻などで名字が変わったことが分かるものを含む）","調べる人の死亡年月日（戦没年月日）が分かる戸籍（除籍）","遺族（申請者）の住民票（申請日前30日以内に作ったもの）"]}};
+(function () {
+  'use strict';
+  const G = window.GUNREKI;
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const state = { branch: 'army', alive: 'no', pref: '広島県', relation: 'gp' };
+
+  // 選択肢
+  const prefSel = $('#pref');
+  prefSel.innerHTML = '<option value="">分からない</option>' + DATA.tantouka.map(t => '<option value="' + esc(t.pref) + '">' + esc(t.pref) + (DATA.checked[t.pref] ? '（確認済）' : '') + '</option>').join('');
+  prefSel.value = state.pref;
+  const relSel = $('#rel');
+  const groups = [];
+  for (const r of G.RELATIONS) { let g = groups.find(x => x.name === r.group); if (!g) groups.push(g = { name: r.group, items: [] }); g.items.push(r); }
+  relSel.innerHTML = groups.map(g => '<optgroup label="' + esc(g.name) + '">' + g.items.map(r => '<option value="' + r.id + '">' + esc(r.label) + '</option>').join('') + '</optgroup>').join('');
+  relSel.value = state.relation;
+
+  function chipGroup(id, key) {
+    const box = document.getElementById(id);
+    box.addEventListener('click', e => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      state[key] = b.dataset.v;
+      box.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === b)));
+      touched(); render();
+    });
+  }
+  chipGroup('branch', 'branch'); chipGroup('alive', 'alive');
+  prefSel.addEventListener('change', () => { state.pref = prefSel.value; touched(); render(); });
+  relSel.addEventListener('change', () => { state.relation = relSel.value; touched(); render(); });
+  function touched() { const n = $('#exampleNote'); if (n) n.hidden = true; }
+
+  function copyBtn(text, label) {
+    return '<button type="button" class="btn sm" data-copy="' + esc(text) + '">' + esc(label) + 'をコピー</button>';
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-copy]'); if (!b) return;
+    const text = b.dataset.copy;
+    const done = ok => { const t = b.parentElement.querySelector('.toast') || b.insertAdjacentElement('afterend', Object.assign(document.createElement('span'), { className: 'toast' })); t.textContent = ok ? 'コピーしました' : '選んでコピーしてください'; };
+    try {
+      navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+    } catch (err) { done(false); }
+  });
+
+  function destHtml(w, plan) {
+    const parts = [];
+    if (w.main === 'mhlw') {
+      const m = DATA.mhlw;
+      parts.push('<div class="dest"><span class="cap">出す先</span><span class="name">' + esc(m.to) + '</span><dl>'
+        + '<dt>担当</dt><dd>' + esc(m.han.navy) + '</dd>'
+        + '<dt>住所</dt><dd>〒' + esc(m.zip) + ' ' + esc(m.addr) + ' ' + copyBtn('〒' + m.zip + ' ' + m.addr + ' ' + m.to, '宛先') + '</dd>'
+        + '<dt>電話</dt><dd class="tel">' + esc(m.tel) + '</dd></dl></div>');
+      return parts.join('');
+    }
+    const t = w.pref;
+    if (!t) {
+      return '<div class="dest"><span class="cap">出す先</span><span class="name">本籍地が分かってから決まります</span><p>窓口は終戦（戦没）当時の本籍地の都道府県です。先に戸籍で本籍地を確かめてください。下の「全国の担当課」に47都道府県の電話番号があります。</p></div>';
+    }
+    parts.push('<div class="dest"><span class="cap">' + (w.main === 'prefFirst' ? 'まず聞く先（陸軍の資料）' : '出す先') + '</span><span class="name">' + esc(t.pref) + ' ' + esc(t.bu) + ' ' + esc(t.ka) + '</span><dl>'
+      + '<dt>係</dt><dd>' + esc(t.kakari) + '</dd>'
+      + '<dt>電話</dt><dd class="tel">' + esc(t.tel) + '</dd>'
+      + '<dt>住所</dt><dd>〒' + esc(t.zip) + ' ' + esc(t.addr) + ' ' + copyBtn('〒' + t.zip + ' ' + t.addr + ' ' + t.pref + ' ' + t.ka + ' ' + t.kakari, '宛先') + '</dd></dl>'
+      + '<span class="src">厚生労働省「各都道府県 軍歴証明関係担当課」' + esc(DATA.asOf) + '</span></div>');
+    if (w.main === 'prefFirst') {
+      const m = DATA.mhlw;
+      parts.push('<div class="dest"><span class="cap">県になければ（海軍・外地の部隊の留守名簿など）</span><span class="name">' + esc(m.to) + '</span><dl>'
+        + '<dt>住所</dt><dd>〒' + esc(m.zip) + ' ' + esc(m.addr) + '</dd><dt>電話</dt><dd class="tel">' + esc(m.tel) + '</dd></dl></div>');
+    }
+    return parts.join('');
+  }
+
+  function docsHtml(w) {
+    const rel = state.relation;
+    if (w.main === 'mhlw') {
+      return '<div class="panel"><h3>出す書類（厚生労働省）</h3><ul class="docs">' + G.mhlwDocs(rel, DATA).map(d => '<li>' + esc(d) + '</li>').join('') + '</ul>'
+        + '<p class="src">申請書は厚生労働省のページの「旧軍人軍属の個人情報開示申請書」（Excel）。マイナンバーカードは表面だけを写す。</p></div>';
+    }
+    const t = w.pref; const c = t && DATA.checked[t.pref];
+    if (c) {
+      const rows = [];
+      if (c.first) rows.push('<li><b>先に：</b>' + esc(c.first) + '</li>');
+      rows.push('<li><b>請求できる人：</b>' + esc(c.who) + '</li>');
+      if (c.fee) rows.push('<li><b>費用：</b>' + esc(c.fee) + '</li>');
+      if (c.time) rows.push('<li><b>かかる日数：</b>' + esc(c.time) + '</li>');
+      for (const n of c.note) rows.push('<li>' + esc(n) + '</li>');
+      return '<div class="panel"><h3>出す書類（' + esc(t.pref) + 'のページの記載）</h3>'
+        + (c.docs.length ? '<ul class="docs">' + c.docs.map(d => '<li>' + esc(d) + '</li>').join('') + '</ul>' : '<p>書類はページに書かれていません。電話のときに聞いてください。</p>')
+        + '</div><div class="panel"><h3>' + esc(t.pref) + 'のページに書いてあること</h3><ul class="notes">' + rows.join('') + '</ul>'
+        + '<p class="src"><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(t.pref) + 'の案内ページ</a>（' + esc(DATA.checkedOn) + 'に確認）</p></div>';
+    }
+    const un = t && DATA.unreadable[t.pref];
+    return '<div class="panel"><h3>出す書類（多くの県に共通）</h3><ul class="docs">'
+      + '<li>県の申請書（名前は県によってちがう：軍歴証明願・交付申請書・照会票など）</li>'
+      + '<li>申請する人の本人確認書類の写し（マイナンバーカードは表面だけ）</li>'
+      + (state.relation === 'self' ? '' : '<li>調べる人が亡くなったことと、あなたとの続柄が分かる戸籍（原本を求める県がある）</li>')
+      + '<li>返信用の切手か封筒</li></ul>'
+      + '<p class="src">確認済の9道府県のページに共通して書かれていたものです。' + (t ? esc(t.pref) + 'の決まりは確かめていません。' : '') + '</p></div>'
+      + '<div class="panel ask"><h3>電話で聞くこと</h3><ul class="notes"><li>' + (t ? esc(t.pref) : 'その都道府県') + 'に資料があるか（名前・生年月日・本籍地を伝える）</li><li>請求できる人の範囲（あなたの続柄で出せるか）</li><li>申請書の入手先と、手数料・払い方</li><li>戸籍は原本か写しか、返してもらえるか</li><li>返信用封筒と切手の額</li></ul>'
+      + (un ? '<p class="src"><a href="' + esc(un) + '" target="_blank" rel="noopener">' + esc(t.pref) + 'の案内ページ</a>は、このページでは中身を確かめられませんでした。</p>' : '') + '</div>';
+  }
+
+  function render() {
+    const p = G.plan(state, DATA);
+    const c = p.can;
+    const r = c.k.r;
+    const verdict = '<div class="verdict ' + (c.ok ? 'yes' : 'no') + '"><span class="pill">' + (c.ok ? '請求できます' : (state.alive === 'yes' && r.kind !== 'self' ? '今は本人だけ' : '親族の範囲の外')) + '</span>'
+      + '<p>' + esc(c.why) + '</p>' + (r.path ? '<span class="path">数え方：' + esc(r.path) + (r.kind === 'affinal' ? '＝姻族の' + r.deg + '親等' : '（' + r.deg + '親等）') + '</span>' : '') + '</div>';
+    const steps = '<div class="panel"><h3>段取り</h3><ol class="steps">' + p.steps.map(s => '<li><b>' + esc(s.t) + '</b><span>' + esc(s.d) + '</span></li>').join('') + '</ol></div>';
+    $('#result').innerHTML = verdict + destHtml(p.where, p) + steps + '<div class="two">' + docsHtml(p.where) + '</div>';
+    document.querySelectorAll('#kinTable tbody tr').forEach(tr => tr.classList.toggle('hit', tr.dataset.id === state.relation));
+    document.querySelectorAll('#prefTable tbody tr').forEach(tr => tr.classList.toggle('hit', tr.dataset.pref === state.pref));
+  }
+
+  // 親等の早見
+  $('#kinTable tbody').innerHTML = G.RELATIONS.filter(r => r.kind !== 'self').map(r => {
+    const k = G.kinOf(r.id);
+    const kind = r.kind === 'spouse' ? '配偶者' : (r.kind === 'blood' ? '血族' : '姻族');
+    return '<tr data-id="' + r.id + '"><td>' + esc(r.label) + '</td><td>' + kind + '</td><td class="n">' + (r.kind === 'spouse' ? '―' : r.deg + '親等') + '</td><td>' + (k.ok ? '<span class="y">○ 親族</span>' : '<span class="x">× 外</span>') + '</td></tr>';
+  }).join('');
+
+  // 全国の担当課
+  $('#prefTable tbody').innerHTML = DATA.tantouka.map(t => '<tr data-pref="' + esc(t.pref) + '"><td>' + esc(t.pref) + (DATA.checked[t.pref] ? ' <span class="mark">確認済</span>' : '') + '</td><td>' + esc(t.ka) + ' ' + esc(t.kakari) + '</td><td class="n">' + esc(t.tel) + '</td></tr>').join('');
+
+  // 出典
+  const src = [
+    ['厚生労働省「旧陸海軍から引き継がれた資料の写し等の申請について」', DATA.mhlw.url],
+    ['厚生労働省「各都道府県 軍歴証明関係担当課」（令和8年4月現在・PDF）', DATA.mhlw.listUrl],
+    ['厚生労働省「戦没者等援護関係資料の国立公文書館への移管について」', DATA.mhlw.ikanUrl],
+    ['e-Gov法令検索 民法（725条〜729条）', 'https://laws.e-gov.go.jp/law/129AC0000000089'],
+    ['法務省「戸籍法の一部を改正する法律について」（戸籍の広域交付）', 'https://www.moj.go.jp/MINJI/minji04_00082.html'],
+  ].concat(Object.entries(DATA.checked).map(([k, c]) => [k + 'の案内ページ', c.url]));
+  $('#sources').innerHTML = src.map(([t, u]) => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + '</a></li>').join('');
+
+  render();
+})();
+</script>
+</body>
+</html>

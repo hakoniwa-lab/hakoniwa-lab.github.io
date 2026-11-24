@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>江戸時代の1両は今のいくら？｜お米・大工・そばで測る換算と両・分・朱・文の計算</title>
+<meta name="description" content="江戸時代の1両が今のいくらかを、日本銀行の貨幣博物館が示す江戸の数字と今の値段から計算します。お米・大工の手間賃・そばなど物差しごとの1両、小判の金の値打ち、両・分・朱・文の換算、明治以降の円の換算も。今の値段は書き換えられます。無料・登録不要。">
+<link rel="canonical" href="https://hakoniwalab.com/mukashi/ryou/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="1両は今のいくら | HAKONIWA LAB">
+<meta property="og:description" content="お米で測るか、大工の手間賃で測るかで1両の値段は大きく変わります。物差しごとに今の値段で計算します。">
+<meta property="og:url" content="https://hakoniwalab.com/mukashi/ryou/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 配置: 冒頭に「物差しで○万円〜○万円」。物差しごとの1両（今の値段を書き換えられる）、小判の金、米で測った1両の2年、
+   両・分・朱・文の換算、江戸のモノの値段を今の円に、明治以降の円、注意と出典 */
+:root {
+  --bg: #f4f2ee;
+  --surface: #ffffff;
+  --ink: #1f1d1a;
+  --muted: #5f5a52;
+  --line: #ddd8cf;
+  --accent: #2c3f6b;
+  --accent-ink: #ffffff;
+  --accent-soft: #e4e8f2;
+  --gold: #b07d1e;
+  --gold-bar: #d9ab4a;
+  --gold-soft: #f6ead0;
+  --bar-track: #efebe3;
+  --font-head: "Zen Old Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-body: "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif;
+  --radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14130f; --surface: #1c1a16; --ink: #ebe7df; --muted: #aaa397; --line: #34312a;
+    --accent: #a9bcef; --accent-ink: #111a30; --accent-soft: #232b3f;
+    --gold: #e2b65a; --gold-bar: #b8892e; --gold-soft: #3a2f17; --bar-track: #2a2721;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14130f; --surface: #1c1a16; --ink: #ebe7df; --muted: #aaa397; --line: #34312a;
+  --accent: #a9bcef; --accent-ink: #111a30; --accent-soft: #232b3f;
+  --gold: #e2b65a; --gold-bar: #b8892e; --gold-soft: #3a2f17; --bar-track: #2a2721;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.75; }
+.wrap {
+  max-width: 980px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px; display: grid; gap: 22px;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.25; letter-spacing: 0.05em; }
+h2 { font-size: 1.2rem; }
+h3 { font-size: 1rem; }
+p { margin: 0; }
+.head { display: grid; gap: 10px; }
+.lede { color: var(--muted); max-width: 46em; }
+.hero { display: grid; gap: 2px; border-left: 4px solid var(--gold); padding: 4px 0 4px 14px; }
+.hero .k { font-size: 13.5px; color: var(--muted); }
+.hero .v { font-family: var(--font-head); font-size: clamp(1.7rem, 6.5vw, 2.5rem); line-height: 1.25; font-variant-numeric: tabular-nums; }
+.hero .v small { font-size: 0.55em; color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 14px; min-width: 0; }
+.cap { font-size: 13px; color: var(--muted); }
+.ctrl { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: flex-end; }
+.field { display: grid; gap: 4px; }
+.field label, .field .lab { font-size: 13px; font-weight: 700; }
+input[type="number"], select {
+  font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); min-width: 0;
+  border: 1px solid var(--line); border-radius: 10px; padding: 5px 10px; font-variant-numeric: tabular-nums;
+}
+input[type="number"] { width: 7.5em; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  appearance: none; font: inherit; font-size: 13.5px; cursor: pointer; color: var(--ink); line-height: 1.5;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px;
+}
+.chip small { color: var(--muted); font-size: 12px; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chip[aria-pressed="true"] small { color: inherit; opacity: 0.85; }
+.chip:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* 物差しごとの1両 */
+.mlist { display: grid; gap: 0; }
+.mrow { display: grid; gap: 6px 16px; padding: 12px 0; border-top: 1px solid var(--line); grid-template-columns: minmax(0, 1fr); }
+.mrow:first-child { border-top: 0; }
+@media (min-width: 760px) { .mrow { grid-template-columns: 12em 17em minmax(0, 1fr); align-items: center; } }
+.minput input[type="number"] { width: 6.5em; }
+.mname { font-family: var(--font-head); font-size: 1.15rem; }
+.medo { font-size: 13px; color: var(--muted); line-height: 1.5; }
+.minput { display: grid; gap: 2px; }
+.minput .row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 13.5px; }
+.minput .stat { font-size: 12px; color: var(--muted); line-height: 1.45; }
+.mres { display: grid; gap: 3px; min-width: 0; }
+.bar { height: 12px; border-radius: 6px; background: var(--bar-track); overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--gold-bar); border-radius: 6px; }
+.mres .yen { font-family: var(--font-head); font-size: 1.35rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.mres .yen.none { font-family: var(--font-body); font-size: 13.5px; color: var(--muted); }
+.mres .cnt { font-size: 12.5px; color: var(--muted); }
+
+/* 小判 */
+.koban { display: grid; gap: 10px; }
+.krow { display: grid; gap: 4px 14px; grid-template-columns: minmax(0, 1fr); padding: 10px 0; border-top: 1px solid var(--line); }
+.krow:first-child { border-top: 0; }
+@media (min-width: 760px) { .krow { grid-template-columns: 11em 16em minmax(0, 1fr); align-items: center; } }
+.krow .nm { font-family: var(--font-head); font-size: 1.1rem; }
+.krow .nm small { font-family: var(--font-body); font-size: 12px; color: var(--muted); display: block; }
+.krow .g { font-size: 13.5px; font-variant-numeric: tabular-nums; }
+
+/* 米の2年 */
+.chart svg { width: 100%; height: auto; display: block; }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .axis { fill: var(--muted); font-size: 12px; font-family: var(--font-body); }
+.chart .ln { fill: none; stroke: var(--gold); stroke-width: 2.5; }
+.chart .ar { fill: var(--gold-soft); }
+.chart .pt { fill: var(--gold); }
+.chart .lbl { fill: var(--ink); font-size: 13px; font-family: var(--font-head); font-weight: 700; }
+
+/* 換算 */
+.units { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: flex-end; }
+.units .field input { width: 5.5em; }
+.out { display: grid; gap: 8px; }
+.out .tot { font-family: var(--font-head); font-size: 1.3rem; line-height: 1.4; }
+.out .eq { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.yenlist { display: grid; gap: 6px 18px; grid-template-columns: repeat(auto-fill, minmax(12em, 1fr)); }
+.yenlist div { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; display: grid; }
+.yenlist .k { font-size: 12.5px; color: var(--muted); }
+.yenlist .v { font-family: var(--font-head); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+
+/* 表 */
+.twocol { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .twocol { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: start; } }
+table.t { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+.t th, .t td { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.t thead th { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+.t td.n { text-align: right; white-space: nowrap; }
+.t td.y { text-align: right; white-space: nowrap; font-family: var(--font-head); font-size: 15px; }
+.onemon { font-size: 15px; }
+.onemon b { font-family: var(--font-head); font-size: 1.3em; }
+
+/* 明治以降 */
+.meiji .res { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .meiji .res { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.meiji .res section { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; }
+.meiji .res .v { font-family: var(--font-head); font-size: 1.5rem; font-variant-numeric: tabular-nums; line-height: 1.3; }
+.meiji .res .k { font-size: 13px; color: var(--muted); }
+
+.notes { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .notes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.notes section { display: grid; gap: 6px; align-content: start; }
+.notes p { font-size: 14px; }
+.src { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
+.src a { color: var(--accent); }
+.src ul { margin: 0; padding-left: 1.2em; }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "江戸時代の1両は今のいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "日本銀行の貨幣博物館の答えは「簡単には言えません」です。お米で測るか、大工の手間賃で測るか、そばで測るかで、1両の値段が大きく変わるからです。博物館のFAQでは、米価から計算した1両は江戸初期で約10万円前後、中〜後期で4〜6万円、幕末で約4千円〜1万円ほどとしています。"}}, {"@type": "Question", "name": "お米で測ると1両はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "博物館は、2024年の米5kg約2,700円で「約81,000円」と計算しています。このページでは東京都区部のコシヒカリ5kgの値段（総務省 小売物価統計）を150kg分にした額で、この2年の動きも出しています。"}}, {"@type": "Question", "name": "両・分・朱・文はどういう関係ですか？", "acceptedAnswer": {"@type": "Answer", "text": "金は1両＝4分＝16朱の4進法、銭は1枚＝1文で1,000文＝1貫文、銀は重さの匁（1匁≒3.75g）で数えました。文と匁を両に直すときは、金・銀・銭の交換の相場で変わります。"}}, {"@type": "Question", "name": "1両は何文でしたか？", "acceptedAnswer": {"@type": "Answer", "text": "金・銀・銭の交換には幕府の公定相場がありましたが、実際の相場は毎日動いていました。幕末には、1両が8,000文を上回っていました。このページでは相場を選んで計算できます。"}}, {"@type": "Question", "name": "明治の1円は今のいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "明治34年（1901年）からは、日本銀行が物価の上がり方で昔の円を今の円に直す計算を示しています。企業物価指数と消費者物価指数のどちらを使うかで答えが変わるので、日本銀行も「あくまでも参考計数」としています。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">昔を調べる道具</a> &raquo;
+    <span aria-current="page">1両は今のいくら</span>
+  </nav>
+
+  <header class="head">
+    <h1>1両は今のいくら</h1>
+    <p class="lede">日本銀行の貨幣博物館の答えは「簡単には言えません」です。お米で測るか、大工の手間賃で測るか、そばで測るかで、1両の値段が大きく変わるからです。博物館が示している江戸の数字に、今の値段を当てはめて計算します。今の値段は書き換えられます。</p>
+    <div class="hero" aria-live="polite">
+      <span class="k">今の値段で計算すると、1両は</span>
+      <span class="v" id="heroV">—</span>
+      <span class="k" id="heroK"></span>
+    </div>
+  </header>
+
+  <section class="card" aria-labelledby="h-m">
+    <h2 id="h-m">物差しごとの1両</h2>
+    <div class="field"><span class="lab">1両は何文か（三貨の相場）</span>
+      <div class="chips" role="group" aria-label="1両は何文か" id="rates"></div>
+      <span class="cap">そば・卵など「文」の値段で数える物差しは、この相場で数が変わります。お米と大工は「1両で買えた量」なので変わりません。</span>
+    </div>
+    <div class="mlist" id="mlist"></div>
+    <p class="cap">江戸の数字は貨幣博物館の例です。今の値段の初期値は、総務省の小売物価統計の東京都区部・2025年平均です（卵は10個入りの値段÷10）。団子・饅頭・豆腐・油揚げは、統計の単位が重さなので、お店の1個の値段を入れてください。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-k">
+    <h2 id="h-k">小判の金で測ると</h2>
+    <p>江戸時代には、金の割合（品位）がちがう小判が10種類作られました。博物館が挙げている4種類について、小判1枚に入っている金を今の金の値段で計算します。</p>
+    <div class="ctrl">
+      <div class="field"><label for="gold">金1gの値段</label>
+        <div style="display:flex;align-items:center;gap:6px"><input type="number" id="gold" min="0" step="any" inputmode="decimal"><span>円</span></div>
+      </div>
+      <p class="cap" id="goldCap"></p>
+    </div>
+    <div class="koban" id="koban"></div>
+    <p class="cap">小判は枚数で使うお金で、金の量で値打ちが決まっていたわけではありません（貨幣博物館）。同じ「1両」でも、時代によって入っている金の量がちがう、という見方のための計算です。</p>
+  </section>
+
+  <section class="card chart" aria-labelledby="h-r">
+    <h2 id="h-r">お米で測った1両は、この2年でこう動いた</h2>
+    <p id="riceLede"></p>
+    <div id="riceChart"></div>
+    <p class="cap">東京都区部のコシヒカリ5kgの値段（総務省 小売物価統計、月ごと）を150kg分にした額です。博物館は2024年の米5kg約2,700円で「約81,000円」と計算しています。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-c">
+    <h2 id="h-c">両・分・朱・文を今の円に</h2>
+    <p class="cap">金は1両＝4分＝16朱の4進法、銭は1枚＝1文で1,000文＝1貫文、銀は重さの匁（1匁≒3.75g）で数えました。文と匁は、上の「1両は何文か」の相場で両に直します。</p>
+    <div class="chips" role="group" aria-label="よく出てくる額" id="quick"></div>
+    <div class="units">
+      <div class="field"><label for="u-ryo">両</label><input type="number" id="u-ryo" min="0" step="any" inputmode="decimal"></div>
+      <div class="field"><label for="u-bu">分</label><input type="number" id="u-bu" min="0" step="any" inputmode="decimal"></div>
+      <div class="field"><label for="u-shu">朱</label><input type="number" id="u-shu" min="0" step="any" inputmode="decimal"></div>
+      <div class="field"><label for="u-kan">貫文</label><input type="number" id="u-kan" min="0" step="any" inputmode="decimal"></div>
+      <div class="field"><label for="u-mon">文</label><input type="number" id="u-mon" min="0" step="any" inputmode="decimal"></div>
+    </div>
+    <div class="out" aria-live="polite">
+      <p class="tot" id="cTot"></p>
+      <p class="eq" id="cEq"></p>
+      <div class="yenlist" id="cYen"></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-e">
+    <h2 id="h-e">江戸のモノの値段を今の円に</h2>
+    <div class="field"><span class="lab">どの物差しで測るか</span>
+      <div class="chips" role="group" aria-label="物差し" id="eMeasure"></div>
+    </div>
+    <p class="onemon" id="eOne"></p>
+    <div class="twocol">
+      <div>
+        <h3>モノの値段（19世紀前半の一例）</h3>
+        <table class="t"><thead><tr><th>品</th><th>量</th><th class="n" style="text-align:right">江戸</th><th style="text-align:right">今の円</th></tr></thead><tbody id="eTable"></tbody></table>
+      </div>
+      <div>
+        <h3>賃金の一例</h3>
+        <table class="t"><thead><tr><th>仕事</th><th>期間</th><th style="text-align:right">江戸</th><th style="text-align:right">今の円</th></tr></thead><tbody id="wTable"></tbody></table>
+        <p class="cap" style="margin-top:8px">ある時・ある場所の例を、博物館がいくつかの史料から集めたものです（関東の農村、19世紀前半）。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card meiji" aria-labelledby="h-y">
+    <h2 id="h-y">明治から令和のお金は、今のいくら</h2>
+    <p>円が生まれたのは明治4年（1871年）の新貨条例です。明治34年（1901年）からは、日本銀行が物価の上がり方で昔の円を今の円に直す計算を示しています。</p>
+    <div class="ctrl">
+      <div class="field"><label for="yYear">年</label><select id="yYear"></select></div>
+      <div class="field"><label for="yAmt">金額</label>
+        <div style="display:flex;align-items:center;gap:6px"><input type="number" id="yAmt" min="0" step="any" inputmode="decimal" value="1"><span>円</span></div>
+      </div>
+    </div>
+    <div class="res" id="yRes" aria-live="polite"></div>
+    <p class="cap" id="yCap"></p>
+  </section>
+
+  <section class="card" aria-labelledby="h-n">
+    <h2 id="h-n">数字を見るときの注意</h2>
+    <div class="notes">
+      <section>
+        <h3>物差しで何倍もちがう</h3>
+        <p>江戸と今では、暮らしも作り方もちがいます。江戸では手に入りにくかったモノが、今は安く量産されていることもあります。博物館は傘を例に挙げています。江戸の傘は竹と和紙で、すべて手作業で作りました。今の洋傘は、材料も作り方も機械で量産されています。そのまま値段を比べると、誤解を招きやすくなります。</p>
+      </section>
+      <section>
+        <h3>江戸の260年でも変わる</h3>
+        <p>モノの値段は時期によって大きくちがい、豊作・不作や土地によっても変わりました。幕末の開港後は、1年のうちにも大きく上がっています。博物館のFAQでは、米価から計算した1両は江戸初期で約10万円前後、中〜後期で4〜6万円、幕末で約4千円〜1万円ほどとしています（計算に使った今の米の値段は書かれていません）。</p>
+      </section>
+      <section>
+        <h3>三貨の相場は毎日動いた</h3>
+        <p>金・銀・銭の交換には幕府の公定相場がありました。それでも実際の相場は毎日動いていました。そば1杯16文でも、1両が何文かで1両あたりの杯数は変わります。幕末には、1両が8,000文を上回っていました。</p>
+      </section>
+      <section>
+        <h3>お米と大工について</h3>
+        <p>江戸の米価は玄米の値段で、今の統計の値段は精米です（博物館も同じやり方の概算です）。大工について、博物館は厚生労働省の統計の大工の日当（約18,000円、2024年）で計算しています。ここでは小売物価統計の「大工手間代」（家屋修理、常用1人分、1日）を初期値にしています。これは雇う側が払う額で、日当より高くなります。</p>
+      </section>
+      <section>
+        <h3>明治以降の円</h3>
+        <p>日本銀行のやり方のとおり、令和7年（2025年）の物価が、その年の何倍かで計算します。企業物価指数は、企業どうしで取引するモノの値段の指数です。消費者物価指数は、お店で買うモノとサービスの値段の指数です。どちらを使うかで答えが変わるので、日本銀行も「あくまでも参考計数」としています。</p>
+      </section>
+    </div>
+  </section>
+
+  <footer class="src">
+    <span>出典（2026年11月16日に確認）</span>
+    <ul>
+      <li><a href="https://www.imes.boj.or.jp/cm/history/edojidaino1ryowa/index.html" target="_blank" rel="noopener">日本銀行金融研究所 貨幣博物館「江戸時代の1両は今のいくら？―昔のお金の現在価値―」</a>（物差しの数字・三貨の公定相場・小判の重さと品位・江戸のモノの値段と賃金）</li>
+      <li><a href="https://www.imes.boj.or.jp/cm/history/historyfaq/answer.html" target="_blank" rel="noopener">同「お金の歴史に関するFAQ（回答）」</a>（1両＝4分＝16朱、1,000文＝1貫文、新貨条例）</li>
+      <li><a href="https://www.boj.or.jp/about/education/oshiete/history/j12.htm" target="_blank" rel="noopener">日本銀行「教えて！にちぎん 昭和40年の1万円を、今のお金の価値に換算するとどの位になりますか？」</a>（企業物価指数・消費者物価指数の表、2026年2月時点）</li>
+      <li><a href="https://www.stat.go.jp/data/kouri/doukou/3.html" target="_blank" rel="noopener">総務省統計局「小売物価統計調査（動向編）」</a>（東京都区部の2024年・2025年の月別と年平均、e-Stat 第1表）</li>
+      <li><a href="https://gold.tanaka.co.jp/commodity/souba/d-gold.php" target="_blank" rel="noopener">田中貴金属工業「金価格推移」</a>（金の店頭小売価格、税込）</li>
+    </ul>
+  </footer>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../shakkan/">尺貫法の換算</a></li>
+      <li><a href="../../birthday-fortune/edo-jikoku/">江戸の時刻と今の時計</a></li>
+      <li><a href="../">昔を調べる道具 一覧</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>江戸時代の1両は今のいくらですか？</summary>
+      <p>日本銀行の貨幣博物館の答えは「簡単には言えません」です。お米で測るか、大工の手間賃で測るか、そばで測るかで、1両の値段が大きく変わるからです。博物館のFAQでは、米価から計算した1両は江戸初期で約10万円前後、中〜後期で4〜6万円、幕末で約4千円〜1万円ほどとしています。</p>
+    </details>
+    <details>
+      <summary>お米で測ると1両はいくらですか？</summary>
+      <p>博物館は、2024年の米5kg約2,700円で「約81,000円」と計算しています。このページでは東京都区部のコシヒカリ5kgの値段（総務省 小売物価統計）を150kg分にした額で、この2年の動きも出しています。</p>
+    </details>
+    <details>
+      <summary>両・分・朱・文はどういう関係ですか？</summary>
+      <p>金は1両＝4分＝16朱の4進法、銭は1枚＝1文で1,000文＝1貫文、銀は重さの匁（1匁≒3.75g）で数えました。文と匁を両に直すときは、金・銀・銭の交換の相場で変わります。</p>
+    </details>
+    <details>
+      <summary>1両は何文でしたか？</summary>
+      <p>金・銀・銭の交換には幕府の公定相場がありましたが、実際の相場は毎日動いていました。幕末には、1両が8,000文を上回っていました。このページでは相場を選んで計算できます。</p>
+    </details>
+    <details>
+      <summary>明治の1円は今のいくらですか？</summary>
+      <p>明治34年（1901年）からは、日本銀行が物価の上がり方で昔の円を今の円に直す計算を示しています。企業物価指数と消費者物価指数のどちらを使うかで答えが変わるので、日本銀行も「あくまでも参考計数」としています。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>江戸の数字は日本銀行金融研究所 貨幣博物館の例です。今の値段の初期値は総務省の小売物価統計などによるもので、書き換えて計算できます。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+<script>
+// 1両は今のいくら — 計算
+// 物差しと江戸側の数字は、日本銀行金融研究所 貨幣博物館「江戸時代の1両は今のいくら？―昔のお金の現在価値―」と
+// 同館「お金の歴史に関するFAQ」A4（1両＝4分＝16朱、1,000文＝1貫文、1匁≒3.75g）のとおり。
+// 明治以降の円は、日本銀行「教えて！にちぎん」（昭和40年の1万円）の表と計算のしかたのとおり。
+
+// 三貨の公定相場（貨幣博物館）。幕末は公定ではなく実勢で「8,000文を上回る」
+const RATES = [
+  { id: 'early', label: '江戸初期', sub: '1609年〜', mon: 4000, monme: 50 },
+  { id: 'mid', label: '中期', sub: '1700年〜', mon: 4000, monme: 60 },
+  { id: 'late', label: '後期', sub: '1842年〜', mon: 6500, monme: 60 },
+  { id: 'bakumatsu', label: '幕末の実勢', sub: '8,000文を上回る', mon: 8000, monme: null },
+];
+
+// 物差し。kind: 'fixed' は文の相場に関係しない（1両で買えた量が決まっている）、'mon' は文の値段から数える
+const MEASURES = [
+  { id: 'kome', name: 'お米', kind: 'fixed', edo: '米1石（約150kg）＝1両', when: '18世紀', per: 150 / 5,
+    todayUnit: '5kgの値段', stat: '1001' },
+  { id: 'daiku', name: '大工', kind: 'fixed', edo: '1両で大工を23人、1日雇えた', when: '18世紀後半', per: 23,
+    todayUnit: '1人・1日の値段', stat: '3172' },
+  { id: 'soba', name: 'そば', kind: 'mon', edo: '1杯16文', when: '江戸中〜後期', mon: 16, todayUnit: '1杯（1枚）', stat: '2103' },
+  { id: 'tamago', name: '卵', kind: 'mon', edo: '1個7文', when: '19世紀前半・武蔵国', mon: 7, todayUnit: '1個', stat: '1341', statDiv: 10 },
+  { id: 'kasa', name: '傘', kind: 'mon', edo: '1本250文', when: '19世紀前半・武蔵国', mon: 250, todayUnit: '1本', stat: '9701' },
+  { id: 'dango', name: '団子', kind: 'mon', edo: '1本4文（4つ刺し）', when: '19世紀前半・武蔵国', mon: 4, todayUnit: '1本' },
+  { id: 'manju', name: '饅頭', kind: 'mon', edo: '1個3文', when: '19世紀前半・武蔵国', mon: 3, todayUnit: '1個', hint: '1702' },
+  { id: 'tofu', name: '豆腐', kind: 'mon', edo: '1丁24文', when: '19世紀前半・武蔵国', mon: 24, todayUnit: '1丁', hint: '1471' },
+  { id: 'abura', name: '油揚げ', kind: 'mon', edo: '1枚4文', when: '19世紀前半・武蔵国', mon: 4, todayUnit: '1枚', hint: '1472' },
+];
+
+// 小判（貨幣博物館のコラム。重さと品位から金の量を出す）
+const KOBAN = [
+  { name: '慶長小判', era: '慶長', span: '1596〜1615', w: 17.9, q: 0.86, museumGram: 15 },
+  { name: '元禄小判', era: '元禄', span: '1688〜1704', w: 17.9, q: 0.57, museumGram: 10 },
+  { name: '天保小判', era: '天保', span: '1830〜1844', w: 11.3, q: 0.57, museumGram: 6 },
+  { name: '万延小判', era: '万延', span: '1860〜1861', w: 3.3, q: 0.57, museumGram: 2 },
+];
+
+// 江戸時代のモノの値段（19世紀前半の一例、関東農村）と賃金の一例
+const EDO_PRICES = [
+  ['長いも', '1本', 108], ['椎茸', '10個', 45], ['ゆず', '1個', 16], ['こんにゃく', '1丁', 8], ['醤油', '1升', 83],
+  ['うり', '1つ', 8], ['熊手', '1本', 35], ['草履', '1足', 12], ['髪結', '', 16], ['蓮根', '1本', 78],
+  ['鰹節', '1本', 124], ['柿', '1個', 6], ['酒', '1升', 200], ['酢', '1升', 124], ['ろうそく', '60本', 100],
+  ['鮭', '1本', 250], ['日傘', '1本', 188],
+];
+const EDO_WAGES = [
+  { name: '武家の下女奉公人', per: '1年', ryo: [2, 3] },
+  { name: '町方の奉公人（男性）', per: '1年', ryo: [2, 2] },
+  { name: '町方の奉公人（女性）', per: '1年', ryo: [1, 1] },
+  { name: '料理人の賃金', per: '1日', mon: 300 },
+];
+
+function rateById(id) {
+  const r = RATES.find((x) => x.id === id);
+  if (!r) throw new Error('相場がない: ' + id);
+  return r;
+}
+
+// 1両で買える数（fixed は per そのもの、mon は 文の相場 ÷ 1つの文）
+function countPerRyo(m, rateMon) {
+  return m.kind === 'fixed' ? m.per : rateMon / m.mon;
+}
+
+// 1両は今の何円か。price は今の値段（todayUnit あたり）。値段が無ければ null
+function ryoYen(m, price, rateMon) {
+  if (!(price > 0)) return null;
+  return countPerRyo(m, rateMon) * price;
+}
+
+// 小判1枚の金の量（g）と、今の金の値段での円
+function kobanGold(k) { return k.w * k.q; }
+function kobanYen(k, yenPerGram) { return yenPerGram > 0 ? kobanGold(k) * yenPerGram : null; }
+
+// 両・分・朱・貫・文 → 両（小数）。文は相場で両に直す
+function toRyo(a, rateMon) {
+  const n = (v) => (Number.isFinite(+v) && +v > 0 ? +v : 0);
+  return n(a.ryo) + n(a.bu) / 4 + n(a.shu) / 16 + (n(a.kan) * 1000 + n(a.mon)) / rateMon;
+}
+
+// 両（小数）→ 両・分・朱と、朱に満たない分の文
+function splitRyo(x, rateMon) {
+  const shuAll = Math.floor(x * 16 + 1e-9);
+  const ryo = Math.floor(shuAll / 16);
+  const bu = Math.floor((shuAll % 16) / 4);
+  const shu = shuAll % 4;
+  const restMon = Math.round((x - shuAll / 16) * rateMon);
+  return { ryo, bu, shu, mon: restMon };
+}
+
+// 明治以降の円 → 2025年（令和7年）の円。企業物価は1960年からは国内企業物価指数、それより前は戦前基準指数
+function yenNow(index, year, amount) {
+  const by = new Map(index.map((r) => [r.year, r]));
+  const r = by.get(year);
+  const last = index[index.length - 1];
+  if (!r) return null;
+  const kigyo = year >= 1960 && r.kigyo2020
+    ? { ratio: last.kigyo2020 / r.kigyo2020, name: '国内企業物価指数', from: r.kigyo2020, to: last.kigyo2020 }
+    : { ratio: last.senzen / r.senzen, name: '企業物価指数（戦前基準指数）', from: r.senzen, to: last.senzen };
+  const cpi = r.cpiExRent
+    ? { ratio: last.cpiExRent / r.cpiExRent, name: '消費者物価指数（持家の帰属家賃を除く総合）', from: r.cpiExRent, to: last.cpiExRent }
+    : null;
+  return {
+    year, toYear: last.year, amount,
+    kigyo: { ...kigyo, yen: amount * kigyo.ratio },
+    cpi: cpi ? { ...cpi, yen: amount * cpi.ratio } : null,
+  };
+}
+
+const RYOU = { RATES, MEASURES, KOBAN, EDO_PRICES, EDO_WAGES, rateById, countPerRyo, ryoYen, kobanGold, kobanYen, toRyo, splitRyo, yenNow };
+if (typeof module !== 'undefined') module.exports = RYOU;
+const DATA = {"prices":{"year":2025,"area":"東京都区部","source":"総務省統計局「小売物価統計調査（動向編）」2025年 年平均（e-Stat 第1表）","items":{"1001":{"品目":"うるち米","銘柄":"国内産，精米，単一原料米（産地，品種及び産年が同一のもの），袋入り（5kg入り），「コシヒカリ」","単位":"1袋","円":4928},"1341":{"品目":"鶏卵","銘柄":"白色卵，パック詰（10個入り），サイズ混合，〔卵重〕「MS52g～LL76g未満」，「MS52g～L70g未満」又は「M58g～L70g未満」","単位":"1パック","円":307},"1471":{"品目":"豆腐","銘柄":"木綿豆腐，並","単位":"1kg","円":283},"1472":{"品目":"油揚げ","銘柄":"薄揚げ","単位":"1kg","円":1240},"1702":{"品目":"まんじゅう","銘柄":"蒸しまんじゅう，小麦粉製，あずきあん入り，普通品","単位":"100g","円":147},"2103":{"品目":"日本そば（外食）","銘柄":"もりそば，ざるそば又はせいろそば，並，持ち帰りは除く","単位":"1枚","円":759},"3172":{"品目":"大工手間代","銘柄":"家屋修理手間代，常用1人分","単位":"1日","円":23830},"9701":{"品目":"傘","銘柄":"男性用，洋傘，長傘，合成樹脂製の手元（ハンドル），ポリエステル100％，〔親骨の長さ〕「65cm」又は「70cm」，ジャンプ式，普通品","単位":"1本","円":2081}}},"riceMonthly":[{"ym":"2024-01","yen":2440},{"ym":"2024-02","yen":2441},{"ym":"2024-03","yen":2470},{"ym":"2024-04","yen":2384},{"ym":"2024-05","yen":2490},{"ym":"2024-06","yen":2561},{"ym":"2024-07","yen":2683},{"ym":"2024-08","yen":2871},{"ym":"2024-09","yen":3285},{"ym":"2024-10","yen":3787},{"ym":"2024-11","yen":3985},{"ym":"2024-12","yen":4018},{"ym":"2025-01","yen":4185},{"ym":"2025-02","yen":4363},{"ym":"2025-03","yen":4679},{"ym":"2025-04","yen":4770},{"ym":"2025-05","yen":4970},{"ym":"2025-06","yen":5072},{"ym":"2025-07","yen":5036},{"ym":"2025-08","yen":4949},{"ym":"2025-09","yen":4879},{"ym":"2025-10","yen":5421},{"ym":"2025-11","yen":5448},{"ym":"2025-12","yen":5366}],"riceAvg":{"2024":2951,"2025":4928},"index":[{"year":1901,"wareki":"明治34年","kigyo2020":null,"senzen":0.469,"cpi":null,"cpiExRent":null},{"year":1902,"wareki":"明治35年","kigyo2020":null,"senzen":0.474,"cpi":null,"cpiExRent":null},{"year":1903,"wareki":"明治36年","kigyo2020":null,"senzen":0.504,"cpi":null,"cpiExRent":null},{"year":1904,"wareki":"明治37年","kigyo2020":null,"senzen":0.53,"cpi":null,"cpiExRent":null},{"year":1905,"wareki":"明治38年","kigyo2020":null,"senzen":0.569,"cpi":null,"cpiExRent":null},{"year":1906,"wareki":"明治39年","kigyo2020":null,"senzen":0.586,"cpi":null,"cpiExRent":null},{"year":1907,"wareki":"明治40年","kigyo2020":null,"senzen":0.632,"cpi":null,"cpiExRent":null},{"year":1908,"wareki":"明治41年","kigyo2020":null,"senzen":0.609,"cpi":null,"cpiExRent":null},{"year":1909,"wareki":"明治42年","kigyo2020":null,"senzen":0.581,"cpi":null,"cpiExRent":null},{"year":1910,"wareki":"明治43年","kigyo2020":null,"senzen":0.588,"cpi":null,"cpiExRent":null},{"year":1911,"wareki":"明治44年","kigyo2020":null,"senzen":0.61,"cpi":null,"cpiExRent":null},{"year":1912,"wareki":"明治45年","kigyo2020":null,"senzen":0.646,"cpi":null,"cpiExRent":null},{"year":1913,"wareki":"大正2年","kigyo2020":null,"senzen":0.647,"cpi":null,"cpiExRent":null},{"year":1914,"wareki":"大正3年","kigyo2020":null,"senzen":0.618,"cpi":null,"cpiExRent":null},{"year":1915,"wareki":"大正4年","kigyo2020":null,"senzen":0.625,"cpi":null,"cpiExRent":null},{"year":1916,"wareki":"大正5年","kigyo2020":null,"senzen":0.756,"cpi":null,"cpiExRent":null},{"year":1917,"wareki":"大正6年","kigyo2020":null,"senzen":0.951,"cpi":null,"cpiExRent":null},{"year":1918,"wareki":"大正7年","kigyo2020":null,"senzen":1.246,"cpi":null,"cpiExRent":null},{"year":1919,"wareki":"大正8年","kigyo2020":null,"senzen":1.526,"cpi":null,"cpiExRent":null},{"year":1920,"wareki":"大正9年","kigyo2020":null,"senzen":1.678,"cpi":null,"cpiExRent":null},{"year":1921,"wareki":"大正10年","kigyo2020":null,"senzen":1.296,"cpi":null,"cpiExRent":null},{"year":1922,"wareki":"大正11年","kigyo2020":null,"senzen":1.266,"cpi":null,"cpiExRent":null},{"year":1923,"wareki":"大正12年","kigyo2020":null,"senzen":1.288,"cpi":null,"cpiExRent":null},{"year":1924,"wareki":"大正13年","kigyo2020":null,"senzen":1.336,"cpi":null,"cpiExRent":null},{"year":1925,"wareki":"大正14年","kigyo2020":null,"senzen":1.305,"cpi":null,"cpiExRent":null},{"year":1926,"wareki":"大正15年","kigyo2020":null,"senzen":1.157,"cpi":null,"cpiExRent":null},{"year":1927,"wareki":"昭和2年","kigyo2020":null,"senzen":1.099,"cpi":null,"cpiExRent":null},{"year":1928,"wareki":"昭和3年","kigyo2020":null,"senzen":1.106,"cpi":null,"cpiExRent":null},{"year":1929,"wareki":"昭和4年","kigyo2020":null,"senzen":1.075,"cpi":null,"cpiExRent":null},{"year":1930,"wareki":"昭和5年","kigyo2020":null,"senzen":0.885,"cpi":null,"cpiExRent":null},{"year":1931,"wareki":"昭和6年","kigyo2020":null,"senzen":0.748,"cpi":null,"cpiExRent":null},{"year":1932,"wareki":"昭和7年","kigyo2020":null,"senzen":0.83,"cpi":null,"cpiExRent":null},{"year":1933,"wareki":"昭和8年","kigyo2020":null,"senzen":0.951,"cpi":null,"cpiExRent":null},{"year":1934,"wareki":"昭和9年","kigyo2020":null,"senzen":0.969,"cpi":null,"cpiExRent":null},{"year":1935,"wareki":"昭和10年","kigyo2020":null,"senzen":0.994,"cpi":null,"cpiExRent":null},{"year":1936,"wareki":"昭和11年","kigyo2020":null,"senzen":1.036,"cpi":null,"cpiExRent":null},{"year":1937,"wareki":"昭和12年","kigyo2020":null,"senzen":1.258,"cpi":null,"cpiExRent":null},{"year":1938,"wareki":"昭和13年","kigyo2020":null,"senzen":1.327,"cpi":null,"cpiExRent":null},{"year":1939,"wareki":"昭和14年","kigyo2020":null,"senzen":1.466,"cpi":null,"cpiExRent":null},{"year":1940,"wareki":"昭和15年","kigyo2020":null,"senzen":1.641,"cpi":null,"cpiExRent":null},{"year":1941,"wareki":"昭和16年","kigyo2020":null,"senzen":1.758,"cpi":null,"cpiExRent":null},{"year":1942,"wareki":"昭和17年","kigyo2020":null,"senzen":1.912,"cpi":null,"cpiExRent":null},{"year":1943,"wareki":"昭和18年","kigyo2020":null,"senzen":2.046,"cpi":null,"cpiExRent":null},{"year":1944,"wareki":"昭和19年","kigyo2020":null,"senzen":2.319,"cpi":null,"cpiExRent":null},{"year":1945,"wareki":"昭和20年","kigyo2020":null,"senzen":3.503,"cpi":null,"cpiExRent":null},{"year":1946,"wareki":"昭和21年","kigyo2020":null,"senzen":16.27,"cpi":null,"cpiExRent":null},{"year":1947,"wareki":"昭和22年","kigyo2020":null,"senzen":48.15,"cpi":null,"cpiExRent":5.3},{"year":1948,"wareki":"昭和23年","kigyo2020":null,"senzen":127.9,"cpi":null,"cpiExRent":9.7},{"year":1949,"wareki":"昭和24年","kigyo2020":null,"senzen":208.8,"cpi":null,"cpiExRent":12.8},{"year":1950,"wareki":"昭和25年","kigyo2020":null,"senzen":246.8,"cpi":null,"cpiExRent":11.9},{"year":1951,"wareki":"昭和26年","kigyo2020":null,"senzen":342.5,"cpi":null,"cpiExRent":14},{"year":1952,"wareki":"昭和27年","kigyo2020":null,"senzen":349.2,"cpi":null,"cpiExRent":14.8},{"year":1953,"wareki":"昭和28年","kigyo2020":null,"senzen":351.6,"cpi":null,"cpiExRent":15.7},{"year":1954,"wareki":"昭和29年","kigyo2020":null,"senzen":349.2,"cpi":null,"cpiExRent":16.7},{"year":1955,"wareki":"昭和30年","kigyo2020":null,"senzen":343,"cpi":null,"cpiExRent":16.6},{"year":1956,"wareki":"昭和31年","kigyo2020":null,"senzen":358,"cpi":null,"cpiExRent":16.6},{"year":1957,"wareki":"昭和32年","kigyo2020":null,"senzen":368.8,"cpi":null,"cpiExRent":17.1},{"year":1958,"wareki":"昭和33年","kigyo2020":null,"senzen":344.8,"cpi":null,"cpiExRent":17.1},{"year":1959,"wareki":"昭和34年","kigyo2020":null,"senzen":348.3,"cpi":null,"cpiExRent":17.2},{"year":1960,"wareki":"昭和35年","kigyo2020":48,"senzen":352.1,"cpi":null,"cpiExRent":17.9},{"year":1961,"wareki":"昭和36年","kigyo2020":48.5,"senzen":355.7,"cpi":null,"cpiExRent":18.8},{"year":1962,"wareki":"昭和37年","kigyo2020":47.7,"senzen":349.7,"cpi":null,"cpiExRent":20.1},{"year":1963,"wareki":"昭和38年","kigyo2020":48.4,"senzen":356,"cpi":null,"cpiExRent":21.6},{"year":1964,"wareki":"昭和39年","kigyo2020":48.5,"senzen":356.7,"cpi":null,"cpiExRent":22.5},{"year":1965,"wareki":"昭和40年","kigyo2020":49,"senzen":359.4,"cpi":null,"cpiExRent":23.9},{"year":1966,"wareki":"昭和41年","kigyo2020":50.1,"senzen":368.1,"cpi":null,"cpiExRent":25.2},{"year":1967,"wareki":"昭和42年","kigyo2020":51.5,"senzen":374.7,"cpi":null,"cpiExRent":26.1},{"year":1968,"wareki":"昭和43年","kigyo2020":52,"senzen":377.9,"cpi":null,"cpiExRent":27.5},{"year":1969,"wareki":"昭和44年","kigyo2020":52.9,"senzen":385.9,"cpi":null,"cpiExRent":29.1},{"year":1970,"wareki":"昭和45年","kigyo2020":54.7,"senzen":399.9,"cpi":30.9,"cpiExRent":31.3},{"year":1971,"wareki":"昭和46年","kigyo2020":54.2,"senzen":396.8,"cpi":32.9,"cpiExRent":33.1},{"year":1972,"wareki":"昭和47年","kigyo2020":55.1,"senzen":400,"cpi":34.5,"cpiExRent":34.6},{"year":1973,"wareki":"昭和48年","kigyo2020":63.8,"senzen":463.3,"cpi":38.6,"cpiExRent":38.7},{"year":1974,"wareki":"昭和49年","kigyo2020":81.4,"senzen":608.7,"cpi":47.5,"cpiExRent":48.1},{"year":1975,"wareki":"昭和50年","kigyo2020":83.6,"senzen":626.8,"cpi":53.1,"cpiExRent":53.8},{"year":1976,"wareki":"昭和51年","kigyo2020":88.3,"senzen":658.4,"cpi":58.1,"cpiExRent":58.9},{"year":1977,"wareki":"昭和52年","kigyo2020":91.2,"senzen":670.8,"cpi":62.8,"cpiExRent":63.6},{"year":1978,"wareki":"昭和53年","kigyo2020":90.7,"senzen":653.8,"cpi":65.5,"cpiExRent":66},{"year":1979,"wareki":"昭和54年","kigyo2020":95.3,"senzen":701.5,"cpi":67.9,"cpiExRent":68.3},{"year":1980,"wareki":"昭和55年","kigyo2020":109.6,"senzen":826.1,"cpi":73.2,"cpiExRent":73.8},{"year":1981,"wareki":"昭和56年","kigyo2020":111.1,"senzen":837.7,"cpi":76.7,"cpiExRent":77.5},{"year":1982,"wareki":"昭和57年","kigyo2020":111.6,"senzen":852.7,"cpi":78.9,"cpiExRent":79.5},{"year":1983,"wareki":"昭和58年","kigyo2020":110.9,"senzen":833.7,"cpi":80.3,"cpiExRent":81},{"year":1984,"wareki":"昭和59年","kigyo2020":111,"senzen":831.5,"cpi":82.2,"cpiExRent":82.8},{"year":1985,"wareki":"昭和60年","kigyo2020":110.2,"senzen":822.4,"cpi":83.8,"cpiExRent":84.5},{"year":1986,"wareki":"昭和61年","kigyo2020":105,"senzen":747.3,"cpi":84.3,"cpiExRent":84.8},{"year":1987,"wareki":"昭和62年","kigyo2020":101.7,"senzen":719.3,"cpi":84.4,"cpiExRent":84.6},{"year":1988,"wareki":"昭和63年","kigyo2020":101.2,"senzen":712.1,"cpi":85,"cpiExRent":85.1},{"year":1989,"wareki":"平成元年","kigyo2020":103,"senzen":730.4,"cpi":86.9,"cpiExRent":87},{"year":1990,"wareki":"平成2年","kigyo2020":104.6,"senzen":745.4,"cpi":89.6,"cpiExRent":89.7},{"year":1991,"wareki":"平成3年","kigyo2020":105.7,"senzen":741.3,"cpi":92.6,"cpiExRent":92.7},{"year":1992,"wareki":"平成4年","kigyo2020":104.7,"senzen":729.3,"cpi":94.1,"cpiExRent":94.2},{"year":1993,"wareki":"平成5年","kigyo2020":103.1,"senzen":708.1,"cpi":95.4,"cpiExRent":95.3},{"year":1994,"wareki":"平成6年","kigyo2020":101.4,"senzen":693.7,"cpi":96,"cpiExRent":95.7},{"year":1995,"wareki":"平成7年","kigyo2020":100.5,"senzen":687.2,"cpi":95.9,"cpiExRent":95.5},{"year":1996,"wareki":"平成8年","kigyo2020":98.9,"senzen":688,"cpi":96,"cpiExRent":95.5},{"year":1997,"wareki":"平成9年","kigyo2020":99.5,"senzen":698.4,"cpi":97.7,"cpiExRent":97},{"year":1998,"wareki":"平成10年","kigyo2020":98,"senzen":687.5,"cpi":98.3,"cpiExRent":97.6},{"year":1999,"wareki":"平成11年","kigyo2020":96.6,"senzen":664.3,"cpi":98,"cpiExRent":97.3},{"year":2000,"wareki":"平成12年","kigyo2020":96.6,"senzen":664.2,"cpi":97.3,"cpiExRent":96.4},{"year":2001,"wareki":"平成13年","kigyo2020":94.4,"senzen":658,"cpi":96.7,"cpiExRent":95.5},{"year":2002,"wareki":"平成14年","kigyo2020":92.5,"senzen":645.7,"cpi":95.8,"cpiExRent":94.5},{"year":2003,"wareki":"平成15年","kigyo2020":91.6,"senzen":637.3,"cpi":95.5,"cpiExRent":94.2},{"year":2004,"wareki":"平成16年","kigyo2020":92.8,"senzen":644.7,"cpi":95.5,"cpiExRent":94.2},{"year":2005,"wareki":"平成17年","kigyo2020":94.3,"senzen":665,"cpi":95.2,"cpiExRent":93.8},{"year":2006,"wareki":"平成18年","kigyo2020":96.4,"senzen":692.7,"cpi":95.5,"cpiExRent":94.1},{"year":2007,"wareki":"平成19年","kigyo2020":98.1,"senzen":711.9,"cpi":95.5,"cpiExRent":94.2},{"year":2008,"wareki":"平成20年","kigyo2020":102.6,"senzen":736.6,"cpi":96.8,"cpiExRent":95.7},{"year":2009,"wareki":"平成21年","kigyo2020":97.2,"senzen":664.4,"cpi":95.5,"cpiExRent":94.3},{"year":2010,"wareki":"平成22年","kigyo2020":97.1,"senzen":668.5,"cpi":94.8,"cpiExRent":93.5},{"year":2011,"wareki":"平成23年","kigyo2020":98.5,"senzen":680.9,"cpi":94.5,"cpiExRent":93.2},{"year":2012,"wareki":"平成24年","kigyo2020":97.7,"senzen":674.4,"cpi":94.5,"cpiExRent":93.3},{"year":2013,"wareki":"平成25年","kigyo2020":98.9,"senzen":711.1,"cpi":94.9,"cpiExRent":93.7},{"year":2014,"wareki":"平成26年","kigyo2020":102.1,"senzen":735.4,"cpi":97.5,"cpiExRent":96.8},{"year":2015,"wareki":"平成27年","kigyo2020":99.7,"senzen":710,"cpi":98.2,"cpiExRent":97.8},{"year":2016,"wareki":"平成28年","kigyo2020":96.2,"senzen":658.2,"cpi":98.1,"cpiExRent":97.7},{"year":2017,"wareki":"平成29年","kigyo2020":98.4,"senzen":687.8,"cpi":98.6,"cpiExRent":98.3},{"year":2018,"wareki":"平成30年","kigyo2020":101,"senzen":710.6,"cpi":99.5,"cpiExRent":99.5},{"year":2019,"wareki":"令和元年","kigyo2020":101.2,"senzen":698.7,"cpi":100,"cpiExRent":100},{"year":2020,"wareki":"令和2年","kigyo2020":100,"senzen":675.5,"cpi":100,"cpiExRent":100},{"year":2021,"wareki":"令和3年","kigyo2020":104.6,"senzen":733.4,"cpi":99.8,"cpiExRent":99.7},{"year":2022,"wareki":"令和4年","kigyo2020":114.9,"senzen":860.4,"cpi":102.3,"cpiExRent":102.7},{"year":2023,"wareki":"令和5年","kigyo2020":119.9,"senzen":877.4,"cpi":105.6,"cpiExRent":106.6},{"year":2024,"wareki":"令和6年","kigyo2020":122.8,"senzen":906.8,"cpi":108.5,"cpiExRent":110},{"year":2025,"wareki":"令和7年","kigyo2020":126.7,"senzen":912.9,"cpi":111.9,"cpiExRent":114}],"gold":{"yenPerGram":22195,"date":"2026-11-16","source":"田中貴金属工業 金の店頭小売価格（税込、09:30公表）"}};
+(() => {
+  const R = RYOU;
+  const $ = (id) => document.getElementById(id);
+  const P = DATA.prices.items;
+  const st = { rate: 'late', price: {}, gold: DATA.gold.yenPerGram, eMeasure: 'kome' };
+  for (const m of R.MEASURES) st.price[m.id] = m.stat ? P[m.stat]['円'] / (m.statDiv || 1) : null;
+
+  const yen = (v) => Math.round(v).toLocaleString('ja-JP') + '円';
+  const man = (v) => {
+    if (v >= 10000) { const x = v / 10000; return (x >= 100 ? Math.round(x).toLocaleString('ja-JP') : x.toFixed(1)) + '万円'; }
+    return Math.round(v).toLocaleString('ja-JP') + '円';
+  };
+  const num = (v, d = 0) => v.toLocaleString('ja-JP', { maximumFractionDigits: d });
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const rateMon = () => R.rateById(st.rate).mon;
+
+  // 相場のボタン
+  $('rates').innerHTML = R.RATES.map((r) =>
+    `<button type="button" class="chip" data-rate="${r.id}" aria-pressed="${r.id === st.rate}">${esc(r.label)} ${num(r.mon)}文 <small>${esc(r.sub)}</small></button>`).join('');
+  $('rates').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-rate]'); if (!b) return;
+    st.rate = b.dataset.rate;
+    for (const x of $('rates').querySelectorAll('button')) x.setAttribute('aria-pressed', String(x === b));
+    renderAll();
+  });
+
+  // 物差しの行
+  $('mlist').innerHTML = R.MEASURES.map((m) => {
+    let stat = '';
+    if (m.stat) {
+      const it = P[m.stat];
+      stat = `統計：${esc(it['品目'])} ${esc(it['単位'])} ${num(it['円'])}円`;
+    } else if (m.hint) {
+      const it = P[m.hint];
+      stat = `参考：統計では${esc(it['品目'])} ${esc(it['単位'])}あたり${num(it['円'])}円`;
+    }
+    const v = st.price[m.id];
+    return `<div class="mrow" data-m="${m.id}">
+      <div><div class="mname">${esc(m.name)}</div><div class="medo">江戸：${esc(m.edo)}（${esc(m.when)}）</div></div>
+      <div class="minput"><div class="row"><label for="p-${m.id}">今の${esc(m.todayUnit)}</label>
+        <input type="number" id="p-${m.id}" min="0" step="any" inputmode="decimal" value="${v == null ? '' : +v.toFixed(2)}"><span>円</span></div>
+        ${stat ? `<div class="stat">${stat}</div>` : ''}</div>
+      <div class="mres"><div class="bar"><span></span></div><div class="yen"></div><div class="cnt"></div></div>
+    </div>`;
+  }).join('');
+  for (const m of R.MEASURES) {
+    $('p-' + m.id).addEventListener('input', (e) => {
+      const v = parseFloat(e.target.value);
+      st.price[m.id] = v > 0 ? v : null;
+      renderAll();
+    });
+  }
+
+  function measureValues() {
+    return R.MEASURES.map((m) => ({ m, v: R.ryoYen(m, st.price[m.id], rateMon()) }));
+  }
+
+  function renderMeasures() {
+    const vals = measureValues();
+    const max = Math.max(...vals.map((x) => x.v || 0), 1);
+    for (const { m, v } of vals) {
+      const row = $('mlist').querySelector(`[data-m="${m.id}"]`);
+      row.querySelector('.bar span').style.width = v ? (v / max * 100).toFixed(1) + '%' : '0';
+      const y = row.querySelector('.yen');
+      y.textContent = v ? yen(v) : '今の値段を入れると出ます';
+      y.classList.toggle('none', !v);
+      const c = R.countPerRyo(m, rateMon());
+      row.querySelector('.cnt').textContent = m.id === 'kome' ? '1両で約150kg（今の5kgの30倍）'
+        : m.id === 'daiku' ? '1両で23人を1日'
+        : `1両で約${num(c, c < 100 ? 1 : 0)}${m.todayUnit.replace(/^1/, '').replace(/（.*$/, '')}（${num(rateMon())}文÷${m.mon}文）`;
+    }
+    const ok = vals.filter((x) => x.v).sort((a, b) => a.v - b.v);
+    if (ok.length >= 2) {
+      const lo = ok[0], hi = ok[ok.length - 1];
+      $('heroV').innerHTML = `${man(lo.v)} <small>〜</small> ${man(hi.v)}`;
+      $('heroK').textContent = `いちばん安いのは${lo.m.name}、高いのは${hi.m.name}で測ったとき。物差しで約${num(hi.v / lo.v, 0)}倍ちがいます（1両＝${num(rateMon())}文で計算）。`;
+    } else {
+      $('heroV').textContent = ok.length ? man(ok[0].v) : '—';
+      $('heroK').textContent = '';
+    }
+  }
+
+  // 小判
+  $('gold').value = st.gold;
+  $('goldCap').textContent = `初期値は${DATA.gold.date.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')}の田中貴金属の店頭小売価格（税込）。金の値段は毎日動きます。`;
+  $('gold').addEventListener('input', (e) => { const v = parseFloat(e.target.value); st.gold = v > 0 ? v : null; renderKoban(); });
+  function renderKoban() {
+    const vals = R.KOBAN.map((k) => ({ k, g: R.kobanGold(k), v: R.kobanYen(k, st.gold) }));
+    const max = Math.max(...vals.map((x) => x.v || 0), 1);
+    $('koban').innerHTML = vals.map(({ k, g, v }) => `<div class="krow">
+      <div class="nm">${esc(k.name)}<small>${esc(k.era)}は${esc(k.span)}年</small></div>
+      <div class="g">重さ${k.w}g × 品位${Math.round(k.q * 100)}% ＝ 金 約${g.toFixed(1)}g</div>
+      <div class="mres"><div class="bar"><span style="width:${v ? (v / max * 100).toFixed(1) : 0}%"></span></div>
+        <div class="yen${v ? '' : ' none'}">${v ? yen(v) : '金の値段を入れると出ます'}</div></div>
+    </div>`).join('');
+  }
+
+  // 米の2年
+  function renderRice() {
+    const pts = DATA.riceMonthly.map((r) => ({ ym: r.ym, v: r.yen / 5 * 150, p: r.yen }));
+    // 画面の幅で描く（縮めると字が小さくなるため）
+    const W = Math.max(300, Math.min(900, Math.round($('riceChart').clientWidth || 640))), H = W < 480 ? 230 : 270, L = 44, Rm = 14, T = 26, B = 34;
+    const ymax = Math.ceil(Math.max(...pts.map((p) => p.v)) / 50000) * 50000;
+    const x = (i) => L + (W - L - Rm) * i / (pts.length - 1);
+    const y = (v) => T + (H - T - B) * (1 - v / ymax);
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="riceT"><title id="riceT">東京都区部のお米の値段で測った1両（2024年1月〜2025年12月）</title>`;
+    for (let v = 0; v <= ymax; v += 50000) s += `<line class="grid" x1="${L}" x2="${W - Rm}" y1="${y(v)}" y2="${y(v)}"/><text class="axis" x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v / 10000}万</text>`;
+    pts.forEach((p, i) => {
+      const [yy, mm] = p.ym.split('-').map(Number);
+      const anchor = i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle';
+      if (mm === 1) s += `<text class="axis" x="${x(i)}" y="${H - 12}" text-anchor="${anchor}">${yy}年1月</text>`;
+      else if ((mm === 7 || i === pts.length - 1) && W >= 480) s += `<text class="axis" x="${x(i)}" y="${H - 12}" text-anchor="${anchor}">${mm}月</text>`;
+    });
+    const path = pts.map((p, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(p.v).toFixed(1)).join(' ');
+    s += `<path class="ar" d="${path} L${x(pts.length - 1)} ${y(0)} L${x(0)} ${y(0)} Z"/><path class="ln" d="${path}"/>`;
+    const iMax = pts.reduce((a, p, i) => (p.v > pts[a].v ? i : a), 0);
+    for (const i of [0, iMax]) {
+      const p = pts[i];
+      s += `<circle class="pt" cx="${x(i)}" cy="${y(p.v)}" r="4"/><text class="lbl" x="${x(i) + (i === 0 ? 6 : -6)}" y="${y(p.v) - 9}" text-anchor="${i === 0 ? 'start' : 'end'}">${man(p.v)}</text>`;
+    }
+    s += '</svg>';
+    $('riceChart').innerHTML = s;
+    const a = pts[0], b = pts[iMax], last = pts[pts.length - 1];
+    const lab = (p) => p.ym.replace(/^(\d+)-0?(\d+)$/, '$1年$2月');
+    $('riceLede').textContent = `同じお米の物差しでも、${lab(a)}は1両＝約${man(a.v)}（5kg ${num(a.p)}円）、${lab(b)}は約${man(b.v)}（5kg ${num(b.p)}円）。今の値段が動くと、1両の値段も動きます。${lab(last)}は約${man(last.v)}でした。`;
+  }
+
+  // 両・分・朱・文
+  const UNITS = ['ryo', 'bu', 'shu', 'kan', 'mon'];
+  const QUICK = [['1文', { mon: 1 }], ['100文', { mon: 100 }], ['1朱', { shu: 1 }], ['1分', { bu: 1 }], ['1両', { ryo: 1 }], ['10両', { ryo: 10 }], ['100両', { ryo: 100 }], ['1,000両', { ryo: 1000 }]];
+  $('quick').innerHTML = QUICK.map(([t], i) => `<button type="button" class="chip" data-q="${i}">${t}</button>`).join('');
+  $('quick').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-q]'); if (!b) return;
+    const a = QUICK[+b.dataset.q][1];
+    for (const u of UNITS) $('u-' + u).value = a[u] || '';
+    renderCalc();
+  });
+  for (const u of UNITS) $('u-' + u).addEventListener('input', renderCalc);
+  $('u-ryo').value = 1;
+  function renderCalc() {
+    const a = Object.fromEntries(UNITS.map((u) => [u, $('u-' + u).value]));
+    const rate = R.rateById(st.rate);
+    const t = R.toRyo(a, rate.mon);
+    const sp = R.splitRyo(t, rate.mon);
+    const parts = [];
+    if (sp.ryo) parts.push(num(sp.ryo) + '両');
+    if (sp.bu) parts.push(sp.bu + '分');
+    if (sp.shu) parts.push(sp.shu + '朱');
+    if (sp.mon) parts.push(num(sp.mon) + '文');
+    const plain = parts.length === 1 && sp.ryo && !sp.bu && !sp.shu && !sp.mon;
+    $('cTot').textContent = t > 0 ? `合わせて ${parts.join(' ') || '0'}` + (plain ? '' : `（${num(t, 4)}両）`) : '金額を入れてください';
+    $('cEq').textContent = t > 0
+      ? `＝ ${num(t * rate.mon)}文` + (rate.monme ? ` ＝ 銀${num(t * rate.monme, 1)}匁` : '') + `（1両＝${num(rate.mon)}文` + (rate.monme ? `＝銀${rate.monme}匁` : '') + ` の相場）`
+      : '';
+    const vals = measureValues().filter((x) => x.v);
+    $('cYen').innerHTML = t > 0 ? vals.map(({ m, v }) => `<div><span class="k">${esc(m.name)}で測ると</span><span class="v">${man(v * t)}</span></div>`).join('') : '';
+  }
+
+  // 江戸のモノの値段
+  function renderEdo() {
+    const avail = measureValues().filter((x) => x.v);
+    if (!avail.find((x) => x.m.id === st.eMeasure)) st.eMeasure = avail.length ? avail[0].m.id : null;
+    $('eMeasure').innerHTML = avail.map(({ m }) => `<button type="button" class="chip" data-e="${m.id}" aria-pressed="${m.id === st.eMeasure}">${esc(m.name)}</button>`).join('');
+    const cur = avail.find((x) => x.m.id === st.eMeasure);
+    if (!cur) { $('eOne').textContent = ''; $('eTable').innerHTML = ''; $('wTable').innerHTML = ''; return; }
+    const oneMon = cur.v / rateMon();
+    $('eOne').innerHTML = `${esc(cur.m.name)}で測ると、1両＝<b>${man(cur.v)}</b>、1文＝<b>約${num(oneMon, oneMon < 10 ? 1 : 0)}円</b>（1両＝${num(rateMon())}文）`;
+    $('eTable').innerHTML = R.EDO_PRICES.map(([n, q, mon]) =>
+      `<tr><td>${esc(n)}</td><td>${esc(q)}</td><td class="n">${mon}文</td><td class="y">${yen(mon * oneMon)}</td></tr>`).join('');
+    $('wTable').innerHTML = R.EDO_WAGES.map((w) => {
+      const edo = w.mon ? `${w.mon}文` : (w.ryo[0] === w.ryo[1] ? `${w.ryo[0]}両` : `${w.ryo[0]}〜${w.ryo[1]}両`);
+      const now = w.mon ? yen(w.mon * oneMon) : (w.ryo[0] === w.ryo[1] ? man(w.ryo[0] * cur.v) : `${man(w.ryo[0] * cur.v)}〜${man(w.ryo[1] * cur.v)}`);
+      return `<tr><td>${esc(w.name)}</td><td>${esc(w.per)}</td><td class="n">${edo}</td><td class="y">${now}</td></tr>`;
+    }).join('');
+  }
+  $('eMeasure').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-e]'); if (!b) return;
+    st.eMeasure = b.dataset.e; renderEdo();
+  });
+
+  // 明治以降
+  const idx = DATA.index;
+  $('yYear').innerHTML = idx.slice().reverse().map((r) => `<option value="${r.year}">${r.year}年（${esc(r.wareki)}）</option>`).join('');
+  $('yYear').value = '1965';
+  $('yYear').addEventListener('change', renderYen);
+  $('yAmt').value = 10000;
+  $('yAmt').addEventListener('input', renderYen);
+  function renderYen() {
+    const year = +$('yYear').value, amt = parseFloat($('yAmt').value);
+    const last = idx[idx.length - 1];
+    if (!(amt > 0)) { $('yRes').innerHTML = ''; $('yCap').textContent = '金額を入れてください。'; return; }
+    const r = R.yenNow(idx, year, amt);
+    const ix = (v) => (v >= 10 ? v.toFixed(1) : String(v)); // 表のとおり 49.0・0.469
+    const box = (k, o) => `<section><span class="k">${k}</span><span class="v">${man(o.yen)}</span><span class="k">${num(o.ratio, o.ratio < 10 ? 2 : 0)}倍（${ix(o.to)}÷${ix(o.from)}）</span></section>`;
+    $('yRes').innerHTML = box('企業物価で直すと', r.kigyo) +
+      (r.cpi ? box('消費者物価で直すと', r.cpi) : `<section><span class="k">消費者物価で直すと</span><span class="k">日本銀行の表では、消費者物価は1947年（昭和22年）からです。</span></section>`);
+    $('yCap').textContent = `${year}年の${num(amt)}円を、${last.year}年（${last.wareki}）の水準に直した額。企業物価は${esc(r.kigyo.name)}、消費者物価は持家の帰属家賃を除く総合を使っています。`;
+  }
+
+  function renderAll() { renderMeasures(); renderCalc(); renderEdo(); }
+  renderAll(); renderKoban(); renderRice(); renderYen();
+  let lastW = $('riceChart').clientWidth;
+  new ResizeObserver(() => { const w = $('riceChart').clientWidth; if (Math.abs(w - lastW) > 8) { lastW = w; renderRice(); } }).observe($('riceChart'));
+})();
+</script>
+</body>
+</html>

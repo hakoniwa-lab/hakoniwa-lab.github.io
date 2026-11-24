@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>旧国名と今の都道府県｜武蔵・上総・信州などが今のどこかを地図で調べる</title>
+<meta name="description" content="墓石や古い戸籍、家系の言い伝えに出てくる「武蔵国」「上総国」が、今のどの都道府県にあたるかを調べます。国名・読み方・「信州」「上州」のような呼び名のどれでも探せて、地図の県を押すとその県にかかっていた国が出ます。五畿七道の一覧とクイズつき。無料・登録不要。">
+<link rel="canonical" href="https://hakoniwalab.com/mukashi/kokumei/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="旧国名と今の都道府県 | HAKONIWA LAB">
+<meta property="og:description" content="武蔵国・上総国・信州は今のどこ？国名・読み方・〇州の呼び名で探せて、地図からも引けます。">
+<meta property="og:url" content="https://hakoniwalab.com/mukashi/kokumei/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 配置: 上に「探す」（国名・読み・〇州で検索→国の札と都道府県のタイル地図）、その下に五畿七道の一覧、クイズ、取り違えやすい所、出典 */
+:root {
+  --bg: #f1f3f5;
+  --surface: #ffffff;
+  --ink: #1b1f24;
+  --muted: #5a616b;
+  --line: #d6dbe1;
+  --accent: #1b6670;
+  --accent-ink: #ffffff;
+  --accent-soft: #dcecee;
+  --tile: #e4e8ec;
+  --tile-ink: #3c434c;
+  --hit: #1b6670;
+  --hit-ink: #ffffff;
+  --pick: #c9a227;
+  --ok: #1d6b45; --ng: #b0302b;
+  --font-head: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-body: "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif;
+  --radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121519; --surface: #1a1e23; --ink: #e5e8ec; --muted: #a1a8b2; --line: #2e343b;
+    --accent: #7cc6cf; --accent-ink: #0b1d20; --accent-soft: #1d3034;
+    --tile: #262c33; --tile-ink: #b9c0c9; --hit: #4fa9b3; --hit-ink: #0b1d20; --pick: #e2c25a;
+    --ok: #7ed3a4; --ng: #f2948d;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121519; --surface: #1a1e23; --ink: #e5e8ec; --muted: #a1a8b2; --line: #2e343b;
+  --accent: #7cc6cf; --accent-ink: #0b1d20; --accent-soft: #1d3034;
+  --tile: #262c33; --tile-ink: #b9c0c9; --hit: #4fa9b3; --hit-ink: #0b1d20; --pick: #e2c25a;
+  --ok: #7ed3a4; --ng: #f2948d;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.75; }
+.wrap {
+  max-width: 1000px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px; display: grid; gap: 22px;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.25; letter-spacing: 0.05em; }
+h2 { font-size: 1.2rem; }
+h3 { font-size: 1rem; }
+p { margin: 0; }
+.head { display: grid; gap: 8px; }
+.lede { color: var(--muted); max-width: 44em; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 14px; min-width: 0; }
+.cap { font-size: 13px; color: var(--muted); }
+input[type="text"] {
+  font: inherit; font-size: 18px; color: var(--ink); background: var(--bg); width: 100%; min-width: 0;
+  border: 1px solid var(--line); border-radius: 10px; padding: 7px 12px;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip {
+  appearance: none; font: inherit; font-size: 14px; cursor: pointer; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 2px 12px; font-family: var(--font-head);
+}
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chip:focus-visible, input:focus-visible, .opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.find { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 820px) { .find { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: start; } }
+.fuda { display: grid; gap: 6px; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.fuda .nm { font-family: var(--font-head); font-size: clamp(2rem, 7vw, 2.8rem); line-height: 1.15; }
+.fuda .nm small { font-size: 0.42em; color: var(--muted); font-family: var(--font-body); margin-left: 8px; }
+.fuda dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; margin: 0; font-size: 14px; }
+.fuda dt { color: var(--muted); }
+.fuda dd { margin: 0; }
+.fuda .prefs { font-family: var(--font-head); font-size: 1.25rem; }
+.map svg { width: 100%; height: auto; display: block; }
+.map .t rect { fill: var(--tile); stroke: var(--surface); stroke-width: 3; cursor: pointer; }
+.map .t text { fill: var(--tile-ink); font-size: 14px; text-anchor: middle; dominant-baseline: central; pointer-events: none; font-family: var(--font-body); }
+.map .t.on rect { fill: var(--hit); }
+.map .t.on text { fill: var(--hit-ink); font-weight: 700; }
+.map .t.sel rect { stroke: var(--pick); stroke-width: 4; }
+.map .t:focus { outline: none; }
+.map .t:focus-visible rect { stroke: var(--pick); stroke-width: 4; }
+.inpref { font-size: 14px; }
+.groups { display: grid; gap: 12px; }
+.group h3 { font-family: var(--font-body); font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.quiz { display: grid; gap: 12px; }
+.qname { font-family: var(--font-head); font-size: clamp(1.8rem, 6vw, 2.4rem); }
+.qname small { font-size: 0.45em; color: var(--muted); font-family: var(--font-body); margin-left: 8px; }
+.opts { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.opt { appearance: none; font: inherit; font-family: var(--font-head); font-size: 16px; text-align: left; cursor: pointer; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.opt:hover { border-color: var(--accent); }
+.opt.right { border-color: var(--ok); color: var(--ok); font-weight: 700; }
+.opt.wrong { border-color: var(--ng); color: var(--ng); }
+.qres { font-size: 14px; min-height: 1.5em; }
+.notes { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 780px) { .notes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.notes section { display: grid; gap: 6px; align-content: start; }
+.notes p { font-size: 14px; }
+.src { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; }
+.src a { color: var(--accent); }
+.src ul { margin: 0; padding-left: 1.2em; }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "武蔵国は今のどこですか？", "acceptedAnswer": {"@type": "Answer", "text": "今の埼玉県・東京都・神奈川県にまたがります。このページで「今の都道府県」に挙げた県は、国の一部が入っている県も含みます。県の中のどの市町村かまでは示していません。"}}, {"@type": "Question", "name": "「信州」「上州」のような呼び名でも探せますか？", "acceptedAnswer": {"@type": "Answer", "text": "探せます。国名、読み方、「〇州」の呼び名のどれでも探せます。同じ「〇州」が2つ以上の国を指すこともあるので、候補を並べて出します。"}}, {"@type": "Question", "name": "五畿七道とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "昔の国は、都のまわりの「五畿」と、そこから延びる「七道」に分けられていました。北海道の11国は1869年（明治2年）に置かれたものです。"}}, {"@type": "Question", "name": "陸奥国は今の東北地方全体ですか？", "acceptedAnswer": {"@type": "Answer", "text": "陸奥国と出羽国は1869年（明治2年）に、陸奥・陸中・陸前・岩代・磐城と、羽前・羽後に分けられました。このページの陸奥国は分けたあとの国（今の青森県と岩手県の一部）です。"}}, {"@type": "Question", "name": "沖縄県にあたる旧国名はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。沖縄は琉球王国だったので、令制国（律令の国）がありません。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">昔を調べる道具</a> &raquo;
+    <span aria-current="page">旧国名と今の都道府県</span>
+  </nav>
+
+  <header class="head">
+    <h1>旧国名と今の都道府県</h1>
+    <p class="lede">墓石や古い戸籍、家系の言い伝えに出てくる「武蔵国」「上総国」が、いまのどの都道府県にあたるかを調べます。国名、読み方、「信州」「上州」のような呼び名のどれでも探せます。地図の県を押すと、その県にかかっていた国が出ます。</p>
+  </header>
+
+  <section class="card" aria-labelledby="h-find">
+    <h2 id="h-find">探す</h2>
+    <input type="text" id="q" value="武蔵" placeholder="例：上総 / かずさ / 信州" autocomplete="off" aria-label="国名・読み・〇州">
+    <div class="chips" id="hits" aria-live="polite"></div>
+    <div class="find">
+      <div class="fuda" id="fuda"></div>
+      <div class="map">
+        <svg id="map" viewBox="0 0 720 480" role="img" aria-label="都道府県のタイル地図。選んだ国にかかる県が色付きになります"></svg>
+        <p class="inpref" id="inpref"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-list">
+    <h2 id="h-list">五畿七道の一覧</h2>
+    <p class="cap">昔の国は、都のまわりの「五畿」と、そこから延びる「七道」に分けられていました。北海道の11国は1869年（明治2年）に置かれたものです。</p>
+    <div class="groups" id="groups"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-quiz">
+    <h2 id="h-quiz">クイズ　この国はいまのどこ？</h2>
+    <div class="quiz">
+      <p class="qname" id="qname"></p>
+      <div class="opts" id="opts"></div>
+      <p class="qres" id="qres" aria-live="polite"></p>
+      <div class="chips"><button type="button" class="chip" id="next">次の問題</button><button type="button" class="chip" id="hideYomi" aria-pressed="false">読みを隠す</button><span class="cap" id="score"></span></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="h-notes">
+    <h2 id="h-notes">取り違えやすい所</h2>
+    <div class="notes">
+      <section>
+        <h3>県の一部だけにかかる国がある</h3>
+        <p>武蔵国は、いまの埼玉県・東京都・神奈川県にまたがります。このページで「今の都道府県」に挙げた県は、国の一部が入っている県も含みます。県の中のどの市町村かまでは示していません。</p>
+      </section>
+      <section>
+        <h3>同じ「〇州」が2つ以上の国を指す</h3>
+        <p id="shared"></p>
+      </section>
+      <section>
+        <h3>陸奥と出羽は明治に分かれた</h3>
+        <p>陸奥国と出羽国は1869年（明治2年）に、陸奥・陸中・陸前・岩代・磐城と、羽前・羽後に分けられました。このページの陸奥国は分けたあとの国（いまの青森県と岩手県の一部）です。</p>
+      </section>
+      <section>
+        <h3>沖縄にあたる国はない</h3>
+        <p>沖縄は琉球王国だったので、令制国（律令の国）がありません。地図の沖縄県は、どの国を選んでも色が付きません。</p>
+      </section>
+    </div>
+  </section>
+
+  <footer class="src">
+    <p>出典（2026年11月15日に取得）</p>
+    <ul>
+      <li>国と都道府県の対応：Wikipedia「<a href="https://ja.wikipedia.org/wiki/%E4%BB%A4%E5%88%B6%E5%9B%BD" target="_blank" rel="noopener">令制国</a>」の表「令制国（律令国）と47都道府県」</li>
+      <li>読み方と「〇州」の呼び名：Wikipedia「<a href="https://ja.wikipedia.org/wiki/%E4%BB%A4%E5%88%B6%E5%9B%BD%E4%B8%80%E8%A6%A7" target="_blank" rel="noopener">令制国一覧</a>」</li>
+      <li>どちらもクリエイティブ・コモンズ 表示-継承ライセンス（CC BY-SA 4.0）。国と県の対応を示した公的な一覧は見つけられませんでした</li>
+    </ul>
+  </footer>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../senzo/">ご先祖さかのぼり計算</a></li>
+      <li><a href="../../birthday-fortune/kyureki-koseki/">古い戸籍の日付換算</a></li>
+      <li><a href="../">昔を調べる道具 一覧</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>武蔵国は今のどこですか？</summary>
+      <p>今の埼玉県・東京都・神奈川県にまたがります。このページで「今の都道府県」に挙げた県は、国の一部が入っている県も含みます。県の中のどの市町村かまでは示していません。</p>
+    </details>
+    <details>
+      <summary>「信州」「上州」のような呼び名でも探せますか？</summary>
+      <p>探せます。国名、読み方、「〇州」の呼び名のどれでも探せます。同じ「〇州」が2つ以上の国を指すこともあるので、候補を並べて出します。</p>
+    </details>
+    <details>
+      <summary>五畿七道とは何ですか？</summary>
+      <p>昔の国は、都のまわりの「五畿」と、そこから延びる「七道」に分けられていました。北海道の11国は1869年（明治2年）に置かれたものです。</p>
+    </details>
+    <details>
+      <summary>陸奥国は今の東北地方全体ですか？</summary>
+      <p>陸奥国と出羽国は1869年（明治2年）に、陸奥・陸中・陸前・岩代・磐城と、羽前・羽後に分けられました。このページの陸奥国は分けたあとの国（今の青森県と岩手県の一部）です。</p>
+    </details>
+    <details>
+      <summary>沖縄県にあたる旧国名はありますか？</summary>
+      <p>ありません。沖縄は琉球王国だったので、令制国（律令の国）がありません。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>国と都道府県の対応と読み方は、Wikipedia「令制国」「令制国一覧」（クリエイティブ・コモンズ 表示-継承ライセンス CC BY-SA 4.0）によります。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+<script>
+/* 旧国名 — 探す・逆引き・クイズ・地図の配置
+ * データは make_data.py が作る data/kuni.json を init() で渡す。
+ * ブラウザでは window.Kuni、Node では module.exports。
+ */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.Kuni = api;
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+  let D = null;
+  function init(data) { D = data; }
+
+  // 都道府県のタイル地図（1県1マス、[列, 行]）
+  const TILE = {
+    北海道: [14, 0], 青森県: [14, 1], 秋田県: [13, 2], 岩手県: [14, 2], 山形県: [13, 3], 宮城県: [14, 3],
+    石川県: [11, 4], 富山県: [12, 4], 新潟県: [13, 4], 福島県: [14, 4],
+    島根県: [6, 5], 鳥取県: [7, 5], 福井県: [10, 5], 岐阜県: [11, 5], 長野県: [12, 5], 群馬県: [13, 5], 栃木県: [14, 5],
+    長崎県: [2, 6], 佐賀県: [3, 6], 福岡県: [4, 6], 山口県: [5, 6], 広島県: [6, 6], 岡山県: [7, 6], 兵庫県: [8, 6], 京都府: [9, 6],
+    滋賀県: [10, 6], 愛知県: [11, 6], 山梨県: [12, 6], 埼玉県: [13, 6], 茨城県: [14, 6],
+    熊本県: [3, 7], 大分県: [4, 7], 愛媛県: [6, 7], 香川県: [7, 7], 大阪府: [9, 7], 奈良県: [10, 7], 三重県: [11, 7],
+    静岡県: [12, 7], 東京都: [13, 7], 千葉県: [14, 7],
+    鹿児島県: [3, 8], 宮崎県: [4, 8], 高知県: [6, 8], 徳島県: [7, 8], 和歌山県: [9, 8], 神奈川県: [13, 8],
+    沖縄県: [1, 9],
+  };
+
+  const kata2hira = (s) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+
+  // 「上総」「上総国」「かずさ」「総州」「信州」で探す
+  function search(text) {
+    const t = kata2hira(String(text || '').normalize('NFKC').replace(/\s+/g, ''));
+    if (!t) return [];
+    const q = t.replace(/国$/, '');
+    const exact = [], part = [];
+    for (const k of D.kuni) {
+      const keys = [k.name, k.kuni, k.yomi, k.yomiOld, k.yomiAlt, ...k.shu].filter(Boolean);
+      if (keys.includes(t) || keys.includes(q)) exact.push(k);
+      else if (q.length >= 2 && keys.some((x) => x.startsWith(q))) part.push(k);
+    }
+    return exact.concat(part);
+  }
+
+  // 都道府県 → その県にかかる国
+  function byPref(pref) {
+    return D.kuni.filter((k) => k.prefs.includes(pref));
+  }
+
+  // 「〇州」が2つ以上の国に使われているもの（例: 総州 = 上総・下総）
+  function sharedShu() {
+    const m = new Map();
+    for (const k of D.kuni) for (const s of k.shu) m.set(s, (m.get(s) || []).concat(k.name));
+    return [...m].filter(([, v]) => v.length > 1);
+  }
+
+  // クイズ: rand は 0〜1 を返す関数（テストでは固定の列を渡す）
+  function quiz(rand) {
+    rand = rand || Math.random;
+    const pool = D.kuni;
+    const ans = pool[Math.floor(rand() * pool.length)];
+    const key = (k) => k.prefs.join('・');
+    const opts = [key(ans)];
+    let guard = 0;
+    while (opts.length < 4 && guard++ < 500) {
+      const o = key(pool[Math.floor(rand() * pool.length)]);
+      if (!opts.includes(o)) opts.push(o);
+    }
+    for (let i = opts.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [opts[i], opts[j]] = [opts[j], opts[i]]; }
+    return { kuni: ans, options: opts, answer: key(ans) };
+  }
+
+  return { init, TILE, search, byPref, sharedShu, quiz, kata2hira };
+});
+window.KUNI_DATA = {"do":["畿内","東海道","東山道","北陸道","山陰道","山陽道","南海道","西海道","北海道"],"prefs":["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"],"kuni":[{"do":"畿内","sub":"","kuni":"大和国","name":"大和","yomi":"やまと","yomiOld":"","yomiAlt":"","shu":["和州"],"prefs":["奈良県"]},{"do":"畿内","sub":"","kuni":"河内国","name":"河内","yomi":"かわち","yomiOld":"かはち","yomiAlt":"","shu":["河州"],"prefs":["大阪府"]},{"do":"畿内","sub":"","kuni":"山城国","name":"山城","yomi":"やましろ","yomiOld":"","yomiAlt":"","shu":["城州","山州","雍州"],"prefs":["京都府"]},{"do":"畿内","sub":"","kuni":"和泉国","name":"和泉","yomi":"いずみ","yomiOld":"いづみ","yomiAlt":"","shu":["泉州"],"prefs":["大阪府"]},{"do":"畿内","sub":"","kuni":"摂津国","name":"摂津","yomi":"せっつ","yomiOld":"","yomiAlt":"","shu":["摂州"],"prefs":["大阪府","兵庫県"]},{"do":"東海道","sub":"","kuni":"志摩国","name":"志摩","yomi":"しま","yomiOld":"","yomiAlt":"","shu":["志州"],"prefs":["三重県"]},{"do":"東海道","sub":"","kuni":"伊勢国","name":"伊勢","yomi":"いせ","yomiOld":"","yomiAlt":"","shu":["勢州"],"prefs":["三重県"]},{"do":"東海道","sub":"","kuni":"伊賀国","name":"伊賀","yomi":"いが","yomiOld":"","yomiAlt":"","shu":["伊州","賀州"],"prefs":["三重県"]},{"do":"東海道","sub":"","kuni":"尾張国","name":"尾張","yomi":"おわり","yomiOld":"をはり","yomiAlt":"","shu":["尾州"],"prefs":["愛知県"]},{"do":"東海道","sub":"","kuni":"三河国","name":"三河","yomi":"みかわ","yomiOld":"みかは","yomiAlt":"","shu":["三州","参州"],"prefs":["愛知県"]},{"do":"東海道","sub":"","kuni":"遠江国","name":"遠江","yomi":"とおとうみ","yomiOld":"とほたふみ","yomiAlt":"","shu":["遠州"],"prefs":["静岡県"]},{"do":"東海道","sub":"","kuni":"駿河国","name":"駿河","yomi":"するが","yomiOld":"","yomiAlt":"","shu":["駿州"],"prefs":["静岡県"]},{"do":"東海道","sub":"","kuni":"伊豆国","name":"伊豆","yomi":"いず","yomiOld":"いづ","yomiAlt":"","shu":["豆州"],"prefs":["静岡県","東京都"]},{"do":"東海道","sub":"","kuni":"甲斐国","name":"甲斐","yomi":"かい","yomiOld":"かひ","yomiAlt":"","shu":["甲州"],"prefs":["山梨県"]},{"do":"東海道","sub":"","kuni":"相模国","name":"相模","yomi":"さがみ","yomiOld":"","yomiAlt":"","shu":["相州"],"prefs":["神奈川県"]},{"do":"東海道","sub":"","kuni":"武蔵国","name":"武蔵","yomi":"むさし","yomiOld":"","yomiAlt":"","shu":["武州"],"prefs":["埼玉県","東京都","神奈川県"]},{"do":"東海道","sub":"","kuni":"下総国","name":"下総","yomi":"しもうさ","yomiOld":"しもふさ","yomiAlt":"","shu":["総州"],"prefs":["千葉県","茨城県"]},{"do":"東海道","sub":"","kuni":"上総国","name":"上総","yomi":"かずさ","yomiOld":"かづさ","yomiAlt":"","shu":["総州"],"prefs":["千葉県"]},{"do":"東海道","sub":"","kuni":"安房国","name":"安房","yomi":"あわ","yomiOld":"あは","yomiAlt":"","shu":["房州","安州"],"prefs":["千葉県"]},{"do":"東海道","sub":"","kuni":"常陸国","name":"常陸","yomi":"ひたち","yomiOld":"","yomiAlt":"","shu":["常州"],"prefs":["茨城県"]},{"do":"東山道","sub":"","kuni":"近江国","name":"近江","yomi":"おうみ","yomiOld":"あふみ","yomiAlt":"","shu":["江州","近州"],"prefs":["滋賀県"]},{"do":"東山道","sub":"","kuni":"美濃国","name":"美濃","yomi":"みの","yomiOld":"","yomiAlt":"","shu":["濃州"],"prefs":["岐阜県"]},{"do":"東山道","sub":"","kuni":"飛騨国","name":"飛騨","yomi":"ひだ","yomiOld":"","yomiAlt":"","shu":["飛州"],"prefs":["岐阜県"]},{"do":"東山道","sub":"","kuni":"信濃国","name":"信濃","yomi":"しなの","yomiOld":"","yomiAlt":"","shu":["信州"],"prefs":["長野県"]},{"do":"東山道","sub":"","kuni":"上野国","name":"上野","yomi":"こうずけ","yomiOld":"かうづけ","yomiAlt":"","shu":["上州"],"prefs":["群馬県"]},{"do":"東山道","sub":"","kuni":"下野国","name":"下野","yomi":"しもつけ","yomiOld":"","yomiAlt":"","shu":["野州"],"prefs":["栃木県"]},{"do":"東山道","sub":"陸奥","kuni":"岩代国","name":"岩代","yomi":"いわしろ","yomiOld":"いはしろ","yomiAlt":"","shu":["岩州"],"prefs":["福島県"]},{"do":"東山道","sub":"陸奥","kuni":"磐城国","name":"磐城","yomi":"いわき","yomiOld":"いはき","yomiAlt":"","shu":["磐州"],"prefs":["福島県","宮城県"]},{"do":"東山道","sub":"陸奥","kuni":"陸前国","name":"陸前","yomi":"りくぜん","yomiOld":"","yomiAlt":"","shu":[],"prefs":["宮城県","岩手県"]},{"do":"東山道","sub":"陸奥","kuni":"陸中国","name":"陸中","yomi":"りくちゅう","yomiOld":"りくちゆう","yomiAlt":"","shu":[],"prefs":["岩手県","秋田県"]},{"do":"東山道","sub":"陸奥","kuni":"陸奥国","name":"陸奥","yomi":"むつ","yomiOld":"","yomiAlt":"りくおう","shu":[],"prefs":["青森県","岩手県"]},{"do":"東山道","sub":"出羽","kuni":"羽前国","name":"羽前","yomi":"うぜん","yomiOld":"","yomiAlt":"","shu":[],"prefs":["山形県"]},{"do":"東山道","sub":"出羽","kuni":"羽後国","name":"羽後","yomi":"うご","yomiOld":"","yomiAlt":"","shu":[],"prefs":["秋田県","山形県"]},{"do":"北陸道","sub":"","kuni":"若狭国","name":"若狭","yomi":"わかさ","yomiOld":"","yomiAlt":"","shu":["若州"],"prefs":["福井県"]},{"do":"北陸道","sub":"","kuni":"越前国","name":"越前","yomi":"えちぜん","yomiOld":"ゑちぜん","yomiAlt":"","shu":["越州"],"prefs":["福井県"]},{"do":"北陸道","sub":"","kuni":"加賀国","name":"加賀","yomi":"かが","yomiOld":"","yomiAlt":"","shu":["加州"],"prefs":["石川県"]},{"do":"北陸道","sub":"","kuni":"越中国","name":"越中","yomi":"えっちゅう","yomiOld":"ゑつちゆう","yomiAlt":"","shu":["越州"],"prefs":["富山県"]},{"do":"北陸道","sub":"","kuni":"能登国","name":"能登","yomi":"のと","yomiOld":"","yomiAlt":"","shu":["能州"],"prefs":["石川県"]},{"do":"北陸道","sub":"","kuni":"越後国","name":"越後","yomi":"えちご","yomiOld":"ゑちご","yomiAlt":"","shu":["越州"],"prefs":["新潟県"]},{"do":"北陸道","sub":"","kuni":"佐渡国","name":"佐渡","yomi":"さど","yomiOld":"","yomiAlt":"","shu":["佐州","渡州"],"prefs":["新潟県"]},{"do":"山陰道","sub":"","kuni":"石見国","name":"石見","yomi":"いわみ","yomiOld":"いはみ","yomiAlt":"","shu":["石州"],"prefs":["島根県"]},{"do":"山陰道","sub":"","kuni":"出雲国","name":"出雲","yomi":"いずも","yomiOld":"いづも","yomiAlt":"","shu":["雲州"],"prefs":["島根県"]},{"do":"山陰道","sub":"","kuni":"伯耆国","name":"伯耆","yomi":"ほうき","yomiOld":"はうき","yomiAlt":"","shu":["伯州"],"prefs":["鳥取県"]},{"do":"山陰道","sub":"","kuni":"隠岐国","name":"隠岐","yomi":"おき","yomiOld":"","yomiAlt":"","shu":["隠州"],"prefs":["島根県"]},{"do":"山陰道","sub":"","kuni":"因幡国","name":"因幡","yomi":"いなば","yomiOld":"","yomiAlt":"","shu":["因州"],"prefs":["鳥取県"]},{"do":"山陰道","sub":"","kuni":"但馬国","name":"但馬","yomi":"たじま","yomiOld":"たぢま","yomiAlt":"","shu":["但州"],"prefs":["兵庫県"]},{"do":"山陰道","sub":"","kuni":"丹後国","name":"丹後","yomi":"たんご","yomiOld":"","yomiAlt":"","shu":["丹州"],"prefs":["京都府"]},{"do":"山陰道","sub":"","kuni":"丹波国","name":"丹波","yomi":"たんば","yomiOld":"","yomiAlt":"","shu":["丹州"],"prefs":["京都府","兵庫県"]},{"do":"山陽道","sub":"","kuni":"長門国","name":"長門","yomi":"ながと","yomiOld":"","yomiAlt":"","shu":["長州"],"prefs":["山口県"]},{"do":"山陽道","sub":"","kuni":"周防国","name":"周防","yomi":"すおう","yomiOld":"すはう","yomiAlt":"","shu":["防州","周州"],"prefs":["山口県"]},{"do":"山陽道","sub":"","kuni":"安芸国","name":"安芸","yomi":"あき","yomiOld":"","yomiAlt":"","shu":["芸州"],"prefs":["広島県"]},{"do":"山陽道","sub":"","kuni":"備後国","name":"備後","yomi":"びんご","yomiOld":"","yomiAlt":"","shu":["備州"],"prefs":["広島県"]},{"do":"山陽道","sub":"","kuni":"備中国","name":"備中","yomi":"びっちゅう","yomiOld":"びつちゆう","yomiAlt":"","shu":["備州"],"prefs":["岡山県"]},{"do":"山陽道","sub":"","kuni":"美作国","name":"美作","yomi":"みまさか","yomiOld":"","yomiAlt":"","shu":["作州"],"prefs":["岡山県"]},{"do":"山陽道","sub":"","kuni":"備前国","name":"備前","yomi":"びぜん","yomiOld":"","yomiAlt":"","shu":["備州"],"prefs":["岡山県"]},{"do":"山陽道","sub":"","kuni":"播磨国","name":"播磨","yomi":"はりま","yomiOld":"","yomiAlt":"","shu":["播州"],"prefs":["兵庫県"]},{"do":"南海道","sub":"","kuni":"伊予国","name":"伊予","yomi":"いよ","yomiOld":"","yomiAlt":"","shu":["予州"],"prefs":["愛媛県"]},{"do":"南海道","sub":"","kuni":"土佐国","name":"土佐","yomi":"とさ","yomiOld":"","yomiAlt":"","shu":["土州"],"prefs":["高知県"]},{"do":"南海道","sub":"","kuni":"阿波国","name":"阿波","yomi":"あわ","yomiOld":"あは","yomiAlt":"","shu":["阿州"],"prefs":["徳島県"]},{"do":"南海道","sub":"","kuni":"讃岐国","name":"讃岐","yomi":"さぬき","yomiOld":"","yomiAlt":"","shu":["讃州"],"prefs":["香川県"]},{"do":"南海道","sub":"","kuni":"淡路国","name":"淡路","yomi":"あわじ","yomiOld":"あはぢ","yomiAlt":"","shu":["淡州"],"prefs":["兵庫県"]},{"do":"南海道","sub":"","kuni":"紀伊国","name":"紀伊","yomi":"きい","yomiOld":"","yomiAlt":"","shu":["紀州"],"prefs":["和歌山県","三重県"]},{"do":"西海道","sub":"","kuni":"薩摩国","name":"薩摩","yomi":"さつま","yomiOld":"","yomiAlt":"","shu":["薩州"],"prefs":["鹿児島県"]},{"do":"西海道","sub":"","kuni":"大隅国","name":"大隅","yomi":"おおすみ","yomiOld":"おほすみ","yomiAlt":"","shu":["隅州"],"prefs":["鹿児島県"]},{"do":"西海道","sub":"","kuni":"日向国","name":"日向","yomi":"ひゅうが","yomiOld":"ひうが","yomiAlt":"","shu":["日州","向州"],"prefs":["宮崎県","鹿児島県"]},{"do":"西海道","sub":"","kuni":"肥後国","name":"肥後","yomi":"ひご","yomiOld":"","yomiAlt":"","shu":["肥州"],"prefs":["熊本県"]},{"do":"西海道","sub":"","kuni":"豊後国","name":"豊後","yomi":"ぶんご","yomiOld":"","yomiAlt":"","shu":["豊州"],"prefs":["大分県"]},{"do":"西海道","sub":"","kuni":"筑後国","name":"筑後","yomi":"ちくご","yomiOld":"","yomiAlt":"","shu":["筑州"],"prefs":["福岡県"]},{"do":"西海道","sub":"","kuni":"肥前国","name":"肥前","yomi":"ひぜん","yomiOld":"","yomiAlt":"","shu":["肥州"],"prefs":["佐賀県","長崎県"]},{"do":"西海道","sub":"","kuni":"筑前国","name":"筑前","yomi":"ちくぜん","yomiOld":"","yomiAlt":"","shu":["筑州"],"prefs":["福岡県"]},{"do":"西海道","sub":"","kuni":"豊前国","name":"豊前","yomi":"ぶぜん","yomiOld":"","yomiAlt":"","shu":["豊州"],"prefs":["福岡県","大分県"]},{"do":"西海道","sub":"","kuni":"壱岐国","name":"壱岐","yomi":"いき","yomiOld":"","yomiAlt":"","shu":["壱州"],"prefs":["長崎県"]},{"do":"西海道","sub":"","kuni":"対馬国","name":"対馬","yomi":"つしま","yomiOld":"","yomiAlt":"","shu":["対州"],"prefs":["長崎県"]},{"do":"北海道","sub":"","kuni":"渡島国","name":"渡島","yomi":"おしま","yomiOld":"をしま","yomiAlt":"","shu":["渡州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"後志国","name":"後志","yomi":"しりべし","yomiOld":"","yomiAlt":"","shu":["後州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"胆振国","name":"胆振","yomi":"いぶり","yomiOld":"","yomiAlt":"","shu":["胆州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"日高国","name":"日高","yomi":"ひだか","yomiOld":"","yomiAlt":"","shu":["日州","高州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"十勝国","name":"十勝","yomi":"とかち","yomiOld":"","yomiAlt":"","shu":["十州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"石狩国","name":"石狩","yomi":"いしかり","yomiOld":"","yomiAlt":"","shu":["石州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"天塩国","name":"天塩","yomi":"てしお","yomiOld":"てしほ","yomiAlt":"","shu":["天州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"北見国","name":"北見","yomi":"きたみ","yomiOld":"","yomiAlt":"","shu":["北州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"釧路国","name":"釧路","yomi":"くしろ","yomiOld":"","yomiAlt":"","shu":["釧州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"根室国","name":"根室","yomi":"ねむろ","yomiOld":"","yomiAlt":"","shu":["根州"],"prefs":["北海道"]},{"do":"北海道","sub":"","kuni":"千島国","name":"千島","yomi":"ちしま","yomiOld":"","yomiAlt":"","shu":["千州"],"prefs":["北海道"]}]};
+window.Kuni.init(window.KUNI_DATA);
+</script>
+<script>
+(function () {
+  'use strict';
+  const K = window.Kuni, $ = (id) => document.getElementById(id);
+  let sel = null, selPref = null;
+  const NS = 'http://www.w3.org/2000/svg';
+  const short = (p) => p === '北海道' ? '北海道' : p.replace(/[都府県]$/, '');
+
+  // 地図
+  const svg = $('map');
+  const tiles = {};
+  for (const [p, [x, y]] of Object.entries(K.TILE)) {
+    const g = document.createElementNS(NS, 'g');
+    g.setAttribute('class', 't'); g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', p);
+    const r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', x * 48 + 2); r.setAttribute('y', y * 48 + 2); r.setAttribute('width', 46); r.setAttribute('height', 46); r.setAttribute('rx', 6);
+    const t = document.createElementNS(NS, 'text');
+    t.setAttribute('x', x * 48 + 25); t.setAttribute('y', y * 48 + 25); t.textContent = short(p);
+    g.append(r, t);
+    const pick = () => { selPref = p; drawPref(); drawMap(); };
+    g.addEventListener('click', pick);
+    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+    svg.appendChild(g);
+    tiles[p] = g;
+  }
+  function drawMap() {
+    for (const [p, g] of Object.entries(tiles)) {
+      g.classList.toggle('on', !!(sel && sel.prefs.includes(p)));
+      g.classList.toggle('sel', p === selPref);
+    }
+  }
+  function drawPref() {
+    const box = $('inpref'); box.textContent = '';
+    if (!selPref) { box.textContent = '地図の県を押すと、その県にかかっていた国が出ます。'; return; }
+    const list = K.byPref(selPref);
+    box.append(selPref + 'にかかっていた国：');
+    if (!list.length) { box.append('ありません（琉球王国だったため）'); return; }
+    list.forEach((k, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = k.kuni;
+      b.style.margin = '2px 4px';
+      b.addEventListener('click', () => choose(k));
+      box.appendChild(b);
+    });
+  }
+
+  // 国の札
+  function choose(k) {
+    sel = k;
+    const f = $('fuda'); f.textContent = '';
+    const nm = document.createElement('p'); nm.className = 'nm'; nm.textContent = k.kuni;
+    const sm = document.createElement('small'); sm.textContent = k.yomi + 'のくに'; nm.appendChild(sm);
+    const dl = document.createElement('dl');
+    const add = (a, b, cls) => { const dt = document.createElement('dt'); dt.textContent = a; const dd = document.createElement('dd'); dd.textContent = b; if (cls) dd.className = cls; dl.append(dt, dd); };
+    add('今の都道府県', k.prefs.join('・'), 'prefs');
+    add('読み', k.yomi + (k.yomiAlt ? '（' + k.yomiAlt + 'とも）' : '') + (k.yomiOld ? '（歴史的仮名遣いでは ' + k.yomiOld + '）' : ''));
+    if (k.shu.length) add('呼び名', k.shu.join('・'));
+    add('区分', k.do + (k.sub ? '（' + k.sub + 'から分かれた国）' : ''));
+    f.append(nm, dl);
+    if (k.prefs.length > 1) { const p = document.createElement('p'); p.className = 'cap'; p.textContent = 'いくつかの都県にまたがる国です。どの県にも国の一部だけが入っています。'; f.appendChild(p); }
+    for (const b of document.querySelectorAll('#groups .chip')) b.setAttribute('aria-pressed', String(b.dataset.k === k.kuni));
+    drawMap();
+  }
+
+  function runSearch() {
+    const res = K.search($('q').value);
+    const hits = $('hits'); hits.textContent = '';
+    if (!$('q').value.trim()) return;
+    if (!res.length) { const p = document.createElement('span'); p.className = 'cap'; p.textContent = '見つかりません。国名（上総）、読み（かずさ）、呼び名（総州）で入れてください。'; hits.appendChild(p); return; }
+    if (res.length > 1) for (const k of res.slice(0, 12)) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = k.kuni;
+      b.addEventListener('click', () => choose(k));
+      hits.appendChild(b);
+    }
+    choose(res[0]);
+  }
+  $('q').addEventListener('input', runSearch);
+
+  // 一覧
+  (function () {
+    const box = $('groups');
+    const byDo = new Map();
+    for (const k of window.KUNI_DATA.kuni) { if (!byDo.has(k.do)) byDo.set(k.do, []); byDo.get(k.do).push(k); }
+    for (const [d, list] of byDo) {
+      const g = document.createElement('div'); g.className = 'group';
+      const h = document.createElement('h3'); h.textContent = d + '（' + list.length + 'か国）';
+      const c = document.createElement('div'); c.className = 'chips';
+      for (const k of list) {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = k.name; b.dataset.k = k.kuni;
+        b.title = k.yomi + '　' + k.prefs.join('・');
+        b.addEventListener('click', () => { $('q').value = k.name; runSearch(); choose(k); });
+        c.appendChild(b);
+      }
+      g.append(h, c); box.appendChild(g);
+    }
+  })();
+
+  // 〇州
+  $('shared').textContent = K.sharedShu().map(([s, v]) => s + '（' + v.join('・') + '）').join('、') + '。呼び名だけでは国が決まらないことがあります。';
+
+  // クイズ
+  let right = 0, total = 0, cur = null, answered = false, hideYomi = false;
+  function newQ() {
+    cur = K.quiz(); answered = false;
+    $('qname').textContent = cur.kuni.kuni;
+    if (!hideYomi) { const s = document.createElement('small'); s.textContent = cur.kuni.yomi; $('qname').appendChild(s); }
+    const box = $('opts'); box.textContent = ''; $('qres').textContent = '';
+    for (const o of cur.options) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = o;
+      b.addEventListener('click', () => {
+        if (answered) return;
+        answered = true; total++;
+        const ok = o === cur.answer;
+        if (ok) right++;
+        for (const x of box.children) { if (x.textContent === cur.answer) x.classList.add('right'); else if (x === b) x.classList.add('wrong'); }
+        $('qres').textContent = (ok ? '正解。' : '答えは「' + cur.answer + '」。') + cur.kuni.kuni + '（' + cur.kuni.yomi + '）' + (cur.kuni.shu.length ? '、呼び名は' + cur.kuni.shu.join('・') : '') + '。';
+        $('score').textContent = total + '問中 ' + right + '問正解';
+      });
+      box.appendChild(b);
+    }
+  }
+  $('next').addEventListener('click', newQ);
+  $('hideYomi').addEventListener('click', () => { hideYomi = !hideYomi; $('hideYomi').setAttribute('aria-pressed', String(hideYomi)); newQ(); });
+
+  drawPref();
+  runSearch();
+  newQ();
+})();
+</script>
+</body>
+</html>

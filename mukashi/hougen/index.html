@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>方言へんかん帳｜標準語の文を北海道から沖縄まで10の方言に置き換える</title>
+<meta name="description" content="標準語の文を、北海道弁・仙台弁・名古屋弁・京都弁・大阪弁・広島弁・土佐弁・博多弁・鹿児島弁・沖縄のことばの10の方言に置き換えます。どこを、なぜ変えたのかも並べて出します。入れた文はページの外に送られません。無料・登録不要。">
+<link rel="canonical" href="https://hakoniwalab.com/mukashi/hougen/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="方言へんかん帳 | HAKONIWA LAB">
+<meta property="og:description" content="標準語の文を10の方言に。どこを、なぜ変えたのかも並べて出します。">
+<meta property="og:url" content="https://hakoniwalab.com/mukashi/hougen/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 配置: 上に北から南へ並ぶ「方言の路線」、その下に原文（左）と変換結果（右）、続いて「変わったところ」と全方言の見比べ */
+:root {
+  --bg: #f2f5f5;
+  --surface: #ffffff;
+  --ink: #1b2a31;
+  --muted: #5a6970;
+  --line: #d5dee1;
+  --accent: #1d6a85;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2eff3;
+  --mark: #ffe48c;
+  --mark-hot: #ffc94a;
+  --mark-ink: #1b2a31;
+  --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  --font-body: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #10171a; --surface: #172126; --ink: #e4ecef; --muted: #98a9b0; --line: #2a3a41;
+    --accent: #66b6d2; --accent-ink: #0d1a1f; --accent-soft: #1d3540;
+    --mark: #5b4a12; --mark-hot: #8a6d10; --mark-ink: #fff3c4;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #10171a; --surface: #172126; --ink: #e4ecef; --muted: #98a9b0; --line: #2a3a41;
+  --accent: #66b6d2; --accent-ink: #0d1a1f; --accent-soft: #1d3540;
+  --mark: #5b4a12; --mark-hot: #8a6d10; --mark-ink: #fff3c4;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+}
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px;
+  display: grid;
+  gap: 22px;
+}
+h1, h2 { font-family: var(--font-display); font-weight: 700; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); letter-spacing: 0.02em; line-height: 1.25; }
+h2 { font-size: 1.15rem; }
+.head { display: grid; gap: 6px; }
+.lede { margin: 0; color: var(--muted); max-width: 40em; }
+
+/* 方言の路線（北→南） */
+.route { display: grid; gap: 6px; }
+.route-ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; }
+.route-scroll { overflow-x: auto; scrollbar-width: thin; padding-bottom: 4px; }
+.stops {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(10, minmax(84px, 1fr));
+  position: relative; min-width: 860px;
+}
+.stops::before {
+  content: ""; position: absolute; left: 42px; right: 42px; top: 15px; height: 3px;
+  background: var(--line); border-radius: 2px;
+}
+.stop {
+  appearance: none; border: 0; background: none; color: inherit; font: inherit;
+  width: 100%; cursor: pointer; padding: 6px 4px 8px; border-radius: 12px;
+  display: grid; justify-items: center; gap: 4px; position: relative;
+}
+.stop .dot {
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--surface); border: 3px solid var(--line);
+  transition: border-color .15s, background .15s, transform .15s;
+}
+.stop .nm { font-family: var(--font-display); font-weight: 700; font-size: 15px; line-height: 1.3; }
+.stop .ar { font-size: 11px; color: var(--muted); line-height: 1.3; text-align: center; }
+.stop:hover .dot { border-color: var(--accent); }
+.stop[aria-pressed="true"] .dot { background: var(--accent); border-color: var(--accent); transform: scale(1.15); }
+.stop[aria-pressed="true"] { background: var(--accent-soft); }
+.stop[aria-pressed="true"] .nm { color: var(--accent); }
+.stop:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* 原文と結果 */
+.grid { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } }
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; display: grid; gap: 12px; align-content: start; min-width: 0;
+}
+.card-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.card-head .sub { color: var(--muted); font-size: 13px; }
+.card-head .spacer { flex: 1; }
+.label { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; }
+textarea {
+  width: 100%; min-height: 168px; resize: vertical;
+  font: inherit; font-size: 16px; line-height: 1.8; color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+}
+.samples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.samples .cap { color: var(--muted); font-size: 13px; }
+.chip {
+  appearance: none; font: inherit; font-size: 13px; cursor: pointer;
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px;
+}
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.btn {
+  appearance: none; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 999px; padding: 6px 16px;
+}
+.btn.ghost { background: transparent; color: var(--muted); border: 1px solid var(--line); font-weight: 400; }
+.out-name { font-size: 1.3rem; }
+.out-lead { margin: 0; color: var(--muted); font-size: 13.5px; }
+.out {
+  font-family: var(--font-display); font-weight: 500;
+  font-size: clamp(1.1rem, 2.6vw, 1.35rem); line-height: 2;
+  white-space: pre-wrap; overflow-wrap: anywhere; min-height: 4em;
+}
+mark {
+  color: var(--mark-ink); background: linear-gradient(transparent 38%, var(--mark) 38%);
+  border-radius: 2px; padding: 0 1px; cursor: help; transition: background .15s;
+}
+mark.hot { background: linear-gradient(transparent 0%, var(--mark-hot) 0%); }
+.legend { color: var(--muted); font-size: 12.5px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.legend mark { cursor: default; }
+.status { color: var(--accent); font-size: 12.5px; min-height: 1em; }
+
+/* 変わったところ */
+.changes ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.changes li {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px 18px;
+  padding: 10px 4px; border-top: 1px solid var(--line);
+}
+.changes li:first-child { border-top: 0; }
+@media (min-width: 700px) { .changes li { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: baseline; } }
+.changes li:hover { background: var(--accent-soft); border-radius: 8px; }
+.pairs { display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: var(--font-display); }
+.pair { white-space: nowrap; }
+.pair .from { color: var(--muted); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--muted) 60%, transparent); }
+.pair .arrow { color: var(--muted); margin: 0 4px; }
+.pair .to { font-weight: 700; color: var(--ink); }
+.why { color: var(--muted); font-size: 13px; }
+.empty { color: var(--muted); margin: 0; }
+.count { color: var(--muted); font-size: 13px; font-family: var(--font-body); font-weight: 400; }
+
+/* 見比べ */
+.compare { display: grid; gap: 12px; }
+.cmp-grid { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .cmp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cmp {
+  appearance: none; font: inherit; color: inherit; text-align: left; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  padding: 12px 14px; display: grid; gap: 4px; min-width: 0;
+}
+.cmp:hover { border-color: var(--accent); }
+.cmp[aria-current="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.cmp .cmp-name { display: flex; gap: 8px; align-items: baseline; font-family: var(--font-display); font-weight: 700; }
+.cmp .cmp-name .ar { font-family: var(--font-body); font-weight: 400; color: var(--muted); font-size: 12px; }
+.cmp .cmp-name .now { margin-left: auto; font-family: var(--font-body); font-weight: 700; font-size: 11px; color: var(--accent); letter-spacing: 0.05em; }
+.cmp .cmp-text { font-family: var(--font-display); font-weight: 500; line-height: 1.85; overflow-wrap: anywhere; white-space: pre-wrap; }
+.cmp mark { cursor: inherit; }
+
+/* 注意書き */
+.notes { display: grid; gap: 10px; color: var(--muted); font-size: 13px; max-width: 46em; }
+.notes h2 { color: var(--ink); font-size: 1rem; }
+.notes p { margin: 0; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どの方言に変換できますか？", "acceptedAnswer": {"@type": "Answer", "text": "北海道弁・仙台弁・名古屋弁・京都弁・大阪弁・広島弁・土佐弁・博多弁・鹿児島弁・沖縄のことばの10です。1つの方言に変えたあと、ほかの方言だとどうなるかも並べて見られます。"}}, {"@type": "Question", "name": "どうやって変換していますか？", "acceptedAnswer": {"@type": "Answer", "text": "文末（〜だ・〜よ・〜ね）、打ち消し（〜ない）、「〜ている」「〜しなければならない」などの形と、よく使う言葉を、決めたルールで置き換えています。辞書やAIは使っていないので、入れた文がこのページの外に送られることはありません。"}}, {"@type": "Question", "name": "地元の人の話し方と同じになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "地元の人の話し方そのものではありません。同じ県でも地域や世代で言い方はかなり違い、「〜ぜよ」「〜どす」「〜さかい」のような年配の言い方や、テレビでおなじみの言い方も混ざっています。"}}, {"@type": "Question", "name": "変換を間違えることはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。名前や専門用語の中の字を拾ってしまうことがあるので、使う前に一度読み直してください。色のついた所が置き換えた所です。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">昔を調べる道具</a> &raquo;
+    <span aria-current="page">方言へんかん帳</span>
+  </nav>
+
+  <header class="head">
+    <h1>方言へんかん帳</h1>
+    <p class="lede">標準語の文を、北海道から沖縄まで10の方言に置き換えます。どこを、なぜ変えたのかも並べて出します。</p>
+  </header>
+
+  <nav class="route" aria-label="方言をえらぶ">
+    <div class="route-scroll"><ol class="stops" id="stops"></ol></div>
+    <div class="route-ends" aria-hidden="true"><span>北</span><span>南</span></div>
+  </nav>
+
+  <main class="grid">
+    <section class="card" aria-labelledby="srcLabel">
+      <div class="card-head">
+        <label class="label" id="srcLabel" for="src">標準語</label>
+        <span class="sub" id="count"></span>
+        <span class="spacer"></span>
+        <button class="btn ghost" id="clear" type="button">消す</button>
+      </div>
+      <textarea id="src" spellcheck="false" placeholder="ここに標準語の文を入れてください"></textarea>
+      <div class="samples" id="samples"><span class="cap">例文</span></div>
+    </section>
+
+    <section class="card" aria-labelledby="outName">
+      <div class="card-head">
+        <h2 class="out-name" id="outName"></h2>
+        <span class="sub" id="outArea"></span>
+        <span class="spacer"></span>
+        <button class="btn" id="copy" type="button">コピー</button>
+      </div>
+      <p class="out-lead" id="outLead"></p>
+      <div class="out" id="out" aria-live="polite"></div>
+      <div class="legend"><mark>色のついた所</mark>が置き換えた所です。<span class="status" id="status" role="status"></span></div>
+    </section>
+  </main>
+
+  <section class="card changes" aria-labelledby="chgTitle">
+    <h2 id="chgTitle">変わったところ <span class="count" id="chgCount"></span></h2>
+    <ul id="changes"></ul>
+  </section>
+
+  <section class="compare" aria-labelledby="cmpTitle">
+    <h2 id="cmpTitle">ほかの方言だと</h2>
+    <div class="cmp-grid" id="cmp"></div>
+  </section>
+
+  <footer class="notes">
+    <h2>このページのしくみ</h2>
+    <p>文末（〜だ・〜よ・〜ね）、打ち消し（〜ない）、「〜ている」「〜しなければならない」などの形と、よく使う言葉を、決めたルールで置き換えています。辞書やAIは使っていないので、入れた文がこのページの外に送られることはありません。</p>
+    <p>地元の人の話し方そのものではありません。同じ県でも地域や世代で言い方はかなり違い、ここには「〜ぜよ」「〜どす」「〜さかい」のような年配の言い方や、テレビでおなじみの言い方も混ざっています。名前や専門用語の中の字を拾ってしまうこともあるので、使う前に一度読み直してください。</p>
+  </footer>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../kokumei/">旧国名と今の都道府県</a></li>
+      <li><a href="../">昔を調べる道具 一覧</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>どの方言に変換できますか？</summary>
+      <p>北海道弁・仙台弁・名古屋弁・京都弁・大阪弁・広島弁・土佐弁・博多弁・鹿児島弁・沖縄のことばの10です。1つの方言に変えたあと、ほかの方言だとどうなるかも並べて見られます。</p>
+    </details>
+    <details>
+      <summary>どうやって変換していますか？</summary>
+      <p>文末（〜だ・〜よ・〜ね）、打ち消し（〜ない）、「〜ている」「〜しなければならない」などの形と、よく使う言葉を、決めたルールで置き換えています。辞書やAIは使っていないので、入れた文がこのページの外に送られることはありません。</p>
+    </details>
+    <details>
+      <summary>地元の人の話し方と同じになりますか？</summary>
+      <p>地元の人の話し方そのものではありません。同じ県でも地域や世代で言い方はかなり違い、「〜ぜよ」「〜どす」「〜さかい」のような年配の言い方や、テレビでおなじみの言い方も混ざっています。</p>
+    </details>
+    <details>
+      <summary>変換を間違えることはありますか？</summary>
+      <p>あります。名前や専門用語の中の字を拾ってしまうことがあるので、使う前に一度読み直してください。色のついた所が置き換えた所です。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>変換は決めたルールによる置き換えで、地元の人の話し方そのものではありません。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+<script>
+/* 方言へんかん帳 — 変換エンジン（ルールベース・辞書なし）
+ * 標準語の文を、文末・活用・語彙のルールで各地の方言に置き換える。
+ * 1つのルールで置き換えた部分は「固定」され、後のルールで二重に書き換えない。
+ * ブラウザでは window.HougenEngine、Node では module.exports。
+ */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.HougenEngine = api;
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  // ---------- 文字クラス ----------
+  const END = String.raw`(?=[。、，,．.！？!?\s」』）)（(…〜~♪ー♡w笑]|$)`;
+  const START = String.raw`(?<=^|[。、，,！？!?\s「『（(…])`;
+  const QM = '[？?]';
+  const VEND = 'うくぐすつぬぶむる';          // 動詞の終止形の末尾
+  const PRED = VEND + 'いた';                // 述語の末尾（動詞・形容詞・過去）
+  const ODAN_U = '(?<![こごそぞとどのぼぽもろよょほお]う)'; // 「そう」「行こう」「ありがとう」などを除く
+  const NOT_POLITE = '(?<!です|ます|でした|ました|ません|でしょう|ましょう)';
+  // 「ない」の前：五段の未然形（が は「お金がない」と区別できないので漢字の語だけ）
+  const NEG_A = '(?:(?<=[かさたなばまらわ])|(?<=[泳脱急稼騒繋注防仰剥扱紡研継接漕担嗅]が))';
+  // 「ない」の前：一段の語幹（「にない」「でない」は助詞と区別できないので除く）
+  const NEG_E = '(?<=[えけげせてねべめれ])';
+  // 「ない」の前：上一段の語幹（できない・起きない・借りない）
+  const NEG_I = '(?<=[きちじりびぎみ])';
+  // 「〜てる」の縮約として扱ってよい直前の字（「捨てる」「育てる」などを拾わないため）
+  const TE_ALLOW = '(?<=[っいしえけげせぜてでねべめれきぎちじにびみり見来着寝出居煮似干得経])';
+  const VOL_LIST = {
+    '行こ': '行く', 'いこ': 'いく', 'しよ': 'する', 'やろ': 'やる', '食べよ': '食べる', '飲も': '飲む',
+    '帰ろ': '帰る', '見よ': '見る', '遊ぼ': '遊ぶ', '頑張ろ': '頑張る', 'がんばろ': 'がんばる',
+    '寝よ': '寝る', '待と': '待つ', '話そ': '話す', '会お': '会う', '歩こ': '歩く',
+    '始めよ': '始める', '作ろ': '作る', '買お': '買う',
+  };
+  const VOL = '(' + Object.keys(VOL_LIST).join('|') + ')う';
+
+  // ---------- ルールの部品 ----------
+  function rule(src, to, note, lock) {
+    return { re: new RegExp(src, 'gu'), to, note: note || null, lock: !!lock };
+  }
+  const keep = (src) => rule(src, '$&', null, true);
+  const prevChar = (m) => (m.index > 0 ? m.input[m.index - 1] : '');
+  const voice = (s) => s.replace(/^て/, 'で').replace(/^と/, 'ど').replace(/^ち/, 'じ');
+
+  function expand(to, m) {
+    if (typeof to === 'function') return to(m);
+    return to.replace(/\$(&|\d)/g, (_, k) => (k === '&' ? m[0] : (m[+k] ?? '')));
+  }
+
+  // ---------- 変換の本体 ----------
+  function run(text, rules) {
+    let segs = [{ t: text, lock: false }];
+    for (const r of rules) {
+      const full = segs.map((s) => s.t).join('');
+      const locked = new Uint8Array(full.length);
+      let pos = 0;
+      for (const s of segs) {
+        if (s.lock) locked.fill(1, pos, pos + s.t.length);
+        pos += s.t.length;
+      }
+      const re = r.re;
+      re.lastIndex = 0;
+      const edits = [];
+      let m;
+      while ((m = re.exec(full)) !== null) {
+        const a = m.index, b = a + m[0].length;
+        if (b === a) { re.lastIndex = a + 1; continue; }
+        let ok = true;
+        for (let i = a; i < b; i++) if (locked[i]) { ok = false; break; }
+        if (!ok) { re.lastIndex = a + 1; continue; }
+        const out = expand(r.to, m);
+        if (out === null || out === undefined) continue;
+        edits.push({ a, b, src: m[0], out });
+      }
+      if (edits.length) segs = splice(segs, edits, r);
+    }
+    return segs;
+  }
+
+  function splice(segs, edits, r) {
+    const out = [];
+    let pos = 0, ei = 0;
+    for (const s of segs) {
+      const end = pos + s.t.length;
+      if (s.lock) { out.push(s); pos = end; continue; }
+      let cur = pos;
+      while (ei < edits.length && edits[ei].a < end) {
+        const e = edits[ei];
+        if (e.a > cur) out.push({ t: s.t.slice(cur - pos, e.a - pos), lock: false });
+        out.push({ t: e.out, lock: true, src: e.src, note: r.note, changed: !r.lock && e.out !== e.src });
+        cur = e.b; ei++;
+      }
+      if (cur < end) out.push({ t: s.t.slice(cur - pos), lock: false });
+      pos = end;
+    }
+    const merged = [];
+    for (const s of out) {
+      const last = merged[merged.length - 1];
+      if (last && !last.lock && !s.lock) last.t += s.t;
+      else if (s.t !== '' || s.changed) merged.push(s);
+    }
+    return merged;
+  }
+
+  // ---------- 共通の「触らない語」 ----------
+  const COMMON_KEEP = [
+    'しかない', 'もったいない', 'きたない', '情けない', 'なさけない', 'あっけない', 'そっけない',
+    'なにげない', 'さりげない', 'おさない', 'はかない', 'しがない', 'だらしない', 'かたじけない',
+    'とんでもない', 'おやすみなさい', 'お休みなさい', 'ごめんなさい', 'おかえりなさい', 'お帰りなさい',
+    'まもなく', 'まだまだ', 'あまりない', 'あんまりない', 'つもりない', 'わけない', 'ほかない', 'よりない',
+    'しかたない', 'しかたがない', 'おぼつかない', 'ぎこちない', 'やるせない', 'おとなげない', '大人げない',
+    'あどけない', 'はしたない', '極まりない', 'かぎりない', '限りない', 'ゆるぎない', '揺るぎない',
+  ];
+
+  // ---------- 文法ルールを方言ごとのパラメータから組み立てる ----------
+  function grammar(d) {
+    const g = d.g || {};
+    const R = [];
+    const add = (src, to, note) => { if (to !== null && to !== undefined) R.push(rule(src, to, note)); };
+    const c = g.cop || {};
+
+    // 意向形（しよう・行こう）
+    if (g.vol) {
+      const v = g.vol;
+      if (v === 'be') {
+        add(VOL + 'か', (m) => VOL_LIST[m[1]] + 'べか', '誘う言い方（〜しよう）');
+        add(VOL + '(?:よ|ね)?' + END, (m) => VOL_LIST[m[1]] + 'べ', '誘う言い方（〜しよう）');
+      } else if (v === 'mai') {
+        add(VOL + 'か', '$1まいか', '誘う言い方（〜しよう）');
+        add(VOL + '(?:よ|ね)?' + END, '$1まい', '誘う言い方（〜しよう）');
+      } else {
+        if (v.yo != null) add(VOL + 'よ' + END, '$1' + v.yo, '誘う言い方（〜しよう）');
+        if (v.ka != null) add(VOL + 'か', '$1' + v.ka, '誘う言い方（〜しよう）');
+        if (v.ne != null) add(VOL + 'ね' + END, '$1' + v.ne, '誘う言い方（〜しよう）');
+        if (v.end != null) add(VOL + END, '$1' + v.end, '誘う言い方（〜しよう）');
+      }
+    }
+
+    // 義務（〜なければならない）
+    const OBL = '(?:なければ(?:ならない|いけない|だめ|ダメ)|なくては(?:ならない|いけない)|なくちゃ(?:いけない|ならない|だめ|ダメ)?|ないと(?:いけない|だめ|ダメ)|なきゃ(?:いけない|ならない|だめ|ダメ)?)';
+    if (g.obl) {
+      add('(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))し' + OBL, g.oblS || ('し' + g.obl), '義務（〜しなければならない）');
+      add(OBL, g.obl, '義務（〜しなければならない）');
+    }
+
+    // 禁止（〜してはいけない）
+    if (g.proh) {
+      const tail = (m, base) => base + (m[1] === 'だよ' || m[1] === 'よ' ? (g.prohYo ?? 'よ') : '');
+      add('(?:ては|ちゃ)(?:いけない|いけません|だめ|ダメ)(だよ|だ|です|よ)?', (m) => tail(m, 'たら' + g.proh), '禁止（〜してはいけない）');
+      add('(?<=[んい])(?:では|じゃ)(?:いけない|いけません|だめ|ダメ)(だよ|だ|です|よ)?', (m) => tail(m, 'だら' + g.proh), '禁止（〜してはいけない）');
+    }
+
+    // 説明の「〜んだ」「〜なんだ」
+    const PRE_N = '(?<=[うくぐすつぬぶむるいた])';
+    const n = g.nda || {};
+    if (c.da) add(START + 'なんだ(?=[、,！!？?\\s])', 'なん' + c.da, 'あいづちの「なんだ」');
+    add('なんだよ' + END, n.nandaYo || n.nanda, '説明の「〜んだ・〜なんだ」');
+    add('なんだね' + END, n.nandaNe, '説明の「〜んだ・〜なんだ」');
+    add('なんだ' + END, n.nanda, '説明の「〜んだ・〜なんだ」');
+    add(PRE_N + 'んだよ' + END, n.ndaYo || n.nda, '説明の「〜んだ・〜なんだ」');
+    add(PRE_N + 'んだね' + END, n.ndaNe, '説明の「〜んだ・〜なんだ」');
+    add(PRE_N + 'んだ' + END, n.nda, '説明の「〜んだ・〜なんだ」');
+    if (c.daKedo) add('(?<=[うくぐすつぬぶむるいたな])んだ(?:けど|けれど)', 'ん' + c.daKedo, '説明の「〜んだ・〜なんだ」');
+    if (c.daKara) add('(?<=[うくぐすつぬぶむるいたな])んだから', 'ん' + c.daKara, '説明の「〜んだ・〜なんだ」');
+    if (c.daTte) add('(?<=[うくぐすつぬぶむるいたな])んだって', 'ん' + c.daTte, '説明の「〜んだ・〜なんだ」');
+
+    // 断定の「だ」まわり
+    const COP_LB = '(?<!ん)(?<!(?:^|[^ぁ-ゖ])[また])(?<![泳脱急騒嗅稼繋注防仰剥扱紡研継接漕担]い)(?<![よぬそわ]い)';
+    const NOT_START = '(?<=[^\\s。、，,！？!?「『（(])';
+    add(COP_LB + 'だよね' + END, c.daYone, '断定の「だ」');
+    add(COP_LB + 'だよ' + END, c.daYo, '断定の「だ」');
+    add(COP_LB + 'だね' + END, c.daNe, '断定の「だ」');
+    add(COP_LB + 'だな' + END, c.daNa || c.daNe, '断定の「だ」');
+    add(NOT_START + COP_LB + 'だから', c.daKara, '断定の「だ」');
+    add(NOT_START + 'なので', c.daKara, '断定の「だ」');
+    add(NOT_START + COP_LB + 'だ(?:けど|けれど|けれども)', c.daKedo, '断定の「だ」');
+    add(COP_LB + 'だった', c.daTta, '断定の「だ」');
+    add(NOT_START + COP_LB + 'だって', c.daTte, '断定の「だ」');
+    add(NOT_START + COP_LB + 'だし(?=[、,])', c.da ? c.da + 'し' : null, '断定の「だ」');
+    if (c.rou_n || c.rou_v) {
+      add(NOT_START + '(?<![泳脱急騒嗅稼繋注防仰剥扱紡研継接漕担]い)(?:だろう|だろ|でしょう|でしょ)' + (c.rouNoQ ? '(?!う?[？?])' : ''), (m) => {
+        const p = prevChar(m);
+        if (p === 'ん') return 'rou_nN' in c ? c.rou_nN : (c.rou_n ?? null);
+        return PRED.includes(p) ? (c.rou_v ?? null) : (c.rou_n ?? null);
+      }, '推量（〜だろう・〜でしょう）');
+    }
+    // 「じゃない」まわり
+    add('じゃん' + '(?=[。、，,！？!?\\s」』）)…〜~♪ー]|$)', g.jan, '「〜じゃない」');
+    add('じゃないか', g.janaika, '「〜じゃない」');
+    if (g.janaiQ || g.janaiQp) {
+      add('(?:じゃない|ではない)(?:の|か)?(?=' + QM + ')', (m) => {
+        const p = prevChar(m);
+        return p && PRED.includes(p) ? (g.janaiQp ?? null) : (g.janaiQ ?? null);
+      }, '「〜じゃない」');
+    }
+    add('(?:じゃなかった|ではなかった)', g.janakatta, '「〜じゃない」');
+    add('(?:じゃないです|じゃありません|ではありません)', g.janaiPolite, '「〜じゃない」');
+    add('(?:じゃない|ではない)' + END, g.janaiNeg, '「〜じゃない」');
+    add(COP_LB + 'だ' + END, c.da, '断定の「だ」');
+
+    // 「〜ている」
+    if (g.prog) {
+      const p = g.prog;
+      const forms = [['ました', p.mashita], ['ます', p.masu], ['ない', p.nai], ['る', p.ru], ['た', p.ta], ['て', p.te]];
+      const label = '「〜ている」';
+      for (const [k, v] of forms) {
+        if (!v) continue;
+        add('てい' + k, v, label);
+        add('(?<=[んい])でい' + k, voice(v), label);
+        if (k !== 'て') {
+          add(TE_ALLOW + 'て' + k, v, label);
+          add('(?<=[んい])で' + k, voice(v), label);
+        }
+      }
+    }
+
+    // 「〜てしまう」「〜ちゃう」
+    if (g.shimau) {
+      const s = g.shimau;
+      const lb = '(?<=[っいしえけげせてねべめれきちりびみ見来着寝出])';
+      if (s.ta) {
+        add('てしまった', s.ta, '「〜てしまう」');
+        add('でしまった', voice(s.ta), '「〜てしまう」');
+        add(lb + 'ちゃった', s.ta, '「〜てしまう」');
+        add('(?<=ん)じゃった', voice(s.ta), '「〜てしまう」');
+      }
+      if (s.te) {
+        add('てしまって', s.te, '「〜てしまう」');
+        add(lb + 'ちゃって', s.te, '「〜てしまう」');
+      }
+      if (s.u) {
+        add('てしまう', s.u, '「〜てしまう」');
+        add(lb + 'ちゃう', s.u, '「〜てしまう」');
+      }
+    }
+
+    // 打ち消し「〜ない」
+    if (g.neg) {
+      const ng = g.neg;
+      for (const [src, to] of ng.special || []) add(src, to, '打ち消し（〜ない）');
+      const groups = [
+        [NEG_A, ng.a, ng.pastA || ng.past],
+        [NEG_E, ng.e || ng.a, ng.pastE || ng.past],
+        [NEG_I, ng.i || ng.e || ng.a, ng.pastI || ng.pastE || ng.past],
+      ];
+      for (const [lb, now, past] of groups) {
+        const label = '打ち消し（〜ない）';
+        if (ng.deReq) add(lb + 'ないで(?=ください|くれ|ね|よ|。|！|!|$)', ng.deReq, '「〜しないで」');
+        if (ng.de) add(lb + 'ないで', ng.de, '「〜しないで」');
+        if (past) add(lb + 'なかった', past, '打ち消し（〜ない）');
+        if (ng.temo) add(lb + 'なくても', ng.temo, '打ち消し（〜ない）');
+        if (ng.te) add(lb + 'なくて', ng.te, '打ち消し（〜ない）');
+        add(lb + 'ない', now, label);
+      }
+    }
+
+    // 問いかけの「〜の？」
+    if (g.q) {
+      const lbChars = (g.q.allowN ? PRED + 'ん' : PRED) + 'っ';
+      if (g.q.nano) add('なの(?=' + QM + ')', g.q.nano, '問いかけの「〜の？」');
+      if (g.q.no) add('(?<=[' + lbChars + '])の(?=' + QM + ')', g.q.no, '問いかけの「〜の？」');
+    }
+
+    // 「〜しなさい」
+    if (g.nasai) add('なさい', g.nasai, '「〜しなさい」');
+
+    // 理由「から・ので」、逆接「けど」
+    let extraLB = g.prog && g.prog.ru && /う$/.test(g.prog.ru) ? '|(?<=[とど]う)' : '';
+    if (g.prog && g.prog.ru && /っ$/.test(g.prog.ru)) extraLB += '|(?<=[ちじ]ょっ)';
+    if (g.kaAdj) extraLB += '|(?<=[なよ]か)(?<!おなか|せなか|まんなか)';
+    // 「あなたから」「あなたよ」の「た」は過去ではないので外す
+    const PRED_LB = '(?:(?<=[' + PRED + 'ん])(?<![さゃく]ん)(?<!なた|んた)' + ODAN_U + extraLB + ')';
+    if (g.kara) {
+      add(PRED_LB + '(?<!きょう|きのう|あした|むこう)から', g.kara, '理由の「から・ので」');
+      add(PRED_LB + 'ので', g.kara, '理由の「から・ので」');
+    }
+    if (g.kedo) add(PRED_LB + '(?:けど|けれど|けれども)', g.kedo, '逆接の「けど」');
+
+    // 九州の「〜か」形容詞（よか・なか・寒か）／名古屋の「にゃあ」
+    if (g.kaAdj) {
+      const tails = ['よ', 'ね', 'から', g.kara, g.kedo, (g.part || {}).yo].filter(Boolean);
+      const tail = '(?=[。、，,！？!?\\s」』）)…〜~♪ー]|$|' + tails.join('|') + ')';
+      add('(?<=[寒暑熱痛早遅高安強弱長短広狭重軽多近遠赤青白黒怖辛甘若古太細眠痒])い' + tail, 'か', '九州の「〜か」（よか・なか）');
+      add('(?<=[楽嬉悲寂美新正詳難厳優激涼忙恥])しい' + tail, 'しか', '九州の「〜か」（よか・なか）');
+      add('(?<=[きしちにびみりいぎじえけせてねべめれ])たい' + tail, 'たか', '九州の「〜か」（よか・なか）');
+      add('ない' + tail, 'なか', '九州の「〜か」（よか・なか）');
+    }
+    if (g.nyaa) add('(?<!ら)ない(?=[。、，,！？!?\\s」』）)…〜~♪ー]|$|よ|ね|がや|がね|で)', 'にゃあ', '名古屋の音（ない→にゃあ）');
+
+    // 文末の「よ」「ね」
+    const p = g.part || {};
+    const PART_LB = '(?:(?<=[' + PRED + 'ん])(?<!なた|んた)' + ODAN_U + extraLB + '|(?<=[んい]だ))' + NOT_POLITE;
+    add(PART_LB + 'よね' + END, p.yone, '文末の「よね」');
+    add(PART_LB + 'よ' + END, p.yo, '文末の「よ」');
+    add('(?:(?<=[いたん])' + extraLB + ')' + NOT_POLITE + 'ね' + END, p.ne, '文末の「ね」');
+    add('(?<=[' + VEND + '])' + ODAN_U + NOT_POLITE + 'ね' + END, p.neV || p.ne, '文末の「ね」');
+    add('(?<=[てで])ね' + END, p.teNe, '頼むときの「〜てね」');
+
+    return R;
+  }
+
+  // ---------- 各方言 ----------
+  const S = START; // 文頭
+  const INT = '(?:とても|すごく|めちゃくちゃ|めちゃめちゃ|めっちゃ|非常に|ものすごく)';
+  const DAME = '(?:だめ|ダメ|駄目)';
+  const ARIGATO = '(?:どうもありがとうございました|どうもありがとうございます|ありがとうございました|ありがとうございます|どうもありがとう|ありがとう)';
+  const KATAZUKE = (neg, nasai) => [
+    ['(?:片付け|片づけ|かたづけ)なさい', 'なおし' + (nasai || 'なさい'), '西日本で「片付ける」は「なおす」'],
+    ['(?:片付け|片づけ|かたづけ)(?:る)', 'なおす', '西日本で「片付ける」は「なおす」'],
+    ['(?:片付け|片づけ|かたづけ)た', 'なおした', '西日本で「片付ける」は「なおす」'],
+    ['(?:片付け|片づけ|かたづけ)て', 'なおして', '西日本で「片付ける」は「なおす」'],
+    ['(?:片付け|片づけ|かたづけ)ない', 'なおさ' + neg, '西日本で「片付ける」は「なおす」'],
+  ];
+  const NOT_PROG = '(?!い[るたなま]|[るた](?![^。、！？!?\\s]))';
+  const UONBIN = (omou) => [
+    ['言って' + NOT_PROG, '言うて', '「言って」→「言うて」（西日本の音便）'],
+    ['言った', '言うた', '「言った」→「言うた」（西日本の音便）'],
+    ['買って' + NOT_PROG, '買うて', '「買って」→「買うて」（西日本の音便）'],
+    ['買った', '買うた', '「買った」→「買うた」（西日本の音便）'],
+    ['思って' + NOT_PROG, omou + 'て', `「思って」→「${omou}て」（西日本の音便）`],
+    ['もらった', 'もろた', '「もらった」→「もろた」（西日本の音便）'],
+    ['もらって' + NOT_PROG, 'もろて', '「もらって」→「もろて」（西日本の音便）'],
+  ];
+
+  const DIALECTS = [
+    {
+      id: 'hokkaido', name: '北海道弁', area: '北海道',
+      lead: '共通語に近く、「なまら」「〜っしょ」「したっけ」などの語で色が出ます。',
+      vocab: [
+        [INT, 'なまら', '「とても」は「なまら」'],
+        ['疲れた', 'こわい', '北海道の「こわい」は「疲れた」の意味'],
+        ['怖い', 'おっかない', '「怖い」は「おっかない」（「こわい」は疲れたの意味）'],
+        ['寒かった', 'しばれた', '強い寒さは「しばれる」'],
+        ['寒い', 'しばれる', '強い寒さは「しばれる」'],
+        ['捨て(る|た|て|ない|ます)', '投げ$1', 'ごみを「投げる」＝捨てる'],
+        ['とうもろこし|トウモロコシ', 'とうきび', 'とうもろこしは「とうきび」'],
+        [S + '(?:それじゃあね|じゃあね|じゃね|またね)', 'したっけね', '別れぎわの「したっけ」'],
+        [S + '(?:それじゃあ|じゃあ|それじゃ)(?=[、,])', 'したら', '「じゃあ、」は「したら、」'],
+        ['どういたしまして', 'なんもなんも', 'お礼への返しは「なんもなんも」'],
+        ['大変だった', 'ゆるくなかった', '「大変」は「ゆるくない」'],
+        ['大変だ(?:よ|ね)?' + END, 'ゆるくない', '「大変」は「ゆるくない」'],
+        ['かわいい|可愛い', 'めんこい', '「かわいい」は「めんこい」'],
+        ['落ち着かない', 'あずましくない', '「落ち着かない」は「あずましくない」'],
+      ],
+      g: {
+        cop: { daYo: 'だわ', daYone: 'だべさ', rou_n: 'っしょ', rou_v: 'っしょ', rou_nN: null },
+        jan: 'っしょ', janaiQ: 'でないかい', janaiQp: 'っしょ',
+        nda: { ndaYo: 'んだわ', nandaYo: 'なんだわ' },
+        vol: 'be',
+        part: { yone: 'っしょ' },
+      },
+    },
+    {
+      id: 'sendai', name: '仙台弁', area: '東北（宮城）',
+      lead: '「いぎなり」「〜だっちゃ」「〜だべ」「んだ」。東北のことばの中では共通語に近いほうです。',
+      vocab: [
+        [INT, 'いぎなり', '仙台で「とても」は「いぎなり」'],
+        ['恥ずかしい', 'おしょすい', '「恥ずかしい」は「おしょすい」'],
+        ['怒られた', 'ごしゃがれた', '「怒る」は「ごしゃぐ」'],
+        ['怒って', 'ごしゃいで', '「怒る」は「ごしゃぐ」'],
+        ['怒る', 'ごしゃぐ', '「怒る」は「ごしゃぐ」'],
+        ['かわいい|可愛い', 'めんこい', '「かわいい」は「めんこい」'],
+        ['捨て(る|た|て|ない|ます)', '投げ$1', 'ごみを「投げる」＝捨てる'],
+        ['疲れた', 'こわい', '東北の「こわい」は「疲れた」の意味'],
+        [S + 'そうだよね', 'んだべ', 'あいづちの「んだ」'],
+        [S + 'そうだよ', 'んだっちゃ', 'あいづちの「んだ」'],
+        [S + 'そうだね', 'んだね', 'あいづちの「んだ」'],
+        [S + 'そうだ(?=[。、，,！!\\s]|$)', 'んだ', 'あいづちの「んだ」'],
+        [S + 'だから', 'んだがら', '「だから」は「んだがら」'],
+        ['(て|で)ください', '$1けらいん', '「〜してください」は「〜してけらいん」'],
+        [DAME + '(?:だよ|だ)?', 'わがんね', '「だめ」は「わがんね」'],
+      ],
+      g: {
+        cop: { daYo: 'だっちゃ', daYone: 'だべ', daKara: 'だがら', rou_n: 'だべ', rou_v: 'べ' },
+        jan: 'べ', janaiQ: 'だべ', janaiQp: 'べ', janaiNeg: 'でねぇ', janakatta: 'でねがった',
+        nda: { ndaYo: 'んだっちゃ', nandaYo: 'なんだっちゃ' },
+        obl: 'ねばなんねぇ', oblS: 'しねばなんねぇ',
+        prog: { nai: 'てねぇ' },
+        neg: {
+          a: 'ねぇ', past: 'ねがった',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'しねぇ'],
+            ['来ない', '来ねぇ'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'いねぇ'],
+          ],
+        },
+        vol: 'be',
+        kara: 'がら',
+        part: { yo: 'っちゃ', yone: 'べ' },
+      },
+    },
+    {
+      id: 'nagoya', name: '名古屋弁', area: '中部（愛知）',
+      lead: '「でら」「〜だがや」「〜でかん」。ai が「ゃあ」になる音（ないがにゃあ）も特徴です。',
+      vocab: [
+        [INT, 'でら', '「とても」は「でら」'],
+        ['すごい', 'どえりゃあ', '「すごい」は「どえりゃあ」（いまの若い人は「でら」）'],
+        ['疲れた', 'えらい', '「疲れた」は「えらい」'],
+        [DAME + 'だよ', 'でかんて', '「だめ」は「でかん」'],
+        [DAME + '(?:だ)?', 'でかん', '「だめ」は「でかん」'],
+        ['自転車', 'けった', '自転車は「けった」'],
+        ['捨てる', 'ほかる', '「捨てる」は「ほかる」'],
+        ['捨てた', 'ほかった', '「捨てる」は「ほかる」'],
+        ['捨てて', 'ほかって', '「捨てる」は「ほかる」'],
+        ['捨てない', 'ほからん', '「捨てる」は「ほかる」'],
+        ['うまい|おいしい', 'うみゃあ', '「うまい」は「うみゃあ」（ai→ゃあ）'],
+        ['高い', 'たきゃあ', '「高い」は「たきゃあ」（ai→ゃあ）'],
+        ['早く', '早よ', '「早く」は「早よ」'],
+        ['お前', 'おみゃあ', '「お前」は「おみゃあ」'],
+        ['机を運(ぶ|んで|んだ)', (m) => '机をつ' + { 'ぶ': 'る', 'んで': 'って', 'んだ': 'った' }[m[1]], '机を運ぶのは「つる」'],
+        ['準備', 'まわし', '「準備」は「まわし」'],
+      ],
+      g: {
+        cop: { daYo: 'だがや', daNe: 'だがね', daYone: 'だがね', daKara: 'だで' },
+        janaiQ: 'じゃにゃあ', janaiQp: 'がね', janaiNeg: 'じゃにゃあ',
+        nda: { nda: 'んだわ', ndaYo: 'んだがや', nanda: 'なんだわ', nandaYo: 'なんだがや', nandaNe: 'なんだがね' },
+        obl: 'なかん', oblS: 'せなかん',
+        proh: 'かん',
+        prog: { ru: 'とる', ta: 'とった', nai: 'とらん', masu: 'とります', mashita: 'とりました', te: 'とって' },
+        shimau: { ta: 'てまった', te: 'てまって', u: 'てまう' },
+        neg: {
+          a: 'ん', past: 'んかった', temo: 'んでも', te: 'んで',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'せん'],
+            ['来ない', '来ん'],
+            ['来なかった', '来んかった'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'おらん'],
+          ],
+        },
+        vol: 'mai',
+        nasai: 'やあ',
+        kara: 'で',
+        nyaa: true,
+        part: { yo: 'がや', yone: 'がね' },
+      },
+    },
+    {
+      id: 'kyoto', name: '京都弁', area: '近畿（京都）',
+      lead: '「おおきに」「〜どす」「〜はる」「〜しいひん」。「どす」「さかい」は今は年配の人や花街に残る言い方です。',
+      vocab: [
+        [ARIGATO, 'おおきに', 'お礼は「おおきに」'],
+        ['いらっしゃいませ|いらっしゃい', 'おいでやす', '迎えることばは「おいでやす」'],
+        ['ごめんなさい|すみません', 'かんにんな', 'あやまるときは「かんにん」'],
+        [INT, 'えらい', '関西で「とても」は「えらい」'],
+        ['本当に', 'ほんまに', '「本当」は「ほんま」'],
+        ['本当', 'ほんま', '「本当」は「ほんま」'],
+        [DAME + 'だよ', 'あかんで', '「だめ」は「あかん」'],
+        [DAME + '(?:だ)?', 'あかん', '「だめ」は「あかん」'],
+        ['(?<![わしゃ])(?:いい|良い)(?!え)', 'ええ', '「いい」は「ええ」'],
+        ['違います', 'ちゃいます', '「違う」は「ちゃう」'],
+        ['違う', 'ちゃう', '「違う」は「ちゃう」'],
+        ['面白|おもしろ', 'おもろ', '「面白い」は「おもろい」'],
+        ['捨て(る)', 'ほかす', '「捨てる」は「ほかす」'],
+        ['捨てた', 'ほかした', '「捨てる」は「ほかす」'],
+        ['捨てて', 'ほかして', '「捨てる」は「ほかす」'],
+        ['早く', 'はよ', '「早く」は「はよ」'],
+        ...KATAZUKE('へん', 'よし'),
+        ...UONBIN('思'),
+        [S + 'だから', 'そやさかい', '「だから」は「そやさかい」（年配の言い方）'],
+        [S + 'だけど', 'そやけど', '「だけど」は「そやけど」'],
+        [S + '(?:それじゃあ|じゃあ|それじゃ)', 'ほな', '「じゃあ」は「ほな」'],
+        [S + 'そうだね', 'そうやね', '「そうだね」は「そうやね」'],
+        ['そうなんだよ', 'そうなんやで', '「そうなんだ」は「そうなんや」'],
+        ['そうなんだ', 'そうなんや', '「そうなんだ」は「そうなんや」'],
+        ['(?:ではありません|じゃありません)', 'やおへん', '「〜ではありません」は「〜やおへん」'],
+        ['ありません', 'おへん', '「ありません」は「おへん」'],
+        ['(?<!い)ですね' + END, 'どすなあ', '丁寧の「です」は「どす」'],
+        ['(?<!い)ですよ' + END, 'どすえ', '丁寧の「です」は「どす」、文末の「え」'],
+        ['(?<!い)でした', 'どした', '丁寧の「です」は「どす」'],
+        ['(?<!い)でしょう', 'どっしゃろ', '「でしょう」は「どっしゃろ」'],
+        ['(?<!い)です', 'どす', '丁寧の「です」は「どす」'],
+      ],
+      g: {
+        cop: { da: 'や', daYo: 'やで', daNe: 'やね', daYone: 'やんなあ', daKara: 'やさかい', daKedo: 'やけど', daTta: 'やった', daTte: 'やって', rou_n: 'やろ', rou_v: 'やろ' },
+        jan: 'やん', janaika: 'やんか', janaiQ: 'ちゃう', janaiQp: 'やん', janaiNeg: 'ちゃう', janakatta: 'ちゃうかった', janaiPolite: 'やおへん',
+        nda: { nda: 'ねん', ndaYo: 'ねん', ndaNe: 'ねんな', nanda: 'やねん', nandaYo: 'やねん', nandaNe: 'なんやね' },
+        obl: 'なあかん', oblS: 'せなあかん',
+        proh: 'あかん', prohYo: 'で',
+        prog: { ru: 'てる', ta: 'てた', nai: 'てへん', masu: 'てます', mashita: 'てました' },
+        shimau: { ta: 'てしもた', te: 'てしもて' },
+        neg: {
+          a: 'へん', i: 'ひん', past: 'へんかった', pastI: 'ひんかった', deReq: 'んといて', de: 'んと', temo: 'んでも',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しないで(?=ください|くれ|ね|よ|。|！|!|$)', 'せんといて'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しないで', 'せんと'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'しいひん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しなかった', 'しいひんかった'],
+            ['来ない', 'きいひん'],
+            ['見ない', '見いひん'],
+            ['てみない', 'てみいひん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'いいひん'],
+            ['(知ら|わから|分から|いら|たまら|つまら|くだら|かまわ|構わ)ない', '$1へん'],
+          ],
+        },
+        vol: { yo: 'や', ka: 'か', ne: 'な', end: '' },
+        q: { no: 'ん', nano: 'なん' },
+        nasai: 'よし',
+        kara: 'さかい',
+        part: { yo: 'で', ne: 'なあ', neV: 'わ', yone: 'やんなあ', teNe: 'な' },
+      },
+    },
+    {
+      id: 'osaka', name: '大阪弁', area: '近畿（大阪）',
+      lead: '「めっちゃ」「〜やねん」「〜へん」「あかん」。テレビでもおなじみの関西のことばです。',
+      vocab: [
+        [ARIGATO, 'おおきに', 'お礼は「おおきに」（いまは商売の場や年配の人に多い）'],
+        [INT, 'めっちゃ', '「とても」は「めっちゃ」'],
+        ['本当に', 'ほんまに', '「本当」は「ほんま」'],
+        ['本当', 'ほんま', '「本当」は「ほんま」'],
+        [DAME + 'だよ', 'あかんで', '「だめ」は「あかん」'],
+        [DAME + 'だね', 'あかんな', '「だめ」は「あかん」'],
+        [DAME + 'です', 'あきません', '「だめ」は「あかん」'],
+        [DAME + '(?:だ)?', 'あかん', '「だめ」は「あかん」'],
+        ['(?<![わしゃ])(?:いい|良い)よ' + END, 'ええで', '「いい」は「ええ」'],
+        ['(?<![わしゃ])(?:いい|良い)ね' + END, 'ええな', '「いい」は「ええ」'],
+        ['(?<![わしゃ])(?:いい|良い)(?!え)', 'ええ', '「いい」は「ええ」'],
+        ['違います', 'ちゃいます', '「違う」は「ちゃう」'],
+        ['違うよ', 'ちゃうで', '「違う」は「ちゃう」'],
+        ['違った', 'ちゃうかった', '「違う」は「ちゃう」'],
+        ['違う', 'ちゃう', '「違う」は「ちゃう」'],
+        ['面白|おもしろ', 'おもろ', '「面白い」は「おもろい」'],
+        ['捨てる', 'ほかす', '「捨てる」は「ほかす」'],
+        ['捨てた', 'ほかした', '「捨てる」は「ほかす」'],
+        ['捨てて', 'ほかして', '「捨てる」は「ほかす」'],
+        ['捨てない', 'ほかさへん', '「捨てる」は「ほかす」'],
+        ['早く', 'はよ', '「早く」は「はよ」'],
+        ['あなた', 'あんた', '「あなた」は「あんた」'],
+        ['すみません', 'すんません', '「すみません」は「すんません」'],
+        ['めんどくさい|面倒くさい', 'めんどい', '「めんどくさい」は「めんどい」'],
+        ['ばか|バカ|馬鹿', 'あほ', '関西では「ばか」より「あほ」（「ばか」はきつく聞こえる）'],
+        ...KATAZUKE('へん', 'や'),
+        ...UONBIN('思'),
+        [S + 'そうだよね', 'せやんな', '「そうだ」は「せや」'],
+        [S + 'そうだよ', 'せやで', '「そうだ」は「せや」'],
+        [S + 'そうだね', 'せやな', '「そうだ」は「せや」'],
+        [S + 'そうだ(?=[。、，,！!\\s]|$)', 'せや', '「そうだ」は「せや」'],
+        ['そうなんだよ', 'そうなんやで', '「そうなんだ」は「そうなんや」'],
+        ['そうなんだね', 'そうなんやな', '「そうなんだ」は「そうなんや」'],
+        ['そうなんだ', 'そうなんや', '「そうなんだ」は「そうなんや」'],
+        [S + 'だから', 'せやから', '「だから」は「せやから」'],
+        [S + 'だけど', 'せやけど', '「だけど」は「せやけど」'],
+        [S + '(?:それじゃあね|じゃあね)', 'ほなね', '「じゃあ」は「ほな」'],
+        [S + '(?:それじゃあ|じゃあ|それじゃ)', 'ほな', '「じゃあ」は「ほな」'],
+      ],
+      g: {
+        cop: { da: 'や', daYo: 'やで', daNe: 'やな', daYone: 'やんな', daKara: 'やから', daKedo: 'やけど', daTta: 'やった', daTte: 'やって', rou_n: 'やろ', rou_v: 'やろ' },
+        jan: 'やん', janaika: 'やんか', janaiQ: 'ちゃう', janaiQp: 'やん', janaiNeg: 'ちゃう', janakatta: 'ちゃうかった', janaiPolite: 'ちゃいます',
+        nda: { nda: 'ねん', ndaYo: 'ねん', ndaNe: 'ねんな', nanda: 'やねん', nandaYo: 'やねん', nandaNe: 'なんやな' },
+        obl: 'なあかん', oblS: 'せなあかん',
+        proh: 'あかん', prohYo: 'で',
+        prog: { ru: 'てる', ta: 'てた', nai: 'てへん', masu: 'てます', mashita: 'てました' },
+        shimau: { ta: 'てもうた', te: 'てもうて', u: 'てまう' },
+        neg: {
+          a: 'へん', past: 'へんかった', deReq: 'んといて', de: 'んと', temo: 'んでも',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しないで(?=ください|くれ|ね|よ|。|！|!|$)', 'せんといて'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しないで', 'せんと'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'せえへん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しなかった', 'せえへんかった'],
+            ['来ない', 'けえへん'],
+            ['来なかった', 'けえへんかった'],
+            ['見ない', '見いひん'],
+            ['てみない', 'てみいひん'],
+            ['出ない', '出えへん'],
+            ['寝ない', '寝えへん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'おらへん'],
+            ['(知ら|わから|分から|いら|たまら|つまら|くだら|かまわ|構わ|すま)ない', '$1ん'],
+          ],
+        },
+        vol: { yo: 'や', ka: 'か', ne: 'な', end: '' },
+        q: { no: 'ん', nano: 'なん' },
+        nasai: 'や',
+        kara: 'から',
+        part: { yo: 'で', ne: 'なあ', neV: 'わ', yone: 'やんな', teNe: 'な' },
+      },
+    },
+    {
+      id: 'hiroshima', name: '広島弁', area: '中国（広島）',
+      lead: '「じゃけぇ」「ぶち」「〜しんさい」「たいぎい」。断定は「じゃ」、そうは「ほう」になります。',
+      vocab: [
+        [INT, 'ぶち', '「とても」は「ぶち」（若い人は「ばり」も）'],
+        ['本当に', 'ほんまに', '「本当」は「ほんま」'],
+        ['本当', 'ほんま', '「本当」は「ほんま」'],
+        ['めんどくさい|面倒くさい|めんどうくさい|だるい', 'たいぎい', '「めんどう」は「たいぎい」'],
+        ['疲れた', 'えらい', '「疲れた」は「えらい」'],
+        [DAME + 'だよ', 'いけんよ', '「だめ」は「いけん」'],
+        [DAME + 'だね', 'いけんのう', '「だめ」は「いけん」'],
+        [DAME + '(?:だ)?', 'いけん', '「だめ」は「いけん」'],
+        ['(?<![わしゃ])(?:いい|良い)(?!え)', 'ええ', '「いい」は「ええ」'],
+        ['早く', 'はよう', '「早く」は「はよう」'],
+        ...KATAZUKE('ん', 'んさい'),
+        ...UONBIN('思う'),
+        [S + 'そうだよね', 'ほうじゃろ', '「そう」は「ほう」'],
+        [S + 'そうだよ', 'ほうじゃ', '「そう」は「ほう」'],
+        [S + 'そうだね', 'ほうじゃのう', '「そう」は「ほう」'],
+        [S + 'そうなんだ', 'ほうなんじゃ', '「そう」は「ほう」'],
+        [S + 'そうなの(?=[？?])', 'ほうなん', '「そう」は「ほう」'],
+        [S + 'そうか', 'ほうか', '「そう」は「ほう」'],
+        [S + 'そうだ(?=[。、，,！!\\s]|$)', 'ほうじゃ', '「そう」は「ほう」'],
+        [S + 'だから', 'じゃけぇ', '「だから」は「じゃけぇ」'],
+        [S + 'だけど', 'じゃけど', '「だけど」は「じゃけど」'],
+        [S + 'それで', 'ほいで', '「それで」は「ほいで」'],
+        [S + '(?:それじゃあね|じゃあね)', 'ほいじゃあね', '「じゃあ」は「ほいじゃあ」'],
+        [S + '(?:それじゃあ|じゃあ|それじゃ)', 'ほいじゃあ', '「じゃあ」は「ほいじゃあ」'],
+      ],
+      g: {
+        cop: { da: 'じゃ', daYo: 'じゃけぇ', daNe: 'じゃのう', daYone: 'じゃろ', daKara: 'じゃけぇ', daKedo: 'じゃけど', daTta: 'じゃった', daTte: 'じゃって', rou_n: 'じゃろ', rou_v: 'じゃろ' },
+        janaiQ: 'じゃろ', janaiQp: 'じゃろ',
+        nda: { nda: 'んじゃ', ndaYo: 'んよ', ndaNe: 'んじゃのう', nanda: 'なんじゃ', nandaYo: 'なんよ', nandaNe: 'なんじゃのう' },
+        obl: 'んといけん', oblS: 'せんといけん',
+        proh: 'いけん', prohYo: 'よ',
+        prog: { ru: 'とる', ta: 'とった', nai: 'とらん', masu: 'とります', mashita: 'とりました', te: 'とって' },
+        shimau: { ta: 'てしもうた', te: 'てしもうて' },
+        neg: {
+          a: 'ん', past: 'んかった', temo: 'んでも', te: 'んで',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'せん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しなかった', 'せんかった'],
+            ['来ない', '来ん'],
+            ['来なかった', '来んかった'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'おらん'],
+          ],
+        },
+        vol: { yo: 'うや', end: 'うや' },
+        q: { no: 'ん', nano: 'なん' },
+        nasai: 'んさい',
+        kara: 'けぇ',
+        part: { ne: 'のう', neV: 'けぇ', yone: 'じゃろ' },
+      },
+    },
+    {
+      id: 'tosa', name: '土佐弁', area: '四国（高知）',
+      lead: '「〜ぜよ」「〜じゃき」「〜ちゅう」「まっこと」。「ぜよ」は坂本龍馬で有名ですが、いまの高知ではあまり聞きません。',
+      vocab: [
+        [INT, 'こじゃんと', '「とても・たくさん」は「こじゃんと」'],
+        ['本当に', 'まっこと', '「本当に」は「まっこと」'],
+        ['ちょっと|少し', 'ちっくと', '「少し」は「ちっくと」'],
+        ['びっくりした|驚いた', 'たまるか', '驚いたときの「たまるか」'],
+        [DAME + '(?:だよ|だ)?', 'いかん', '「だめ」は「いかん」'],
+        ['(?<![わしゃ])(?:いい|良い)(?!え)', 'えい', '「いい」は「えい」'],
+        ['早く', 'はよう', '「早く」は「はよう」'],
+        ...KATAZUKE('ん', null),
+        ...UONBIN('思う'),
+        [S + 'だから', 'じゃき', '「だから」は「じゃき」'],
+        [S + 'だけど', 'じゃけんど', '「だけど」は「じゃけんど」'],
+      ],
+      g: {
+        cop: { da: 'じゃ', daYo: 'じゃき', daNe: 'じゃね', daYone: 'じゃろう', daKara: 'じゃき', daKedo: 'じゃけんど', daTta: 'じゃった', daTte: 'じゃって', rou_n: 'じゃろう', rou_v: 'ろう' },
+        janaiQ: 'じゃろう', janaiQp: 'ろう',
+        nda: { nda: 'がよ', ndaYo: 'がよ', ndaNe: 'がやね', nanda: 'ながよ', nandaYo: 'ながよ', nandaNe: 'ながやね' },
+        obl: 'にゃいかん', oblS: 'せにゃいかん',
+        proh: 'いかん', prohYo: 'ぜよ',
+        prog: { ru: 'ちゅう', ta: 'ちょった', te: 'ちょって' },
+        shimau: { ta: 'てしもうた' },
+        neg: {
+          a: 'ん', past: 'んかった', temo: 'んでも', te: 'んで',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'せん'],
+            ['来ない', '来ん'],
+            ['来なかった', '来んかった'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'おらん'],
+          ],
+        },
+        q: { no: 'が', nano: 'なが' },
+        kara: 'き',
+        kedo: 'けんど',
+        part: { yo: 'ぜよ', yone: 'ろう' },
+      },
+    },
+    {
+      id: 'hakata', name: '博多弁', area: '九州（福岡）',
+      lead: '「ばり」「〜ばい」「〜けん」「〜と？」「よか」。形容詞が「〜か」になる九州の形も出ます。',
+      vocab: [
+        [INT, 'ばり', '「とても」は「ばり」'],
+        ['好きだよ', '好いとうよ', '「好き」は「好いとう」'],
+        ['好きだ(?=[。！!\\s]|$)', '好いとう', '「好き」は「好いとう」'],
+        ['(?:しょうがない|仕方がない|仕方ない|しかたがない|しかたない)', 'しょんなか', '「しかたない」は「しょんなか」'],
+        ['しかない', 'しかなか', '「ない」は「なか」（九州）'],
+        ['もったいない', 'もったいなか', '「ない」は「なか」（九州）'],
+        ['疲れた', 'きつかった', '九州で「疲れた」は「きつい」'],
+        [DAME + 'だよ', 'いかんばい', '「だめ」は「いかん」'],
+        [DAME + '(?:だ)?', 'いかん', '「だめ」は「いかん」'],
+        ['(?<![わしゃ])(?:いい|良い)(?!え)', 'よか', '「いい」は「よか」'],
+        ['早く', 'はよ', '「早く」は「はよ」'],
+        ['あなた', 'あんた', '「あなた」は「あんた」'],
+        ...KATAZUKE('ん', 'んしゃい'),
+        ...UONBIN('思う'),
+        [S + 'そうだよ', 'そうたい', '「そうだよ」は「そうたい」'],
+        [S + 'だから', 'やけん', '「だから」は「やけん」'],
+        [S + '(?:だけど|でも)', 'ばってん', '「だけど」は「ばってん」'],
+      ],
+      g: {
+        cop: { da: 'や', daYo: 'ばい', daNe: 'やね', daYone: 'やんね', daKara: 'やけん', daKedo: 'やけど', daTta: 'やった', daTte: 'やって', rou_n: 'やろ', rou_v: 'やろ' },
+        jan: 'やん', janaiQ: 'やん', janaiQp: 'やん', janaiNeg: 'やなか', janakatta: 'やなかった',
+        nda: { nda: 'とよ', ndaYo: 'とよ', ndaNe: 'とね', nanda: 'なんよ', nandaYo: 'なんよ', nandaNe: 'なんやね' },
+        obl: 'んといかん', oblS: 'せんといかん',
+        proh: 'いかん', prohYo: 'ばい',
+        prog: { ru: 'とう', ta: 'とった', nai: 'とらん', masu: 'とります', mashita: 'とりました', te: 'とって' },
+        shimau: { ta: 'てしもうた', te: 'てしもうて' },
+        neg: {
+          a: 'ん', e: 'らん', past: 'んかった', pastE: 'らんかった', temo: 'んでも', te: 'んで',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'せん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しなかった', 'せんかった'],
+            ['来ない', '来ん'],
+            ['見ない', '見らん'],
+            ['出ない', '出らん'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'おらん'],
+            ['(?<=くれ|しれ|られ|せ|え)ない', 'ん'],
+            ['(?<=くれ|しれ|られ|せ|え)なかった', 'んかった'],
+          ],
+        },
+        vol: { yo: 'うや' },
+        q: { no: 'と', nano: 'なと', allowN: true },
+        nasai: 'んしゃい',
+        kara: 'けん',
+        kedo: 'ばってん',
+        kaAdj: true,
+        part: { yo: 'ばい' },
+      },
+    },
+    {
+      id: 'kagoshima', name: '鹿児島弁', area: '九州（鹿児島）',
+      lead: '「わっぜ」「〜じゃっど」「〜じゃっで」「おやっとさあ」。本来の鹿児島弁は音が大きく変わるので、ここでは語と文末が中心です。',
+      vocab: [
+        [INT, 'わっぜ', '「とても」は「わっぜ」'],
+        ['すごい', 'わっぜか', '「すごい」は「わっぜか」'],
+        ['本当に', 'まこち', '「本当に」は「まこち」'],
+        ['ありがとうございました', 'あいがとさげもした', 'お礼は「あいがとさげもす」'],
+        ['ありがとうございます', 'あいがとさげもす', 'お礼は「あいがとさげもす」'],
+        ['ありがとう', 'あいがと', 'お礼は「あいがと」'],
+        ['お疲れ(?:さま|様)(?:でした|です)?', 'おやっとさあ', '「お疲れさま」は「おやっとさあ」'],
+        ['疲れた', 'だれた', '「疲れた」は「だれた」'],
+        ['恥ずかしい', 'げんなか', '「恥ずかしい」は「げんなか」'],
+        ['かわいそう', 'ぐらしか', '「かわいそう」は「ぐらしか」'],
+        ['適当', 'てげてげ', '「適当」は「てげてげ」'],
+        ['しかない', 'しかなか', '「ない」は「なか」（九州）'],
+        ['もったいない', 'もったいなか', '「ない」は「なか」（九州）'],
+        [DAME + '(?:だよ|だ)?', 'いかん', '「だめ」は「いかん」'],
+        ['(?<![わしゃ])(?:いい|良い)(?!え)', 'よか', '「いい」は「よか」'],
+        ['ございます', 'ごわす', '「ございます」は「ごわす」（西郷どんの言い方。いまはあまり使わない）'],
+        ...KATAZUKE('ん', null),
+        [S + '(?:そうだよ|そうだね|そうだ)(?=[。、，,！!\\s]|$)', 'じゃっど', 'あいづちの「じゃっど」'],
+        [S + 'だから', 'じゃっで', '「だから」は「じゃっで」'],
+        [S + 'だけど', 'じゃっどん', '「だけど」は「じゃっどん」'],
+      ],
+      g: {
+        cop: { da: 'じゃ', daYo: 'じゃっど', daNe: 'じゃね', daYone: 'じゃろ', daKara: 'じゃっで', daKedo: 'じゃっどん', daTta: 'じゃった', rou_n: 'じゃろ', rou_v: 'じゃろ' },
+        janaiQ: 'じゃろ', janaiQp: 'じゃろ', janaiNeg: 'じゃなか', janakatta: 'じゃなかった',
+        nda: { nanda: 'なんじゃ', nandaYo: 'なんじゃっど' },
+        obl: 'んといかん', oblS: 'せんといかん',
+        proh: 'いかん', prohYo: 'ど',
+        prog: { ru: 'ちょっ', ta: 'ちょった', nai: 'ちょらん', te: 'ちょって' },
+        shimau: { ta: 'てしもた' },
+        neg: {
+          a: 'ん', past: 'んかった', temo: 'んでも', te: 'んで',
+          special: [
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[をもはがにでと]))しない', 'せん'],
+            ['来ない', '来ん'],
+            ['来なかった', '来んかった'],
+            ['(?:(?<=^|[^ぁ-ゖ])|(?<=[がはもにで]))いない', 'おらん'],
+          ],
+        },
+        q: { no: 'と', nano: 'なと', allowN: true },
+        kara: 'で',
+        kedo: 'どん',
+        kaAdj: true,
+        part: { yo: 'ど', yone: 'じゃろ' },
+      },
+    },
+    {
+      id: 'okinawa', name: '沖縄のことば', area: '沖縄（うちなーやまとぐち）',
+      lead: '沖縄の人が話す日本語（うちなーやまとぐち）。「でーじ」「〜さー」「〜ねー」。お礼や迎えのことばは沖縄の言葉（うちなーぐち）から来ています。',
+      vocab: [
+        [INT, 'でーじ', '「とても」は「でーじ」'],
+        [ARIGATO, 'にふぇーでーびる', 'お礼は「にふぇーでーびる」（うちなーぐち）'],
+        ['いらっしゃいませ|いらっしゃい|ようこそ', 'めんそーれ', '迎えることばは「めんそーれ」（うちなーぐち）'],
+        ['(?:頑張って|頑張れ|がんばって|がんばれ)(?:ね|よ)?', 'ちばりよー', '「頑張って」は「ちばりよー」'],
+        ['びっくりした|驚いた', 'あきさみよー', '驚いたときの「あきさみよー」'],
+        ['なんとかなる(?:よ|さ)?', 'なんくるないさ', '「なんくるないさ」（本来は「まっとうにやっていれば、なんとかなる」）'],
+        ['おじいちゃん', 'おじい', '「おじいちゃん」は「おじい」'],
+        ['おばあちゃん', 'おばあ', '「おばあちゃん」は「おばあ」'],
+        ['適当', 'てーげー', '「適当」は「てーげー」'],
+        ['沖縄の人', 'うちなーんちゅ', '沖縄の人は「うちなーんちゅ」'],
+        ['(?:きれいな|美しい)海', '美ら海', '「きれいな海」は「美ら海（ちゅらうみ）」'],
+        ['(?<![わしゃ])(?:いいね|いいよ)' + END, '上等さー', '「いいね」は「上等さー」'],
+        [S + 'そうだよね', 'そうさねー', '「〜さー」で言い切る'],
+      ],
+      g: {
+        cop: { daYo: 'さー', daNe: 'さねー', daYone: 'さねー', rou_n: 'だはず', rou_v: 'はず', rou_nN: null, rouNoQ: true },
+        nda: { ndaYo: 'さー', nandaYo: 'さー' },
+        part: { yo: 'よー', ne: 'ねー', yone: 'よねー', teNe: 'ねー' },
+      },
+    },
+  ];
+
+  // ---------- ルール表の組み立て ----------
+  const compiled = {};
+  for (const d of DIALECTS) {
+    const R = [];
+    for (const [src, to, note] of d.vocab || []) R.push(rule(src, to, note));
+    for (const w of COMMON_KEEP) R.push(keep(w));
+    R.push(...grammar(d));
+    compiled[d.id] = R;
+  }
+
+  function convert(text, id) {
+    const rules = compiled[id];
+    if (!rules) throw new Error('unknown dialect: ' + id);
+    const segs = run(String(text || ''), rules);
+    return {
+      segs: segs.map((s) => ({ t: s.t, changed: !!s.changed, src: s.src || null, note: s.changed ? s.note : null })),
+      text: segs.map((s) => s.t).join(''),
+    };
+  }
+
+  const list = DIALECTS.map(({ id, name, area, lead }) => ({ id, name, area, lead }));
+  return { convert, list, ruleCount: (id) => (compiled[id] || []).length };
+});
+</script>
+<script>
+(function () {
+  'use strict';
+  const E = window.HougenEngine;
+  const $ = (id) => document.getElementById(id);
+  const SAMPLES = [
+    ['日常', 'ねえ、本当にそれでいいの？今日はとても寒いから、早く帰らないといけないよ。何をしているの？'],
+    ['誘う', 'ありがとう！とても助かったよ。また今度ごはんに行こうね。いいお店を知っているんだ。'],
+    ['しかる', 'だめだよ、そこに入ってはいけない。早く片付けなさい。ゴミはちゃんと捨ててね。'],
+    ['告白', '好きなんだ。ずっと前から好きだった。迷惑じゃない？'],
+    ['言いわけ', 'そんなこと知らないよ。だって誰も教えてくれなかったじゃん。しょうがないね。'],
+  ];
+  const ids = E.list.map((d) => d.id);
+  const short = (d) => d.name.replace(/弁$/, '').replace(/のことば$/, '');
+
+  const store = {
+    get(k) { try { return localStorage.getItem('hougen:' + k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem('hougen:' + k, v); } catch (e) { /* 保存できない環境では覚えない */ } },
+  };
+
+  let current = 'osaka';
+  const saved = store.get('dialect');
+  if (saved && ids.includes(saved)) current = saved;
+  const fromHash = location.hash.slice(1);
+  if (ids.includes(fromHash)) current = fromHash;
+
+  const src = $('src');
+  src.value = store.get('text') ?? SAMPLES[0][1];
+
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const REDUNDANT = /^「[^」]+」は「[^」]+」$/;
+
+  function groupsOf(segs) {
+    const map = new Map();
+    for (const s of segs) {
+      if (!s.changed) continue;
+      const key = s.note || 'その他';
+      if (!map.has(key)) map.set(key, { note: key, pairs: new Map(), idx: map.size });
+      const g = map.get(key);
+      const pk = s.src + '\u0000' + s.t;
+      if (!g.pairs.has(pk)) g.pairs.set(pk, [s.src, s.t]);
+    }
+    return map;
+  }
+
+  function segsHtml(segs, groups) {
+    return segs.map((s) => {
+      if (!s.changed) return esc(s.t);
+      const g = groups ? groups.get(s.note || 'その他') : null;
+      const tip = `${s.src} → ${s.t}`;
+      return `<mark${g ? ` data-g="${g.idx}"` : ''} title="${esc(tip)}">${esc(s.t)}</mark>`;
+    }).join('');
+  }
+
+  // 路線
+  const stops = $('stops');
+  stops.innerHTML = E.list.map((d) => `
+    <li><button class="stop" type="button" id="stop-${d.id}" data-id="${d.id}" aria-pressed="false">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="nm">${esc(short(d))}</span>
+      <span class="ar">${esc(d.area.replace(/（.*）/, ''))}</span>
+    </button></li>`).join('');
+  stops.addEventListener('click', (ev) => {
+    const b = ev.target.closest('.stop');
+    if (b) select(b.dataset.id, true);
+  });
+
+  // 例文
+  const samples = $('samples');
+  for (const [label, text] of SAMPLES) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = label;
+    b.addEventListener('click', () => { src.value = text; update(); });
+    samples.appendChild(b);
+  }
+
+  $('clear').addEventListener('click', () => { src.value = ''; update(); src.focus(); });
+
+  $('copy').addEventListener('click', () => {
+    const text = E.convert(src.value, current).text;
+    const done = () => { $('status').textContent = 'コピーしました'; setTimeout(() => { $('status').textContent = ''; }, 1800); };
+    const fallback = () => {
+      const r = document.createRange(); r.selectNodeContents($('out'));
+      const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      $('status').textContent = '選択しました。コピーしてください';
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+      else fallback();
+    } catch (e) { fallback(); }
+  });
+
+  // 見比べのカード
+  const cmp = $('cmp');
+  cmp.addEventListener('click', (ev) => {
+    const b = ev.target.closest('.cmp');
+    if (!b) return;
+    select(b.dataset.id, true);
+    document.querySelector('.grid').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+
+  // 「変わったところ」の行に乗ると、本文の該当箇所を濃くする
+  const changes = $('changes');
+  const hot = (g, on) => document.querySelectorAll(`#out mark[data-g="${g}"]`).forEach((m) => m.classList.toggle('hot', on));
+  changes.addEventListener('mouseover', (ev) => { const li = ev.target.closest('li[data-g]'); if (li) hot(li.dataset.g, true); });
+  changes.addEventListener('mouseout', (ev) => { const li = ev.target.closest('li[data-g]'); if (li) hot(li.dataset.g, false); });
+
+  function select(id, fromUser) {
+    if (!ids.includes(id)) return;
+    current = id;
+    store.set('dialect', id);
+    if (fromUser) { try { history.replaceState(null, '', '#' + id); } catch (e) { /* 履歴を触れない環境 */ } }
+    update();
+    if (fromUser) {
+      const b = $('stop-' + id);
+      if (b && b.scrollIntoView) b.scrollIntoView({ block: 'nearest', inline: 'center' });
+    }
+  }
+
+  function update() {
+    const text = src.value;
+    store.set('text', text);
+    $('count').textContent = text.length ? `${text.length}字` : '';
+    const d = E.list.find((x) => x.id === current);
+    for (const b of stops.querySelectorAll('.stop')) b.setAttribute('aria-pressed', String(b.dataset.id === current));
+
+    const r = E.convert(text, current);
+    const groups = groupsOf(r.segs);
+    $('outName').textContent = d.name;
+    $('outArea').textContent = d.area;
+    $('outLead').textContent = d.lead;
+    $('out').innerHTML = text.trim() ? segsHtml(r.segs, groups) : '<span class="empty">左の欄に文を入れると、ここに出ます。</span>';
+
+    const n = r.segs.filter((s) => s.changed).length;
+    $('chgCount').textContent = n ? `${n}か所` : '';
+    if (!groups.size) {
+      changes.innerHTML = `<li><p class="empty">${text.trim()
+        ? 'この文では置き換える所が見つかりませんでした。「〜だよ」「〜ない」「〜している」で終わる文や、「とても」「だめ」などの言葉が入ると変わりやすくなります。'
+        : 'まだ文が入っていません。'}</p></li>`;
+    } else {
+      changes.innerHTML = [...groups.values()].map((g) => {
+        const pairs = [...g.pairs.values()].map(([a, b]) =>
+          `<span class="pair"><span class="from">${esc(a)}</span><span class="arrow" aria-hidden="true">→</span><span class="to">${esc(b)}</span></span>`).join('');
+        const why = REDUNDANT.test(g.note) ? 'ことばの言いかえ' : g.note;
+        return `<li data-g="${g.idx}"><div class="pairs">${pairs}</div><div class="why">${esc(why)}</div></li>`;
+      }).join('');
+    }
+
+    cmp.innerHTML = E.list.map((x) => {
+      const rr = x.id === current ? r : E.convert(text, x.id);
+      const body = text.trim() ? segsHtml(rr.segs, null) : '';
+      const isNow = x.id === current;
+      return `<button class="cmp" type="button" data-id="${x.id}" aria-current="${isNow}">
+        <span class="cmp-name">${esc(x.name)}<span class="ar">${esc(x.area)}</span>${isNow ? '<span class="now">表示中</span>' : ''}</span>
+        <span class="cmp-text">${body}</span>
+      </button>`;
+    }).join('');
+  }
+
+  src.addEventListener('input', update);
+  window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (ids.includes(h) && h !== current) select(h, false); });
+  update();
+})();
+</script>
+</body>
+</html>

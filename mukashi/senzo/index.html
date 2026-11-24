@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>ご先祖は戸籍で何代前までたどれる？｜生まれ年の目安と戸籍の保存期間から計算</title>
+<meta name="description" content="生まれ年を入れると、何代前のご先祖が何年ごろの生まれで、戸籍でどこまでたどれそうかを出します。戸籍の保存期間（150年、2010年までは80年）と、今取れる戸籍の形から計算した目安。広域交付での取り方と費用の目安つき。無料・登録不要。">
+<link rel="canonical" href="https://hakoniwalab.com/mukashi/senzo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ご先祖さかのぼり計算 | HAKONIWA LAB">
+<meta property="og:description" content="何代前のご先祖が何年ごろの生まれで、戸籍でどこまでたどれそうか。保存期間から目安を出します。">
+<meta property="og:url" content="https://hakoniwalab.com/mukashi/senzo/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 配置: 左に入力、右に答え（何代前までたどれそうか）。その下に年表、代ごとの表、取り方と費用、根拠 */
+:root {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --ink: #1d2230;
+  --muted: #5a6172;
+  --line: #d9dde5;
+  --accent: #3b4a9a;
+  --accent-soft: #e6e9f6;
+  --ok: #2e7d4f;     --ok-soft: #e1f2e7;
+  --maybe: #a86a0c;  --maybe-soft: #fbefd9;
+  --name: #4f6b8a;   --name-soft: #e3eaf2;
+  --none: #8a8f99;   --none-soft: #eceef1;
+  --band-a: #eef0f5; --band-b: #e3e7f1;
+  --sealed: #d9dbe0;
+  --font-head: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-body: "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12141a; --surface: #1a1d25; --ink: #e4e7ee; --muted: #9ca3b3; --line: #2c3140;
+    --accent: #95a3f0; --accent-soft: #252b47;
+    --ok: #6fd39a; --ok-soft: #1c3527; --maybe: #f0b65a; --maybe-soft: #3a2d15;
+    --name: #9cb6d6; --name-soft: #223042; --none: #9aa0aa; --none-soft: #262a32;
+    --band-a: #1f232d; --band-b: #252a36; --sealed: #33363e;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12141a; --surface: #1a1d25; --ink: #e4e7ee; --muted: #9ca3b3; --line: #2c3140;
+  --accent: #95a3f0; --accent-soft: #252b47;
+  --ok: #6fd39a; --ok-soft: #1c3527; --maybe: #f0b65a; --maybe-soft: #3a2d15;
+  --name: #9cb6d6; --name-soft: #223042; --none: #9aa0aa; --none-soft: #262a32;
+  --band-a: #1f232d; --band-b: #252a36; --sealed: #33363e;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.75; }
+.wrap {
+  max-width: 1060px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px; display: grid; gap: 20px;
+}
+h1, h2 { font-family: var(--font-head); font-weight: 700; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 4.6vw, 2.5rem); line-height: 1.25; letter-spacing: 0.03em; }
+h2 { font-size: 1.2rem; }
+p { margin: 0; }
+.lede { color: var(--muted); max-width: 44em; }
+.head { display: grid; gap: 8px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 14px; min-width: 0; align-content: start; }
+.top { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 880px) { .top { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
+.field { display: grid; gap: 4px; }
+.field label { font-size: 13px; color: var(--muted); }
+.field .row { display: flex; gap: 10px; align-items: center; }
+input[type="number"], select {
+  font: inherit; font-size: 17px; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; width: 9em; font-variant-numeric: tabular-nums;
+}
+input[type="range"] { flex: 1; accent-color: var(--accent); }
+.gapv { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 3.5em; }
+.known { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); border-top: 1px solid var(--line); padding-top: 12px; }
+.known .cap { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
+.known input { width: 100%; }
+.hint { font-size: 12.5px; color: var(--muted); }
+
+.answer { display: grid; gap: 12px; }
+.answer .big { font-family: var(--font-head); font-size: clamp(1.35rem, 3.4vw, 1.8rem); line-height: 1.5; }
+.answer .big em { font-style: normal; color: var(--ok); }
+.answer .big .nm { color: var(--name); }
+.answer .sub { color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; padding: 2px 10px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+.pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.lv-high { color: var(--ok); background: var(--ok-soft); }
+.lv-maybe { color: var(--maybe); background: var(--maybe-soft); }
+.lv-name { color: var(--name); background: var(--name-soft); }
+.lv-none { color: var(--none); background: var(--none-soft); }
+
+.chart-wrap { overflow-x: auto; }
+.chart-wrap svg { display: block; width: 100%; min-width: 680px; height: auto; }
+.chart-wrap text { font-family: var(--font-body); }
+
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12.5px; color: var(--muted); font-weight: 700; }
+td .call { display: block; font-size: 12px; color: var(--muted); }
+td .src { font-size: 11.5px; color: var(--accent); }
+td.num { text-align: right; }
+td .why { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; max-width: 30em; }
+
+.two { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 880px) { .two { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); } }
+ol.steps { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; }
+.fee { display: grid; gap: 10px; }
+.fee .total { font-family: var(--font-head); font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.fee-table { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: 13.5px; }
+.fee-table span:nth-child(even) { text-align: right; font-variant-numeric: tabular-nums; }
+.basis ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.basis a { color: var(--accent); }
+.levels { display: grid; gap: 10px; }
+.levels div { display: grid; gap: 2px; }
+.notes { color: var(--muted); font-size: 13px; max-width: 48em; display: grid; gap: 8px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "戸籍でどこまでさかのぼれますか？", "acceptedAnswer": {"@type": "Answer", "text": "除籍簿の保存期間は、戸籍が閉じた年度の翌年から150年です（戸籍法施行規則 第5条第4項）。ただ、平成22年（2010年）までは80年だったので、150年たっていなくても捨てられていることがあります。実際に取れるかは、本籍地の市区町村に確かめてください。"}}, {"@type": "Question", "name": "本籍地が遠くても戸籍を取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "2024年3月1日から、本籍地でない市区町村の窓口でも、全国の戸籍をまとめて請求できるようになりました（広域交付）。請求できるのは本人・配偶者・直系の上の代と下の代の戸籍で、おじ・おばなどは対象外です。本人が顔写真つきの身分証を持って窓口に行きます。"}}, {"@type": "Question", "name": "戸籍を取る費用はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "新宿区の例では、今の戸籍（全部事項証明書）が450円、除籍・改製原戸籍の謄本が750円です。多くの市区町村で同じ額ですが、請求先で確かめてください。このページでは、たどる家の数から費用の目安を出します。"}}, {"@type": "Question", "name": "古い戸籍が出てこないときは？", "acceptedAnswer": {"@type": "Answer", "text": "本籍地の市区町村に保存の状況を問い合わせてください。捨てられていた場合に、そのことを証明する書類を出している市区町村もあります。コンピュータ化されていない一部の戸籍・除籍は広域交付の対象外なので、本籍地の市区町村に請求します。"}}, {"@type": "Question", "name": "ご先祖の生まれ年はどう出していますか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたの生まれ年と「親と子の年の差」で割り出した目安です。親や祖父母の生まれ年がわかっていれば、そこを基準にします。兄弟の何番目か、再婚、養子など、家ごとの事情は入っていません。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">昔を調べる道具</a> &raquo;
+    <span aria-current="page">ご先祖さかのぼり計算</span>
+  </nav>
+
+  <header class="head">
+    <h1>ご先祖さかのぼり計算</h1>
+    <p class="lede">生まれ年を入れると、何代前のご先祖が何年ごろの生まれで、戸籍でどこまでたどれそうかを出します。戸籍の保存期間と、いま取れる戸籍の形から計算した目安です。</p>
+  </header>
+
+  <div class="top">
+    <section class="card" aria-labelledby="inTitle">
+      <h2 id="inTitle">入力</h2>
+      <div class="field">
+        <label for="self">あなたの生まれ年（西暦）</label>
+        <input type="number" id="self" min="1900" max="2030" step="1" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="gap">親と子の年の差（1世代の間隔）</label>
+        <div class="row"><input type="range" id="gap" min="20" max="40" step="1"><span class="gapv" id="gapv"></span></div>
+        <span class="hint">家によって違います。わかっている人の生まれ年を下に入れると、そこを基準にします。</span>
+      </div>
+      <div class="known">
+        <span class="cap">わかっていれば（どれか1人の生まれ年で十分です）</span>
+        <div class="field"><label for="k1">父か母</label><input type="number" id="k1" min="1800" max="2030" inputmode="numeric" placeholder="例 1955"></div>
+        <div class="field"><label for="k2">祖父か祖母</label><input type="number" id="k2" min="1800" max="2030" inputmode="numeric" placeholder="例 1925"></div>
+        <div class="field"><label for="k3">曾祖父か曾祖母</label><input type="number" id="k3" min="1750" max="2030" inputmode="numeric" placeholder="例 1895"></div>
+      </div>
+    </section>
+
+    <section class="card answer" aria-labelledby="ansTitle" aria-live="polite">
+      <h2 id="ansTitle">答え</h2>
+      <p class="big" id="big"></p>
+      <p class="sub" id="ansSub"></p>
+      <div class="legend" id="legend"></div>
+    </section>
+  </div>
+
+  <section class="card" aria-labelledby="chartTitle">
+    <h2 id="chartTitle">ご先祖の生まれ年と、戸籍の形</h2>
+    <div class="chart-wrap" id="chart"></div>
+    <p class="hint">点はご先祖の生まれ年の目安です。帯はその年に作られていた戸籍の形。点線より前（1930年ごろまで）に閉じた戸籍は、捨てられていることがあります。</p>
+  </section>
+
+  <section class="card" aria-labelledby="tblTitle">
+    <h2 id="tblTitle">代ごとの見込み</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>代</th><th class="num">人数</th><th>生まれ年の目安</th><th>生まれたころの戸籍</th><th>戸籍での見込み</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="two">
+    <section class="card" aria-labelledby="howTitle">
+      <h2 id="howTitle">戸籍の取り方（2024年3月から）</h2>
+      <ol class="steps">
+        <li>自分の戸籍から始めて、親、祖父母と順にさかのぼります。2024年3月1日から、本籍地でない市区町村の窓口でも、全国の戸籍をまとめて請求できるようになりました（広域交付）。</li>
+        <li>広域交付で請求できるのは、本人・配偶者・父母や祖父母など（直系の上の代）・子や孫など（直系の下の代）の戸籍です。おじ・おばなど、直系でない人の戸籍は対象外です。</li>
+        <li>請求できる人が自分で窓口に行きます。顔写真つきの身分証（運転免許証・マイナンバーカード・パスポートなど）が必要で、郵送や代理人ではできません。</li>
+        <li>コンピュータ化されていない一部の戸籍・除籍は広域交付の対象外です。その分は本籍地の市区町村に請求します。</li>
+        <li>古い戸籍が出てこないときは、本籍地の市区町村に保存の状況を問い合わせてください。捨てられていた場合に、そのことを証明する書類を出している市区町村もあります。</li>
+      </ol>
+    </section>
+
+    <section class="card fee" aria-labelledby="feeTitle">
+      <h2 id="feeTitle">費用の目安</h2>
+      <div class="field">
+        <label for="lines">たどる家の数</label>
+        <select id="lines">
+          <option value="1">1（自分の名字の家だけ）</option>
+          <option value="2">2（父方と母方）</option>
+          <option value="4">4（祖父母4人それぞれの家）</option>
+          <option value="8">8（曾祖父母8人それぞれの家）</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="per">1つの家で取る古い戸籍の通数</label>
+        <input type="number" id="per" min="1" max="30" step="1" inputmode="numeric">
+        <span class="hint">仮の値です。戸主が代わったり本籍を移したりした回数だけ増えます。</span>
+      </div>
+      <p class="total" id="total"></p>
+      <div class="fee-table">
+        <span>いまの戸籍（全部事項証明書）</span><span>450円</span>
+        <span>除籍・改製原戸籍の謄本</span><span>750円</span>
+      </div>
+      <p class="hint">新宿区の手数料の例です。多くの市区町村で同じ額ですが、請求先で確かめてください。</p>
+    </section>
+  </div>
+
+  <section class="card basis" aria-labelledby="basisTitle">
+    <h2 id="basisTitle">目安の分け方と根拠</h2>
+    <div class="levels" id="levels"></div>
+    <ul>
+      <li>除籍簿の保存期間は「当該年度の翌年から百五十年」：<a href="https://laws.e-gov.go.jp/law/322M40000010094" target="_blank" rel="noopener">戸籍法施行規則 第5条第4項（e-Gov法令検索）</a></li>
+      <li>平成22年（2010年）までの保存期間は80年だったので、150年たっていなくても捨てられていることがある。保存期間は戸籍の中の全員が除かれた（戸籍が閉じた）ときから数える：<a href="https://www.city.iga.lg.jp/faq/faq_detail.php?co=cat&frmId=338&frmCd=1-3-1-0-0" target="_blank" rel="noopener">伊賀市「死者の戸籍」</a></li>
+      <li>昭和と平成に作り直した元の戸籍（改製原戸籍）も150年保存：<a href="https://www.city.ikoma.lg.jp/0000000958.html" target="_blank" rel="noopener">生駒市「戸籍の保存期間」</a></li>
+      <li>広域交付の決まり：<a href="https://www.moj.go.jp/MINJI/minji04_00082.html" target="_blank" rel="noopener">法務省「戸籍法の一部を改正する法律について（令和6年3月1日施行）」</a></li>
+      <li>手数料：<a href="https://www.city.shinjuku.lg.jp/todokede/koseki02_000009.html" target="_blank" rel="noopener">新宿区「戸籍の証明書の種類・手数料」</a></li>
+    </ul>
+  </section>
+
+  <footer class="notes">
+    <p>生まれ年は「親と子の年の差」で割り出した目安で、実際の家ごとの事情（兄弟の何番目か、再婚、養子など）は入っていません。戸籍が残っているかどうかは、その戸籍がいつ閉じたかと、市区町村ごとの保存の状況で決まります。実際に取れるかは、本籍地の市区町村に確かめてください。</p>
+    <p>（2026年11月15日に、法令と公式ページで確かめた内容です）</p>
+  </footer>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../../birthday-fortune/kyureki-koseki/">古い戸籍の日付換算</a></li>
+      <li><a href="../../houyou-calendar/katoku/">家督相続と古い戸籍</a></li>
+      <li><a href="../gunreki/">軍歴の取り寄せ方</a></li>
+      <li><a href="../kokumei/">旧国名と今の都道府県</a></li>
+      <li><a href="../">昔を調べる道具 一覧</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>戸籍でどこまでさかのぼれますか？</summary>
+      <p>除籍簿の保存期間は、戸籍が閉じた年度の翌年から150年です（戸籍法施行規則 第5条第4項）。ただ、平成22年（2010年）までは80年だったので、150年たっていなくても捨てられていることがあります。実際に取れるかは、本籍地の市区町村に確かめてください。</p>
+    </details>
+    <details>
+      <summary>本籍地が遠くても戸籍を取れますか？</summary>
+      <p>2024年3月1日から、本籍地でない市区町村の窓口でも、全国の戸籍をまとめて請求できるようになりました（広域交付）。請求できるのは本人・配偶者・直系の上の代と下の代の戸籍で、おじ・おばなどは対象外です。本人が顔写真つきの身分証を持って窓口に行きます。</p>
+    </details>
+    <details>
+      <summary>戸籍を取る費用はいくらですか？</summary>
+      <p>新宿区の例では、今の戸籍（全部事項証明書）が450円、除籍・改製原戸籍の謄本が750円です。多くの市区町村で同じ額ですが、請求先で確かめてください。このページでは、たどる家の数から費用の目安を出します。</p>
+    </details>
+    <details>
+      <summary>古い戸籍が出てこないときは？</summary>
+      <p>本籍地の市区町村に保存の状況を問い合わせてください。捨てられていた場合に、そのことを証明する書類を出している市区町村もあります。コンピュータ化されていない一部の戸籍・除籍は広域交付の対象外なので、本籍地の市区町村に請求します。</p>
+    </details>
+    <details>
+      <summary>ご先祖の生まれ年はどう出していますか？</summary>
+      <p>あなたの生まれ年と「親と子の年の差」で割り出した目安です。親や祖父母の生まれ年がわかっていれば、そこを基準にします。兄弟の何番目か、再婚、養子など、家ごとの事情は入っていません。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>生まれ年と戸籍の見込みは目安です（2026年11月15日に法令と公式ページで確かめた内容）。実際に取れるかは、本籍地の市区町村に確かめてください。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+<script>
+/* ご先祖さかのぼり計算 — 計算部分
+ * 生まれ年と世代の間隔から、何代前のご先祖が何年ごろの生まれかを出し、
+ * その年代の人が戸籍でどこまでたどれそうかを目安で分ける。
+ * ブラウザでは window.SenzoCalc、Node では module.exports。
+ */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.SenzoCalc = api;
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  // 戸籍の形（年はその形が始まった年）。明治5年式（壬申戸籍）は封印されていて見られない
+  const FORMS = [
+    { from: 1872, to: 1886, name: '明治5年式（壬申戸籍）', short: '壬申', note: '封印されていて、見ることはできません' },
+    { from: 1886, to: 1898, name: '明治19年式', short: '明治19年式', note: 'いま取れるいちばん古い形' },
+    { from: 1898, to: 1915, name: '明治31年式', short: '明治31年式', note: '家ごとの戸籍。戸主が代わる（家督相続）と作り直し' },
+    { from: 1915, to: 1948, name: '大正4年式', short: '大正4年式', note: '家ごとの戸籍。戦前の最後の形' },
+    { from: 1948, to: null, name: '昭和23年式（いまの形）', short: '昭和23年式〜', note: '夫婦と子が単位。のちにコンピュータ化' },
+  ];
+
+  // 目安の分け方（生まれ年で決める）
+  const LEVELS = [
+    { id: 'high', min: 1900, label: '取れる見込みが高い',
+      why: '1930年以降も生きていた人は、1930年以降に閉じた戸籍に載っています。その戸籍は閉じてから150年は保存されます。' },
+    { id: 'maybe', min: 1825, label: '残っていれば生年月日まで',
+      why: '明治の戸籍に生年月日と父母の名前つきで載っています。ただ、載っている戸籍がすべて1930年ごろより前に閉じていると、2010年まで80年だった保存期間を過ぎて捨てられていることがあります。' },
+    { id: 'name', min: 1780, label: '名前だけのことが多い',
+      why: '明治19年式の戸籍ができた1886年より前に亡くなっていることが多く、子の「父母」の欄や「前戸主」として名前だけが残ります。' },
+    { id: 'none', min: -Infinity, label: '戸籍ではまず届かない',
+      why: 'いま見られる戸籍より前の人です。お寺の過去帳やお墓など、戸籍以外の手がかりになります。' },
+  ];
+
+  const GEN_NAMES = ['本人', '父母', '祖父母', '曾祖父母', '高祖父母'];
+  const genName = (n) => GEN_NAMES[n] || `${n}代前`;
+  const genCall = (n) => (['', '父・母', 'おじいさん・おばあさん', 'ひいおじいさん・ひいおばあさん', 'ひいひいおじいさん・ひいひいおばあさん'][n] || '');
+
+  function levelOf(year) {
+    return LEVELS.find((l) => year >= l.min);
+  }
+
+  function formOf(year) {
+    if (year < 1872) return null;
+    return FORMS.find((f) => year >= f.from && (f.to === null || year < f.to)) || null;
+  }
+
+  // 西暦 → 和暦（年だけの目安。改元の年は新しい元号で数える）
+  function wareki(y) {
+    const eras = [['令和', 2019], ['平成', 1989], ['昭和', 1926], ['大正', 1912], ['明治', 1868]];
+    for (const [name, start] of eras) if (y >= start) return `${name}${y - start + 1 === 1 ? '元' : y - start + 1}年`;
+    // 明治より前は元号が細かく変わるので「江戸時代」とだけ出す
+    return '江戸時代';
+  }
+
+  /**
+   * @param {number} self 本人の生まれ年
+   * @param {number} gap 1世代の間隔（年）
+   * @param {Object<number, number>} known わかっている生まれ年 {1: 父母, 2: 祖父母, 3: 曾祖父母}
+   * @param {number} maxGen 何代前まで出すか
+   */
+  function generations(self, gap, known = {}, maxGen = 8) {
+    const anchors = [[0, self]];
+    for (const k of Object.keys(known).map(Number).sort((a, b) => a - b)) {
+      const y = known[k];
+      if (Number.isFinite(y) && k >= 1 && k <= maxGen) anchors.push([k, y]);
+    }
+    const rows = [];
+    for (let n = 1; n <= maxGen; n++) {
+      let year, source;
+      const exact = anchors.find(([k]) => k === n);
+      if (exact) { year = exact[1]; source = 'known'; }
+      else {
+        const before = anchors.filter(([k]) => k < n).pop();
+        const after = anchors.find(([k]) => k > n);
+        if (after) { // わかっている代の間は等分
+          year = Math.round(before[1] + (after[1] - before[1]) * (n - before[0]) / (after[0] - before[0]));
+          source = 'between';
+        } else {
+          year = Math.round(before[1] - gap * (n - before[0]));
+          source = 'estimate';
+        }
+      }
+      const level = levelOf(year);
+      rows.push({
+        n, name: genName(n), call: genCall(n), people: 2 ** n, total: 2 ** (n + 1) - 2,
+        year, wareki: wareki(year), source, level, form: formOf(year),
+      });
+    }
+    const reach = (ids) => rows.filter((r) => ids.includes(r.level.id)).pop() || null;
+    return {
+      rows,
+      dateReach: reach(['high', 'maybe']), // 生年月日までたどれそうな最も古い代
+      nameReach: reach(['high', 'maybe', 'name']),
+    };
+  }
+
+  const FEES = { current: 450, old: 750 }; // 戸籍全部事項証明書／除籍・改製原戸籍の謄本（新宿区の例。多くの市区町村で同額）
+  function cost(lines, oldPerLine, current = 1) {
+    const oldCount = lines * oldPerLine;
+    return { oldCount, current, yen: current * FEES.current + oldCount * FEES.old };
+  }
+
+  return { generations, cost, wareki, levelOf, formOf, FORMS, LEVELS, FEES };
+});
+</script>
+<script>
+(function () {
+  'use strict';
+  const C = window.SenzoCalc;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const store = {
+    get(k) { try { return localStorage.getItem('senzo:' + k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem('senzo:' + k, v); } catch (e) { /* 覚えられない環境 */ } },
+  };
+  const ids = ['self', 'gap', 'k1', 'k2', 'k3', 'lines', 'per'];
+  const defaults = { self: '1985', gap: '30', k1: '', k2: '', k3: '', lines: '1', per: '3' };
+  for (const id of ids) $(id).value = store.get(id) ?? defaults[id];
+
+  const num = (id, lo, hi) => {
+    const v = parseInt($(id).value, 10);
+    return Number.isFinite(v) && v >= lo && v <= hi ? v : null;
+  };
+
+  // 目安の分け方の説明
+  $('levels').innerHTML = C.LEVELS.map((l) => {
+    const range = l.id === 'high' ? '1900年以降の生まれ' : l.id === 'maybe' ? '1825〜1899年ごろの生まれ' : l.id === 'name' ? '1780〜1824年ごろの生まれ' : '1780年より前の生まれ';
+    return `<div><span><span class="pill lv-${l.id}">${esc(l.label)}</span>　${range}</span><span class="hint">${esc(l.why)}</span></div>`;
+  }).join('');
+  $('legend').innerHTML = C.LEVELS.map((l) => `<span class="pill lv-${l.id}">${esc(l.label)}</span>`).join('');
+
+  function chart(rows, self) {
+    const minYear = Math.min(1760, Math.floor((Math.min(...rows.map((r) => r.year)) - 10) / 10) * 10);
+    const maxYear = Math.max(2030, Math.ceil((self + 5) / 10) * 10);
+    const W = 1000, L = 30, R = 30, x = (y) => L + (y - minYear) / (maxYear - minYear) * (W - L - R);
+    const H = 250, bandY = 40, bandH = 46, dotY = 150;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="ご先祖の生まれ年と戸籍の形の年表">`;
+    // 戸籍の形の帯
+    C.FORMS.forEach((f, i) => {
+      const x1 = x(f.from), x2 = x(f.to ?? maxYear);
+      const fill = f.short === '壬申' ? 'var(--sealed)' : (i % 2 ? 'var(--band-b)' : 'var(--band-a)');
+      s += `<rect x="${x1}" y="${bandY}" width="${x2 - x1}" height="${bandH}" fill="${fill}" stroke="var(--line)"/>`;
+      const label = f.short === '壬申' ? '壬申（見られない）' : f.short;
+      // 帯に収まる名前は中に、狭い帯は上と下に交互に出して重ならないようにする
+      if (x2 - x1 > label.length * 14) s += `<text x="${(x1 + x2) / 2}" y="${bandY + 28}" text-anchor="middle" font-size="13" fill="var(--ink)">${esc(label)}</text>`;
+      else if (i % 2 === 0) s += `<text x="${(x1 + x2) / 2}" y="${bandY - 8}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(label)}</text>`;
+      else s += `<text x="${(x1 + x2) / 2}" y="${bandY + bandH + 14}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(label)}</text>`;
+    });
+    s += `<text x="${x(1872) - 6}" y="${bandY + 28}" text-anchor="end" font-size="12" fill="var(--muted)">戸籍のない時代</text>`;
+    // 1930年ごろの境目
+    const xb = x(1930);
+    s += `<line x1="${xb}" y1="${bandY - 18}" x2="${xb}" y2="${dotY + 40}" stroke="var(--maybe)" stroke-dasharray="4 4"/>`;
+    s += `<text x="${xb + 6}" y="${bandY - 8}" font-size="11.5" fill="var(--maybe)">1930年ごろ</text>`;
+    // 年の目盛り
+    s += `<line x1="${L}" y1="${dotY}" x2="${W - R}" y2="${dotY}" stroke="var(--line)" stroke-width="2"/>`;
+    for (let y = Math.ceil(minYear / 50) * 50; y <= maxYear; y += 50) {
+      s += `<line x1="${x(y)}" y1="${dotY - 5}" x2="${x(y)}" y2="${dotY + 5}" stroke="var(--muted)"/>`;
+      s += `<text x="${x(y)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="var(--muted)">${y}</text>`;
+    }
+    // ご先祖の点
+    const pts = [{ name: '本人', year: self, level: { id: 'self' } }, ...rows];
+    pts.forEach((p, i) => {
+      const cx = x(p.year);
+      const color = p.level.id === 'self' ? 'var(--accent)' : `var(--${p.level.id === 'high' ? 'ok' : p.level.id})`;
+      s += `<circle cx="${cx}" cy="${dotY}" r="7" fill="${color}" stroke="var(--surface)" stroke-width="2"/>`;
+      const ly = i % 2 ? dotY + 26 : dotY - 14;
+      s += `<text x="${cx}" y="${ly}" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--ink)">${esc(p.name)}</text>`;
+      if (i % 2) s += `<text x="${cx}" y="${ly + 15}" text-anchor="middle" font-size="11" fill="var(--muted)">${p.year}</text>`;
+      else s += `<text x="${cx}" y="${ly - 14}" text-anchor="middle" font-size="11" fill="var(--muted)">${p.year}</text>`;
+    });
+    return s + '</svg>';
+  }
+
+  function update() {
+    for (const id of ids) store.set(id, $(id).value);
+    $('gapv').textContent = `${$('gap').value}年`;
+    const self = num('self', 1900, 2030) ?? 1985;
+    const gap = num('gap', 20, 40) ?? 30;
+    const known = {};
+    [['k1', 1], ['k2', 2], ['k3', 3]].forEach(([id, n]) => { const v = num(id, 1700, self - 10); if (v !== null) known[n] = v; });
+    const r = C.generations(self, gap, known, 8);
+
+    const d = r.dateReach, nm = r.nameReach;
+    if (d) {
+      const nameTail = nm && nm.n > d.n ? `名前だけなら<span class="nm">${esc(nm.name)}</span>（${nm.year}年ごろ生まれ）まで。` : '';
+      $('big').innerHTML = `生年月日まで戸籍でたどれそうなのは<em>${esc(d.name)}</em>（${d.year}年ごろ生まれ）まで。${nameTail}`;
+      $('ansSub').textContent = `${d.name}は${d.people}人います。本人から数えて${d.name}までのご先祖は合わせて${d.total}人です。`;
+    } else {
+      $('big').textContent = '入力を確かめてください。';
+      $('ansSub').textContent = '';
+    }
+
+    $('chart').innerHTML = chart(r.rows, self);
+
+    $('rows').innerHTML = r.rows.map((x) => {
+      const src = x.source === 'known' ? '<span class="src">入力した年</span>' : x.source === 'between' ? '<span class="src">入力した年の間を割った目安</span>' : '';
+      const form = x.form ? `${esc(x.form.name)}<span class="call">${esc(x.form.note)}</span>`
+        : `戸籍ができる前<span class="call">1886年に生きていれば明治19年式に載ります</span>`;
+      return `<tr>
+        <td><b>${esc(x.name)}</b><span class="call">${esc(x.call)}</span></td>
+        <td class="num">${x.people}人</td>
+        <td>${x.year}年ごろ<span class="call">${esc(x.wareki)}${x.wareki === '江戸時代' ? '' : 'ごろ'}</span>${src}</td>
+        <td>${form}</td>
+        <td><span class="pill lv-${x.level.id}">${esc(x.level.label)}</span></td>
+      </tr>`;
+    }).join('');
+
+    const c = C.cost(num('lines', 1, 8) ?? 1, num('per', 1, 30) ?? 3, 1);
+    $('total').textContent = `${c.yen.toLocaleString('ja-JP')}円`;
+  }
+
+  for (const id of ids) $(id).addEventListener('input', update);
+  update();
+})();
+</script>
+</body>
+</html>
