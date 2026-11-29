@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>LINEのサポート終了で古いiPhone・Androidはどうなる？使えるOSとLINEの版、機種変更前のバックアップ</title>
+<meta name="description" content="2026年11月4日から、iOS・iPadOS 14.8.1以下とAndroid 7.1.2以下ではLINEが使えなくなりました。OSごとに使えるLINEの版、iPhoneの機種ごとの見方、機種変更の前にトーク履歴をバックアップする手順と、移せる範囲をLINEヘルプセンターの案内で確かめてまとめました。">
+<link rel="canonical" href="https://hakoniwalab.com/sumaho/line-support/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LINEのサポート終了で古いスマホはどうなる | HAKONIWA LAB">
+<meta property="og:description" content="iOS 14.8.1以下・Android 7.1.2以下はLINEが使えなくなりました。機種ごとの見方と、移す前のバックアップ。">
+<meta property="og:url" content="https://hakoniwalab.com/sumaho/line-support/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: "BIZ UDPGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif; line-height: 1.85; -webkit-text-size-adjust: 100%; }
+* { box-sizing: border-box; }
+a { color: var(--color-primary); text-underline-offset: 2px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+h1 { font-size: 1.5rem; line-height: 1.45; margin: 12px 0 6px; word-break: auto-phrase; }
+.date { margin: 0 0 16px; font-size: .82rem; color: var(--color-text-muted); }
+.kotae { margin: 0 0 20px; padding: 14px 16px; background: var(--color-surface); border: 2px solid var(--color-primary); border-radius: 8px; }
+.kotae h2 { font-size: 1rem; margin: 0 0 6px; color: var(--color-primary); }
+.kotae p { margin: 0; }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; padding: 16px; margin: 0 0 16px; min-width: 0; }
+.card h2 { font-size: 1.12rem; line-height: 1.5; margin: 0 0 10px; }
+.card p { margin: 0 0 10px; }
+.card > :last-child { margin-bottom: 0; }
+.card ol, .card ul { margin: 0 0 10px; padding-left: 1.4em; }
+.card li { margin: 5px 0; }
+.path { font-family: "BIZ UDGothic", "Hiragino Sans", Meiryo, monospace; font-size: .9rem; background: var(--color-badge-bg); padding: 1px 6px; border-radius: 3px; overflow-wrap: anywhere; }
+.tbl { overflow-x: auto; margin: 0 0 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid var(--color-border); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: var(--color-badge-bg); }
+.note { margin: 0 0 10px; padding: 10px 12px; background: var(--color-warn-bg); color: var(--color-text); border-radius: 6px; font-size: .94rem; }
+.note b { color: var(--color-warn-text); }
+.go { margin: 0 0 16px; text-align: center; }
+.btn { display: inline-block; padding: 12px 20px; background: var(--color-primary); color: var(--color-primary-contrast); border-radius: 6px; text-decoration: none; font-weight: 700; }
+.src { font-size: .8rem; color: var(--color-text-muted); }
+.src a { color: var(--color-text-muted); }
+.src ul { margin: 4px 0 0; padding-left: 1.2em; }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LINEのサポート終了で、古いスマホのLINEはどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "2026年11月4日に、iOS・iPadOS版の14.6.3未満とAndroid版の14.4.6未満のサポートが終わり、iOS・iPadOS 14.8.1以下とAndroid 7.1.2以下の端末ではLINEが使えなくなりました。OSとLINEを最新にすれば、引き続き使えます。"}}, {"@type": "Question", "name": "iPhone 7でLINEは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone 7はiOS 15までなので、使えるのはLINEの14.6.3だけです。LINEは古いOSでは一部の機能が使えないとしていて、推奨はiOS 18以上です。"}}, {"@type": "Question", "name": "機種変更でトーク履歴を移すにはどうすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "古い端末で「ホーム › 設定 › トークのバックアップ」から「今すぐバックアップ」を押します。同じOSどうしならテキストのトーク履歴を移せます。iPhoneとAndroidの間では、バックアップ用のPINコードを登録しておけば直近14日間を移せます。"}}, {"@type": "Question", "name": "Androidのタブレットでも同じですか？", "acceptedAnswer": {"@type": "Answer", "text": "使えなくなるOSの線は同じです。推奨環境はタブレットだけ違い、Samsungの機種はAndroid 13以上、それ以外はAndroid 12L以上です。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">スマホの守り点検表</a> &raquo;
+    <span aria-current="page">LINEのサポート終了と古いスマホ</span>
+  </nav>
+
+  <h1>LINEのサポート終了で、古いiPhone・Androidはどうなる？</h1>
+  <p class="date">2026年11月29日 公開。LINEヘルプセンターの案内で確かめた内容です。</p>
+
+  <section class="kotae" aria-labelledby="h-kotae">
+    <h2 id="h-kotae">先に答え</h2>
+    <p>2026年11月4日から、iOS・iPadOS 14.8.1以下とAndroid 7.1.2以下ではLINEが使えなくなりました。iOS・iPadOS 15〜17とAndroid 8〜10では使えますが、LINEは古い版のまま止まります。LINEが推奨しているのは、iOS・iPadOS 18以上とAndroid 11以上です。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-os">
+    <h2 id="h-os">OSごとに使えるLINEの版</h2>
+    <p>LINEヘルプセンターの「LINEの利用環境」に載っている表を、そのままの数字で並べました。</p>
+    <div class="tbl"><table>
+      <thead><tr><th>iPhone・iPadのOS</th><th>使えるLINE</th></tr></thead>
+      <tbody>
+        <tr><td>18.0以上</td><td>最新版(推奨)</td></tr>
+        <tr><td>17.0〜17.7.7</td><td>26.1.1まで</td></tr>
+        <tr><td>16.0〜16.7.14</td><td>15.7.2まで</td></tr>
+        <tr><td>15.0〜15.8.6</td><td>14.6.3のみ</td></tr>
+        <tr><td>14.8.1以下</td><td>使えない</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tbl"><table>
+      <thead><tr><th>AndroidのOS</th><th>使えるLINE</th></tr></thead>
+      <tbody>
+        <tr><td>11.0以上</td><td>最新版(推奨)</td></tr>
+        <tr><td>10</td><td>15.15.1まで</td></tr>
+        <tr><td>9</td><td>15.2.1まで</td></tr>
+        <tr><td>8.0〜8.1</td><td>14.4.6のみ</td></tr>
+        <tr><td>7.1.2以下</td><td>使えない</td></tr>
+      </tbody>
+    </table></div>
+    <p>LINEは、古いOSでは一部の機能が使えないとしています。Androidのタブレットは推奨だけ違い、Samsungの機種はAndroid 13以上、それ以外は12L以上です。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-iphone">
+    <h2 id="h-iphone">iPhoneの機種で見ると</h2>
+    <p>機種ごとに入れられる最新のiOS(2026年11月29日時点、Appleのセキュリティリリース一覧)と、上の表を合わせました。</p>
+    <div class="tbl"><table>
+      <thead><tr><th>機種</th><th>入れられる最新のiOS</th><th>LINE</th></tr></thead>
+      <tbody>
+        <tr><td>iPhone 11以降</td><td>iOS 27.2.1</td><td>最新版</td></tr>
+        <tr><td>iPhone XS・XS Max・XR</td><td>iOS 18.7.12</td><td>最新版</td></tr>
+        <tr><td>iPhone 8・8 Plus・X</td><td>iOS 16.7.16</td><td>15.7.2まで</td></tr>
+        <tr><td>iPhone 6s・7・SE(第1世代)</td><td>iOS 15.8.8</td><td>14.6.3のみ</td></tr>
+        <tr><td>iPhone 6・6 Plus以前</td><td>iOS 15に上げられない</td><td>使えない</td></tr>
+      </tbody>
+    </table></div>
+    <p>LINEの表は iOS 16が16.7.14まで、iOS 15が15.8.6までの書き方ですが、その後に出た16.7.16と15.8.8も同じ系統です。今のiOSは <span class="path">設定 › 一般 › 情報</span> で見られます。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-todo">
+    <h2 id="h-todo">やること</h2>
+    <ol>
+      <li><b>OSを上げられるだけ上げて、LINEを最新にする。</b>LINEは、OSやLINEアプリを最新にすれば今後も使えるとしています。LINEを更新するのに、先にOSの更新が要ることもあります。</li>
+      <li><b>上げられない機種なら、別の端末に移す。</b>LINEは、OSもLINEも更新できない場合は、動作環境を満たす別の端末での利用を検討するよう案内しています。</li>
+      <li><b>移す前に、トーク履歴をバックアップする。</b>古い端末で <span class="path">ホーム › 設定 › トークのバックアップ</span> を開き、「今すぐバックアップ」を押します。引き継ぐ前の端末のLINEが最新かも、先に確かめます。</li>
+      <li><b>長く放っておかない。</b>LINEは、長い間アップデートしないと、トーク履歴などのデータを戻せなくなる場合があるとしています。</li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="h-backup">
+    <h2 id="h-backup">トーク履歴はどこまで移せるか</h2>
+    <ul>
+      <li><b>iPhoneからiPhone、AndroidからAndroid:</b> 標準バックアップ(iPhoneはiCloud Drive、AndroidはGoogle ドライブ)で移せます。保存されるのはテキストのメッセージだけです。</li>
+      <li><b>iPhoneとAndroidの間:</b> バックアップ用のPINコードを登録しておくと、直近14日間のトーク履歴を移せます。それより前のものは、標準バックアップからは移せません。LYPプレミアムのプレミアムバックアップなら、OSが違っても移せます。</li>
+      <li><b>バックアップもPINコードも無いとき:</b> トーク履歴は引き継げません。</li>
+    </ul>
+    <p class="note"><b>注意</b> 古い端末のLINEが使えなくなってからでは、バックアップを取れないことがあります。機種変更を決めたら、先にバックアップを済ませてください。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-keep">
+    <h2 id="h-keep">古い端末を手元に残すなら</h2>
+    <p>更新が止まった端末では、その後に見つかった不具合が直りません。銀行・証券・決済・ふだん使うメールは新しい端末に移し、古い端末ではSMSやメールのリンクを開かないようにします。手順は点検表の「更新が止まった機種を使い続けるなら」にまとめました(<a href="../#iphone">iPhone</a>・<a href="../#ipad">iPad</a>・<a href="../#android">Android</a>)。</p>
+  </section>
+
+  <p class="go"><a class="btn" href="../">スマホの守り点検表を開く</a></p>
+
+  <section class="src" aria-labelledby="h-src">
+    <p id="h-src">出典(2026年11月29日に確認)</p>
+    <ul>
+      <li><a href="https://help.line.me/line/smartphone/sp?contentId=200002720&amp;lang=ja" target="_blank" rel="noopener">LINEヘルプセンター 14.6.3未満・14.4.6未満のサポート終了</a></li>
+      <li><a href="https://help.line.me/line/smartphone/sp?contentId=10002433&amp;lang=ja" target="_blank" rel="noopener">LINEヘルプセンター LINEの利用環境</a></li>
+      <li><a href="https://help.line.me/line/smartphone/?contentId=20023473&amp;lang=ja" target="_blank" rel="noopener">LINEヘルプセンター トーク履歴を標準バックアップするには</a></li>
+      <li><a href="https://help.line.me/line/smartphone/categoryId/20009916/3/pc?contentId=20020032&amp;lang=ja" target="_blank" rel="noopener">LINEヘルプセンター トーク履歴を引き継ぐには</a></li>
+      <li><a href="https://support.apple.com/ja-jp/100100" target="_blank" rel="noopener">Apple セキュリティリリース</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../">スマホの守り点検表</a></li>
+      <li><a href="../tonan-hogo/">iPhoneの盗難デバイスの保護とは？</a></li>
+      <li><a href="../passkey-shoken/">パスキーでも証券口座が乗っ取られる？</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>LINEのサポート終了で、古いスマホのLINEはどうなりますか？</summary>
+      <p>2026年11月4日に、iOS・iPadOS版の14.6.3未満とAndroid版の14.4.6未満のサポートが終わり、iOS・iPadOS 14.8.1以下とAndroid 7.1.2以下の端末ではLINEが使えなくなりました。OSとLINEを最新にすれば、引き続き使えます。</p>
+    </details>
+    <details>
+      <summary>iPhone 7でLINEは使えますか？</summary>
+      <p>iPhone 7はiOS 15までなので、使えるのはLINEの14.6.3だけです。LINEは古いOSでは一部の機能が使えないとしていて、推奨はiOS 18以上です。</p>
+    </details>
+    <details>
+      <summary>機種変更でトーク履歴を移すにはどうすればいいですか？</summary>
+      <p>古い端末で「ホーム › 設定 › トークのバックアップ」から「今すぐバックアップ」を押します。同じOSどうしならテキストのトーク履歴を移せます。iPhoneとAndroidの間では、バックアップ用のPINコードを登録しておけば直近14日間を移せます。</p>
+    </details>
+    <details>
+      <summary>Androidのタブレットでも同じですか？</summary>
+      <p>使えなくなるOSの線は同じです。推奨環境はタブレットだけ違い、Samsungの機種はAndroid 13以上、それ以外はAndroid 12L以上です。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+          <li><a href="../../houyou-calendar/hakajimai/">墓じまいの段取り</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">昔のことを調べるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../mukashi/">昔を調べる道具 一覧</a></li>
+          <li><a href="../../mukashi/ryou/">1両は今のいくら</a></li>
+          <li><a href="../../mukashi/kokumei/">旧国名と今の都道府県</a></li>
+          <li><a href="../../mukashi/senzo/">ご先祖さかのぼり計算</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>LINEの利用環境とバックアップの内容は、2026年11月29日にLINEヘルプセンターで確かめたものです。変わることがあるので、出典のページも確かめてください。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+
+</body>
+</html>

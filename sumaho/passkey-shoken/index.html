@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>パスキーでも証券口座が乗っ取られる？Apple・Googleアカウントを守る設定とやってはいけないこと</title>
+<meta name="description" content="2026年10月、SBI証券とSMBC日興証券が、パスキーやパスワードを保存しているApple AccountやGoogleアカウントの乗っ取りで証券口座に入られるおそれがあると注意を出しました。何があったか、なぜ証券口座まで届くのか、今日やる設定6つと、やってはいけないことをまとめました。">
+<link rel="canonical" href="https://hakoniwalab.com/sumaho/passkey-shoken/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="パスキーでも証券口座が乗っ取られる？ | HAKONIWA LAB">
+<meta property="og:description" content="破られたのはパスキーではなく、パスキーを預けているApple・Googleアカウント。守る設定6つ。">
+<meta property="og:url" content="https://hakoniwalab.com/sumaho/passkey-shoken/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDGothic:wght@400;700&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: "BIZ UDPGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif; line-height: 1.85; -webkit-text-size-adjust: 100%; }
+* { box-sizing: border-box; }
+a { color: var(--color-primary); text-underline-offset: 2px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+h1 { font-size: 1.5rem; line-height: 1.45; margin: 12px 0 6px; word-break: auto-phrase; }
+.date { margin: 0 0 16px; font-size: .82rem; color: var(--color-text-muted); }
+.kotae { margin: 0 0 20px; padding: 14px 16px; background: var(--color-surface); border: 2px solid var(--color-primary); border-radius: 8px; }
+.kotae h2 { font-size: 1rem; margin: 0 0 6px; color: var(--color-primary); }
+.kotae p { margin: 0; }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; padding: 16px; margin: 0 0 16px; min-width: 0; }
+.card h2 { font-size: 1.12rem; line-height: 1.5; margin: 0 0 10px; }
+.card p { margin: 0 0 10px; }
+.card > :last-child { margin-bottom: 0; }
+.card ol, .card ul { margin: 0 0 10px; padding-left: 1.4em; }
+.card li { margin: 5px 0; }
+.path { font-family: "BIZ UDGothic", "Hiragino Sans", Meiryo, monospace; font-size: .9rem; background: var(--color-badge-bg); padding: 1px 6px; border-radius: 3px; overflow-wrap: anywhere; }
+.tbl { overflow-x: auto; margin: 0 0 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid var(--color-border); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: var(--color-badge-bg); }
+.note { margin: 0 0 10px; padding: 10px 12px; background: var(--color-warn-bg); color: var(--color-text); border-radius: 6px; font-size: .94rem; }
+.note b { color: var(--color-warn-text); }
+.go { margin: 0 0 16px; text-align: center; }
+.btn { display: inline-block; padding: 12px 20px; background: var(--color-primary); color: var(--color-primary-contrast); border-radius: 6px; text-decoration: none; font-weight: 700; }
+.src { font-size: .8rem; color: var(--color-text-muted); }
+.src a { color: var(--color-text-muted); }
+.src ul { margin: 4px 0 0; padding-left: 1.2em; }
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "パスキーは安全ではないのですか？", "acceptedAnswer": {"@type": "Answer", "text": "パスキー自体は偽サイトに強い方式です。今回の件は、パスキーを保存しているApple AccountやGoogleアカウントが乗っ取られて起きたもので、証券会社のシステムが破られたのではないと、証券会社が説明しています。"}}, {"@type": "Question", "name": "心配なのでパスキーを削除した方がいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "SBI証券は、この件を受けてパスキーを削除する必要はないとしています。ログインパスワードを無効にする設定にしている場合、端末のパスキーを消すとログインできなくなります。"}}, {"@type": "Question", "name": "何から設定すればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "まずApple AccountとGoogleアカウントに2段階認証をかけます。次に、復旧用のメールアドレスと電話番号が自分のものか、登録されている端末に知らないものがないかを確かめます。"}}, {"@type": "Question", "name": "「パスキーを再登録してください」というSMSが届きました。", "acceptedAnswer": {"@type": "Answer", "text": "リンクを開かず、登録もしないでください。SBI証券は、こうしたSMSや、サポートを名乗る電話での登録に応じないよう呼びかけています。証券会社の公式アプリか、自分で開いた公式サイトで確かめます。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../../">HAKONIWA LAB</a> &raquo;
+    <a href="../">スマホの守り点検表</a> &raquo;
+    <span aria-current="page">パスキーと証券口座の乗っ取り</span>
+  </nav>
+
+  <h1>パスキーでも証券口座が乗っ取られる？Apple・Googleアカウントを守る設定</h1>
+  <p class="date">2026年11月29日 公開。証券会社の注意喚起とAppleとGoogleのサポートページで確かめた内容です。</p>
+
+  <section class="kotae" aria-labelledby="h-kotae">
+    <h2 id="h-kotae">先に答え</h2>
+    <p>パスキーそのものが破られたのではありません。パスキーやパスワードのメモを保存しているApple AccountやGoogleアカウントを乗っ取られると、そこから証券口座に入られるおそれがある、という話です。守るのは証券会社のログイン画面だけでなく、このアカウントです。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-what">
+    <h2 id="h-what">何があったか</h2>
+    <ul>
+      <li><b>2026年10月2日 SBI証券:</b> 日本証券業協会からの会員向けの通知にもとづいて注意を出しました。GoogleやAppleのアカウント情報が不正に取られ、クラウドに保存されたパスキーやパスワードのメモが悪用されて、証券口座に不正ログイン・不正取引された疑いのある事案が確認されている、という内容です。SBI証券は、自社のシステムから情報が取られたのではなく、自社の口座での被害も確認していないとしています。</li>
+      <li><b>2026年10月6日 SMBC日興証券:</b> パスキーなどを保存しているApple AccountやGoogleアカウントの乗っ取りに注意するよう呼びかけました。自社のシステムへの不正侵入ではなく、利用者のアカウントに第三者が入ることで起きると説明しています。</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-how">
+    <h2 id="h-how">なぜ証券口座まで届くのか</h2>
+    <p>iPhoneでは、パスキーは暗号化されてiCloudキーチェーンに保存されます(Apple)。SMBC日興証券は、パスキーやパスワードを管理・同期しているのがApple AccountやGoogleアカウントだと書いています。便利な半面、このアカウントに入られると、保存されたパスキーやパスワードで別のサービスにも入られるおそれがあります。証券口座のログイン情報を偽サイトに入れていなくても、被害が及ぶことがある、とSBI証券は書いています。</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-set">
+    <h2 id="h-set">今日やる設定</h2>
+    <ol>
+      <li><b>Apple AccountとGoogleアカウントに2段階認証をかける。</b>SBI証券は、認証アプリなどの強力な2段階認証を必ず設定するよう求めています。Appleは <span class="path">設定 › 自分の名前 › サインインとセキュリティ › 2ファクタ認証</span>、Googleは <span class="path">myaccount.google.com/security › 2 段階認証プロセス</span> です。</li>
+      <li><b>復旧用のメールアドレスと電話番号が自分のものか確かめる。</b>アカウントを取り戻すときに使う連絡先です(SBI証券)。Appleは <span class="path">設定 › 自分の名前 › サインインとセキュリティ</span> で見られます。</li>
+      <li><b>登録されている端末を見て、知らない端末を消す。</b>SMBC日興証券は、定期的に確かめるよう勧めています。Appleは <span class="path">設定 › 自分の名前</span> の画面の下のデバイス一覧、Googleは <span class="path">google.com/devices</span> です。</li>
+      <li><b>身に覚えのないログイン通知や認証の要求は承認しない。</b>自分で操作していないときに出たら、第三者がログインしようとしている可能性があります(SMBC日興証券)。</li>
+      <li><b>パスワードを使い回さない。</b>特にApple Account、Googleアカウント、証券会社に登録しているメール、証券口座で同じものを使わないよう、SMBC日興証券が名指しで挙げています。</li>
+      <li><b>パスワードをメモアプリに書かない。</b>両社とも、クラウドに保存されたメモが悪用されうるとしています。書いてあるなら「パスワード」アプリやGoogle パスワード マネージャーに移し、メモは消します。</li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="h-dont">
+    <h2 id="h-dont">やってはいけないこと</h2>
+    <ul>
+      <li><b>「パスキーを再登録してください」に応じる。</b>SBI証券は、こうしたSMSのリンクを開いたり、電話でサポートを名乗る相手に言われて登録したりしないよう呼びかけています。</li>
+      <li><b>慌てて自分のパスキーを消す。</b>SBI証券は、この件を受けてパスキーを削除する必要はないとしています。ログインパスワードを無効にする設定にしている場合、端末のパスキーを消すとログインできなくなります。機種変更などで整理するときは、先にその設定を解除します。</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-help">
+    <h2 id="h-help">おかしいと思ったら</h2>
+    <p>証券口座に身に覚えのないログインや取引があれば、すぐに証券会社の窓口に連絡します(SMBC日興証券)。Apple AccountやGoogleアカウントの乗っ取りが疑われるときは、それぞれの公式の手順に沿ってアカウントを取り戻します。</p>
+    <ul>
+      <li><a href="https://support.apple.com/ja-jp/102560" target="_blank" rel="noopener">Apple Accountの不正利用が疑われる場合</a></li>
+      <li><a href="https://support.google.com/accounts/answer/6294825?hl=ja" target="_blank" rel="noopener">ハッキングまたは不正使用された Google アカウントを保護する</a></li>
+    </ul>
+  </section>
+
+  <p class="go"><a class="btn" href="../">スマホの守り点検表を開く</a></p>
+
+  <section class="src" aria-labelledby="h-src">
+    <p id="h-src">出典(2026年11月29日に確認)</p>
+    <ul>
+      <li><a href="https://www.sbisec.co.jp/ETGate/?_ControlID=WPLETmgR001Control&amp;_PageID=WPLETmgR001Mdtl30&amp;_ActionID=DefaultAID&amp;_DataStoreID=DSWPLETmgR001Control&amp;OutSide=on&amp;getFlg=on&amp;burl=search_home&amp;cat1=home&amp;cat2=info&amp;dir=info&amp;file=home_info261002_phishing.html" target="_blank" rel="noopener">SBI証券 GoogleやApple等のアカウント情報を窃取するフィッシング詐欺にご注意ください</a></li>
+      <li><a href="https://www.smbcnikko.co.jp/news/customer/2026/n_20261006_01.html" target="_blank" rel="noopener">SMBC日興証券 パスキー等を保存している「Apple Account」や「Google アカウント」の乗っ取り被害にご注意ください</a></li>
+      <li><a href="https://support.apple.com/ja-jp/guide/iphone/iphf538ea8d0/ios" target="_blank" rel="noopener">Apple iPhoneでパスキーを使う</a></li>
+      <li><a href="https://support.apple.com/ja-jp/102660" target="_blank" rel="noopener">Apple Accountの2ファクタ認証</a></li>
+      <li><a href="https://support.apple.com/ja-jp/102649" target="_blank" rel="noopener">Apple Accountにサインインしているデバイスを確認する</a></li>
+      <li><a href="https://support.google.com/accounts/answer/185839?hl=ja" target="_blank" rel="noopener">Google 2 段階認証プロセスを有効にする</a></li>
+      <li><a href="https://support.google.com/accounts/answer/3067630?hl=ja" target="_blank" rel="noopener">Google アカウントにアクセスしたデバイスを確認する</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="../">スマホの守り点検表</a></li>
+      <li><a href="../../stock-screener/">株の条件検索</a></li>
+      <li><a href="../tonan-hogo/">iPhoneの盗難デバイスの保護とは？</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>パスキーは安全ではないのですか？</summary>
+      <p>パスキー自体は偽サイトに強い方式です。今回の件は、パスキーを保存しているApple AccountやGoogleアカウントが乗っ取られて起きたもので、証券会社のシステムが破られたのではないと、証券会社が説明しています。</p>
+    </details>
+    <details>
+      <summary>心配なのでパスキーを削除した方がいいですか？</summary>
+      <p>SBI証券は、この件を受けてパスキーを削除する必要はないとしています。ログインパスワードを無効にする設定にしている場合、端末のパスキーを消すとログインできなくなります。</p>
+    </details>
+    <details>
+      <summary>何から設定すればいいですか？</summary>
+      <p>まずApple AccountとGoogleアカウントに2段階認証をかけます。次に、復旧用のメールアドレスと電話番号が自分のものか、登録されている端末に知らないものがないかを確かめます。</p>
+    </details>
+    <details>
+      <summary>「パスキーを再登録してください」というSMSが届きました。</summary>
+      <p>リンクを開かず、登録もしないでください。SBI証券は、こうしたSMSや、サポートを名乗る電話での登録に応じないよう呼びかけています。証券会社の公式アプリか、自分で開いた公式サイトで確かめます。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../../houyou-calendar/pet/">ペットの法要</a></li>
+          <li><a href="../../houyou-calendar/hakajimai/">墓じまいの段取り</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../../insurance-checker/">必要な保険</a></li>
+          <li><a href="../../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">昔のことを調べるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../../mukashi/">昔を調べる道具 一覧</a></li>
+          <li><a href="../../mukashi/ryou/">1両は今のいくら</a></li>
+          <li><a href="../../mukashi/kokumei/">旧国名と今の都道府県</a></li>
+          <li><a href="../../mukashi/senzo/">ご先祖さかのぼり計算</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>内容は、2026年11月29日に各社の注意喚起とAppleとGoogleのサポートページで確かめたものです。投資や個別の口座についての助言ではありません。</p>
+    <p><a href="../../about.html">運営者情報</a>・<a href="../../contact.html">お問い合わせ</a>・<a href="../../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+
+</body>
+</html>

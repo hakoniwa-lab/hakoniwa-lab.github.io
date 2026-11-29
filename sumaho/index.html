@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WTBHV5QYG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WTBHV5QYG3');
+</script>
+<title>スマホのセキュリティ点検表｜iPhone・iPad・Androidの設定を一問一答で見直す</title>
+<meta name="description" content="iPhone・iPad・Androidのセキュリティ設定を、一問一答で見直せる無料の点検表です。パスワードの使い回し、2段階認証、盗難デバイスの保護、更新が止まった古い機種の使い方、動画でよく聞く「今すぐオフ」の設定を公式の案内と照らした判定まで、手順つきで載せています。登録不要。">
+<link rel="canonical" href="https://hakoniwalab.com/sumaho/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="スマホの守り点検表 | HAKONIWA LAB">
+<meta property="og:description" content="答えていくと、直すところの手順だけが出ます。iPhone・iPad・Androidに対応。">
+<meta property="og:url" content="https://hakoniwalab.com/sumaho/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6465548593525933" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDGothic:wght@400;700&family=Dela+Gothic+One&display=swap">
+<style>
+:root {
+  --color-bg: #efe6ce;
+  --color-surface: #f8f2e3;
+  --color-border: #dbcba0;
+  --color-text: #2b2620;
+  --color-text-muted: #6e6248;
+  --color-primary: #a8631f;
+  --color-primary-hover: #8b5119;
+  --color-primary-contrast: #fbf3e2;
+  --color-accent: #55704a;
+  --color-badge-bg: #e4d6ae;
+  --color-badge-text: #6e4a1e;
+  --color-warn-bg: #efd3c0;
+  --color-warn-text: #8a4322;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px rgba(43, 38, 32, 0.12);
+  --max-width: 640px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #211f1a;
+    --color-surface: #2c2a22;
+    --color-border: #423e30;
+    --color-text: #f1e9d8;
+    --color-text-muted: #b3a585;
+    --color-primary: #e3a23b;
+    --color-primary-hover: #edb259;
+    --color-primary-contrast: #241c0d;
+    --color-accent: #8fae7d;
+    --color-badge-bg: #3a3626;
+    --color-badge-text: #e3a23b;
+    --color-warn-bg: #3d2a1d;
+    --color-warn-text: #e0a876;
+    --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* 車検の点検記録簿のような一枚の帳票。藍のインクで刷った罫線の表に、済んだ行へ朱の印を押していく */
+:root {
+  --paper: var(--color-bg);
+  --sheet: var(--color-surface);
+  --ink: var(--color-text);
+  --muted: var(--color-text-muted);
+  --line: var(--color-border);
+  --ai: var(--color-primary);
+  --ai-soft: var(--color-badge-bg);
+  --shu: var(--color-warn-text);
+  --warn: var(--color-warn-text);
+  --warn-soft: var(--color-warn-bg);
+  --display: "Dela Gothic One", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --body: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  --mono: "BIZ UDGothic", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 16px; line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--sheet);
+}
+a { color: var(--ai); text-underline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--ai); outline-offset: 2px; }
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 56px;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px;
+}
+main, .group, .news, .form-head { min-width: 0; }
+
+/* 帳票の頭 */
+.form-head { border: 2px solid var(--ink); background: var(--sheet); }
+.form-head h1 {
+  margin: 0; padding: 18px 16px 14px;
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(1.75rem, 7.4vw, 2.7rem); line-height: 1.25; letter-spacing: .02em;
+  text-wrap: balance;
+}
+.form-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--ink); margin: 0; }
+.form-meta div { padding: 8px 16px; min-width: 0; }
+.form-meta div + div { border-left: 1px solid var(--ink); }
+.form-meta dt { font-size: .75rem; letter-spacing: .08em; color: var(--muted); }
+.form-meta dd { margin: 0; font-weight: 700; }
+.lead { margin: 0; padding: 14px 16px; border-top: 1px solid var(--ink); }
+
+/* 最近の動き */
+.news { background: var(--sheet); border: 1px solid var(--line); padding: 4px 16px; }
+.news h2, .panel-note h2 { font-size: 1.05rem; margin: 12px 0 2px; }
+.news ul { list-style: none; margin: 0; padding: 0; }
+.news li { padding: 12px 0; border-top: 1px solid var(--line); min-width: 0; }
+.news li:first-child { border-top: 0; }
+.news b { display: block; line-height: 1.5; margin-bottom: 2px; }
+.news p { margin: 0; }
+.src { font-size: .8rem; color: var(--muted); margin: 4px 0 0; }
+.src { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.src a { min-width: 0; }
+
+/* タブ */
+.tabs {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  background: var(--sheet); border: 2px solid var(--ink);
+}
+.tab {
+  appearance: none; background: none; border: 0; color: var(--ink);
+  font: inherit; font-weight: 700; font-size: .9rem; line-height: 1.3;
+  padding: 9px 2px 7px; cursor: pointer; min-width: 0; min-height: 52px;
+}
+.tab + .tab { border-left: 1px solid var(--line); }
+.tab small { display: block; font-weight: 400; font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tab[aria-selected="true"] { background: var(--ai); color: var(--sheet); }
+.tab[aria-selected="true"] small { color: var(--sheet); }
+
+/* 点検項目 */
+.panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.intro { margin: 0; padding: 12px 16px; background: var(--ai-soft); }
+.group { background: var(--sheet); border: 1px solid var(--line); }
+.group > h2 {
+  margin: 0; padding: 10px 16px; font-size: 1rem; letter-spacing: .04em;
+  border-bottom: 2px solid var(--ink); display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline;
+}
+.group > h2 span { font-size: .8rem; font-weight: 400; color: var(--muted); letter-spacing: 0; }
+.item { padding: 14px 16px 16px; position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.item + .item { border-top: 1px solid var(--line); }
+.check { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: start; cursor: pointer; padding-right: 44px; }
+.check input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--ai); cursor: pointer; }
+.check b { font-size: 1.06rem; line-height: 1.5; }
+.body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding-left: 36px; min-width: 0; }
+.body p { margin: 0; }
+.why { color: var(--muted); }
+.stamp {
+  position: absolute; top: 10px; right: 12px; width: 40px; height: 40px;
+  display: grid; place-items: center; border: 2.5px solid var(--shu); border-radius: 50%;
+  color: var(--shu); font-family: var(--display); font-size: 1.15rem; line-height: 1;
+  transform: rotate(-10deg); pointer-events: none;
+}
+.item:not(.done):not(.na) .stamp { display: none; }
+.item.na .stamp { border-color: var(--muted); color: var(--muted); }
+.item.na .check b { color: var(--muted); text-decoration: line-through; }
+.item.na .body > :not(.na-row) { display: none; }
+.na-row { margin: 0; }
+.na-btn { appearance: none; background: none; border: 0; padding: 4px 0; font: inherit; font-size: .82rem; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; min-height: 32px; }
+.item.done .check b { color: var(--muted); }
+
+.path { display: grid; gap: 3px; min-width: 0; }
+.path .on { font-size: .76rem; color: var(--muted); }
+.crumbs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font-family: var(--mono); font-size: .9rem; }
+.crumbs li { display: inline-flex; align-items: center; min-width: 0; }
+.crumbs li span { background: var(--ai-soft); padding: 2px 7px; overflow-wrap: anywhere; }
+.crumbs li + li::before { content: "›"; padding: 0 5px; color: var(--muted); }
+.steps { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.note { padding: 8px 12px; background: var(--warn-soft); color: var(--ink); font-size: .94rem; }
+.note::before { content: "注意 "; font-weight: 700; color: var(--warn); }
+.tip { padding: 8px 12px; background: var(--ai-soft); font-size: .94rem; }
+.tbl-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { font-weight: 700; background: var(--ai-soft); white-space: nowrap; }
+td:last-child { font-variant-numeric: tabular-nums; }
+
+/* 困ったとき */
+.case { padding: 14px 16px 16px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.case + .case { border-top: 1px solid var(--line); }
+.case h3 { margin: 0; font-size: 1.06rem; line-height: 1.5; }
+.case ol { margin: 0; padding-left: 1.4em; display: grid; gap: 4px; }
+.tel { font-family: var(--mono); font-weight: 700; white-space: nowrap; }
+
+/* 動画でよく聞く設定 */
+.item h3.plain { margin: 0; font-size: 1.06rem; line-height: 1.5; }
+.item.nocheck .body { padding-left: 0; }
+.counts { display: flex; flex-wrap: wrap; gap: 6px 8px; list-style: none; margin: 0; padding: 0; font-size: .88rem; }
+.counts li { background: var(--ai-soft); padding: 2px 8px; font-variant-numeric: tabular-nums; }
+.claim { color: var(--ink); }
+.foot { font-size: .86rem; color: var(--muted); display: grid; gap: 10px; }
+.foot p { margin: 0; }
+.reset { appearance: none; font: inherit; font-size: .86rem; color: var(--ink); background: var(--sheet); border: 1px solid var(--line); padding: 8px 14px; cursor: pointer; justify-self: start; min-height: 40px; }
+
+/* 一問一答 */
+.lead-go { padding: 0 16px 16px; }
+#qa { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; min-width: 0; }
+.qa-block { padding: 14px 16px 16px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.qa-block > p { margin: 0; }
+.seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.seg button, .opt, .go, .row, .linkish { font: inherit; color: var(--ink); cursor: pointer; }
+.seg button { appearance: none; min-height: 52px; min-width: 0; padding: 0 4px; font-weight: 700; background: var(--sheet); border: 1.5px solid var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--ai); border-color: var(--ai); color: var(--sheet); }
+.go { appearance: none; justify-self: start; min-height: 48px; padding: 10px 18px; font-weight: 700; line-height: 1.4; text-align: left; background: var(--ai); border: 1.5px solid var(--ai); color: var(--sheet); }
+.go.soft { background: var(--sheet); color: var(--ink); border-color: var(--ink); }
+.linkish { appearance: none; background: none; border: 0; padding: 0; color: var(--ai); text-decoration: underline; text-underline-offset: 2px; }
+.tally { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: 0; background: var(--sheet); border: 1px solid var(--line); }
+.tally div { padding: 8px 2px; text-align: center; min-width: 0; }
+.tally div + div { border-left: 1px solid var(--line); }
+.tally dt { font-size: .74rem; color: var(--muted); }
+.tally dd { margin: 0; font-family: var(--display); font-size: 1.35rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li + li { border-top: 1px solid var(--line); }
+.row { appearance: none; width: 100%; min-height: 48px; padding: 8px 0; display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; align-items: center; text-align: left; line-height: 1.5; background: none; border: 0; }
+.rw { font-size: .78rem; color: var(--muted); white-space: nowrap; }
+.mk { width: 28px; height: 28px; display: grid; place-items: center; border: 2px solid currentColor; border-radius: 50%; font-weight: 700; font-size: .84rem; line-height: 1; }
+.mk-none { border-style: dashed; color: var(--line); }
+.mk-ok, .mk-fixed { color: var(--ai); }
+.mk-later { color: var(--shu); }
+.mk-idk { color: var(--warn); }
+.mk-na { color: var(--muted); }
+.mk-eol { color: var(--warn); }
+.qa-list summary { cursor: pointer; color: var(--ai); padding: 6px 0; font-size: .92rem; }
+.flash { margin: 0; padding: 10px 12px; background: var(--ai-soft); font-size: .94rem; display: grid; gap: 8px; }
+.flash p { margin: 0; }
+.qa-card { background: var(--sheet); border: 2px solid var(--ink); padding: 14px 16px 16px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
+.qa-top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; font-size: .84rem; color: var(--muted); }
+.qa-no { font-family: var(--display); font-size: 1.25rem; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.qa-no small { font-family: var(--body); font-size: .8rem; color: var(--muted); margin-left: 2px; }
+.bar { height: 6px; background: var(--ai-soft); }
+.bar i { display: block; height: 100%; background: var(--ai); }
+.qa-q { margin: 0; font-size: clamp(1.22rem, 4.8vw, 1.5rem); line-height: 1.5; font-weight: 700; text-wrap: pretty; }
+.qa-q:focus { outline: none; }
+.qa-look { display: grid; gap: 6px; min-width: 0; }
+.qa-label { margin: 0; font-size: .78rem; color: var(--muted); letter-spacing: .06em; }
+.opts { display: grid; gap: 8px; }
+.opt { appearance: none; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; font-weight: 700; line-height: 1.45; background: var(--sheet); border: 1.5px solid var(--ink); }
+.opt.soft { font-weight: 400; border-color: var(--line); }
+.opt[aria-pressed="true"] { background: var(--ai-soft); border-color: var(--ai); box-shadow: inset 4px 0 0 var(--ai); }
+@media (hover: hover) {
+  .opt:hover, .seg button:not([aria-pressed="true"]):hover { background: var(--ai-soft); }
+  .row:hover .rq { text-decoration: underline; }
+}
+.qa-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+.qa-nav .linkish { min-height: 44px; }
+.qa-echo { margin: 0; padding: 4px 12px; border-left: 3px solid var(--line); color: var(--muted); font-size: .92rem; }
+.qa-echo b { color: var(--ink); }
+.ans-tag { display: inline-block; border: 2px solid var(--shu); color: var(--shu); font-weight: 700; font-size: .8rem; line-height: 1.5; padding: 0 6px; margin-right: 8px; vertical-align: .18em; }
+.qa-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; min-width: 0; }
+.qa-body > p { margin: 0; }
+@media (max-width: 560px) {
+  .tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  #tab-quiz { grid-column: 1 / -1; display: flex; justify-content: center; align-items: baseline; gap: 8px; min-height: 40px; padding: 8px 4px; font-size: .92rem; border-bottom: 1px solid var(--ink); }
+  #tab-quiz small { display: inline; font-size: .74rem; }
+  #tab-common { border-left: 0; }
+}
+@media (max-width: 480px) {
+  .body { padding-left: 0; }
+  .tab { font-size: .74rem; }
+  .tab small { font-size: .66rem; }
+  .form-meta dd { font-size: .92rem; }
+}
+@media (max-width: 360px) {
+  .tab { font-size: .66rem; padding-inline: 0; letter-spacing: -.02em; }
+  .tab small { font-size: .62rem; }
+  .seg button { font-size: .9rem; }
+  .tally dt { font-size: .62rem; letter-spacing: -.02em; }
+}
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: var(--color-bg); --surface: var(--color-surface); --ink: var(--color-text); --muted: var(--color-text-muted); --line: var(--color-border); --accent: var(--color-primary); --accent-ink: var(--color-primary-contrast); --accent-soft: var(--color-badge-bg);
+}
+
+.guide-nav { font-size: 0.85rem; color: var(--color-text-muted); }
+.guide-nav a { color: var(--color-text-muted); }
+.pr-note { font-size: 0.75rem; color: var(--color-text-muted); margin: 0; }
+.port-faq details { border-top: 1px solid var(--color-border); padding: 8px 0; }
+.port-faq summary { cursor: pointer; font-weight: 700; }
+.port-faq p { margin: 6px 0 0; }
+.port-related ul { margin: 0; padding-left: 1.2em; }
+.port-related li { margin: 4px 0; }
+.port-related a { color: var(--color-primary); }
+.app-footer { margin-top: 8px; text-align: center; font-size: 0.72rem; color: var(--color-text-muted); }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "スマホのセキュリティ設定は、何から見直せばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "この点検表では、パスワードの使い回しをなくすこと、Apple AccountとGoogleアカウントに2段階認証を入れること、届いたリンクからログインしないこと、OSを最新にすることを先に置いています。IPAの「情報セキュリティ10大脅威2026」などをもとにした目安です。"}}, {"@type": "Question", "name": "動画で「今すぐオフ」と言われる設定は、オフにしていいですか？", "acceptedAnswer": {"@type": "Answer", "text": "物によります。たとえばiPhoneの「利用頻度の高い場所」は、Appleが盗難デバイスの保護を使う条件に挙げているので、オフにすると盗難への備えが弱くなります。アプリの自動更新やPlay プロテクトを止めるのも、守りを弱くします。「よく聞く」のタブで、よく勧められる設定を公式の案内と照らして3つに分けています。"}}, {"@type": "Question", "name": "更新が来なくなった古いスマホは、どうすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "まず、その機種で入れられる最新の版になっているか確かめます。本当に止まっているなら、銀行・証券・決済・ふだん使うメールは更新が届く端末に移し、古い端末ではSMSやメールのリンクを開かないようにします。LINEは2026年11月4日から、iOS・iPadOS 14.8.1以下とAndroid 7.1.2以下では使えなくなりました。"}}, {"@type": "Question", "name": "パスキーを使っていれば安心ですか？", "acceptedAnswer": {"@type": "Answer", "text": "パスキー自体は偽サイトに強い方式ですが、パスキーを保存・同期しているApple AccountやGoogleアカウントを乗っ取られると、証券口座などにも入られるおそれがあると、2026年10月に証券会社が注意を出しています。このアカウントの2段階認証と、身に覚えのない認証の要求を承認しないことが大切です。"}}, {"@type": "Question", "name": "答えた内容はどこかに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "送りません。チェックの印と一問一答の答えは、お使いのブラウザの中にだけ保存されます。ページの下のボタンで消せます。"}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="guide-nav" aria-label="パンくずリスト">
+    <a href="../">HAKONIWA LAB</a> &raquo;
+    <span aria-current="page">スマホの守り点検表</span>
+  </nav>
+
+  <header class="form-head">
+    <h1>スマホの守り点検表</h1>
+    <dl class="form-meta">
+      <div><dt>対象</dt><dd>iPhone・iPad・Android</dd></div>
+      <div><dt>内容の時点</dt><dd>2026年11月29日</dd></div>
+    </dl>
+    <p class="lead">見直す設定を、効く順に手順つきで並べました。全部やる必要はありません。どこから手をつけるか迷うなら、下の「一問一答」に答えていくと、直すところの手順だけが出ます。自分で選ぶなら、端末のタブの「まずここから」を先に済ませてください。</p>
+    <div class="lead-go"><button class="go" id="jump" type="button">一問一答を始める</button></div>
+  </header>
+
+
+  <nav class="tabs" role="tablist" aria-label="見るものを選ぶ" id="tabs"></nav>
+  <main id="panels"></main>
+
+  <footer class="foot">
+    <p>画面の表記は、2026年11月5日と29日にAppleとGoogleの公式ページで確かめました。実機ごとの確認はしていないので、表記が違うときは設定アプリの上の検索に項目名を入れてください。</p>
+    <p>並び順はIPAの「情報セキュリティ10大脅威2026」などをもとにこの表で付けた目安で、公式の順位ではありません。OSの最新版はすぐ変わるので、機種の表はリンク先でも確かめてください。</p>
+    <p>チェックの印と一問一答の答えは、このブラウザにだけ保存されます。どこにも送りません。</p>
+    <button class="reset" id="reset" type="button">チェックと答えをすべて消す</button>
+  </footer>
+
+  <section class="card port-related" aria-labelledby="h-related">
+    <h2 id="h-related">あわせて使えるページ</h2>
+    <ul>
+      <li><a href="./tonan-hogo/">iPhoneの盗難デバイスの保護とは？1時間待たされる理由</a></li>
+      <li><a href="./line-support/">LINEのサポート終了で、古いiPhone・Androidはどうなる？</a></li>
+      <li><a href="./passkey-shoken/">パスキーでも証券口座が乗っ取られる？</a></li>
+      <li><a href="../stock-screener/">株の条件検索</a></li>
+      <li><a href="../tashikameta/">数えて確かめたこと</a></li>
+    </ul>
+  </section>
+
+  <section class="card port-faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">よくある質問</h2>
+    <details>
+      <summary>スマホのセキュリティ設定は、何から見直せばいいですか？</summary>
+      <p>この点検表では、パスワードの使い回しをなくすこと、Apple AccountとGoogleアカウントに2段階認証を入れること、届いたリンクからログインしないこと、OSを最新にすることを先に置いています。IPAの「情報セキュリティ10大脅威2026」などをもとにした目安です。</p>
+    </details>
+    <details>
+      <summary>動画で「今すぐオフ」と言われる設定は、オフにしていいですか？</summary>
+      <p>物によります。たとえばiPhoneの「利用頻度の高い場所」は、Appleが盗難デバイスの保護を使う条件に挙げているので、オフにすると盗難への備えが弱くなります。アプリの自動更新やPlay プロテクトを止めるのも、守りを弱くします。「よく聞く」のタブで、よく勧められる設定を公式の案内と照らして3つに分けています。</p>
+    </details>
+    <details>
+      <summary>更新が来なくなった古いスマホは、どうすればいいですか？</summary>
+      <p>まず、その機種で入れられる最新の版になっているか確かめます。本当に止まっているなら、銀行・証券・決済・ふだん使うメールは更新が届く端末に移し、古い端末ではSMSやメールのリンクを開かないようにします。LINEは2026年11月4日から、iOS・iPadOS 14.8.1以下とAndroid 7.1.2以下では使えなくなりました。</p>
+    </details>
+    <details>
+      <summary>パスキーを使っていれば安心ですか？</summary>
+      <p>パスキー自体は偽サイトに強い方式ですが、パスキーを保存・同期しているApple AccountやGoogleアカウントを乗っ取られると、証券口座などにも入られるおそれがあると、2026年10月に証券会社が注意を出しています。このアカウントの2段階認証と、身に覚えのない認証の要求を承認しないことが大切です。</p>
+    </details>
+    <details>
+      <summary>答えた内容はどこかに送られますか？</summary>
+      <p>送りません。チェックの印と一問一答の答えは、お使いのブラウザの中にだけ保存されます。ページの下のボタンで消せます。</p>
+    </details>
+  </section>
+
+  <!-- site-nav:start -->
+  <style>
+  .site-nav { margin: 40px 0 0; padding: 22px 0 0; border-top: 1px solid var(--color-border, var(--line, #dbcba0)); color: var(--color-text, var(--ink, #2b2620)); text-align: left; }
+  .site-nav__title { margin: 0 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__title a { font-family: Georgia, "Times New Roman", serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--color-text, var(--ink, #2b2620)); text-decoration: none; }
+  .site-nav__groups { display: grid; gap: 14px 24px; }
+  @media (min-width: 560px) { .site-nav__groups { grid-template-columns: 1fr 1fr; } }
+  .site-nav__label { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; color: var(--color-text-muted, var(--muted, #6e6248)); }
+  .site-nav__links { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; line-height: 1.7; }
+  .site-nav__links li { margin: 0; padding: 0; }
+  .site-nav__links li::before { content: none; }
+  .site-nav__links a { color: var(--color-primary, var(--navy, #a8631f)); }
+  .site-nav__all { margin: 16px 0 0; font-size: 0.86rem; text-align: right; }
+  .site-nav__all a { color: var(--color-primary, var(--navy, #a8631f)); font-weight: 700; }
+  .app-footer a { color: var(--color-text-muted, var(--muted, #6e6248)); }
+  </style>
+  <nav class="site-nav" aria-label="HAKONIWA LABのツール">
+    <p class="site-nav__title"><a href="../">HAKONIWA LAB</a> の無料ツール</p>
+    <div class="site-nav__groups">
+      <div>
+        <p class="site-nav__label">家族を見送ったあとに</p>
+        <ul class="site-nav__links">
+          <li><a href="../houyou-calendar/">法要日程カレンダー</a></li>
+          <li><a href="../houyou-calendar/hayami/">年忌早見表</a></li>
+          <li><a href="../houyou-calendar/tetsuzuki/">死亡後の手続きの期限</a></li>
+          <li><a href="../houyou-calendar/pet/">ペットの法要</a></li>
+          <li><a href="../houyou-calendar/hakajimai/">墓じまいの段取り</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">仕事を辞めるとき・変えるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../resignation-letter-generator/">退職願・退職届を作る</a></li>
+          <li><a href="../retirement-simulator/">退職金の手取り</a></li>
+          <li><a href="../subsidy-checker/">使える給付金を探す</a></li>
+          <li><a href="../career-checker/">転職エージェントを選ぶ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">収入と税金を知りたいとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../takehome-calculator/">手取り年収</a></li>
+          <li><a href="../furusato-simulator/">ふるさと納税の上限額</a></li>
+          <li><a href="../sidejob-tax-simulator/">副業の税金</a></li>
+          <li><a href="../sidejob-checker/">向いている副業</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">備えと資産</p>
+        <ul class="site-nav__links">
+          <li><a href="../insurance-checker/">必要な保険</a></li>
+          <li><a href="../retirement-simulator/ideco/">iDeCoの受け取り方</a></li>
+          <li><a href="../stock-screener/">株の条件検索</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">暦と楽しみ</p>
+        <ul class="site-nav__links">
+          <li><a href="../birthday-fortune/">生まれ日診断</a></li>
+          <li><a href="../birthday-fortune/calendar/">吉日カレンダー</a></li>
+          <li><a href="../birthday-fortune/tools/">暦と占いの道具 一覧</a></li>
+          <li><a href="../meguri-log/">めぐった場所の記録</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-nav__label">昔のことを調べるとき</p>
+        <ul class="site-nav__links">
+          <li><a href="../mukashi/">昔を調べる道具 一覧</a></li>
+          <li><a href="../mukashi/ryou/">1両は今のいくら</a></li>
+          <li><a href="../mukashi/kokumei/">旧国名と今の都道府県</a></li>
+          <li><a href="../mukashi/senzo/">ご先祖さかのぼり計算</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-nav__all"><a href="../">すべてのツールを見る →</a></p>
+  </nav>
+  <!-- site-nav:end -->
+
+  <footer class="app-footer">
+    <p>設定の画面の表記は、AppleとGoogleの公式ページで確かめたものです。機種やOSの版によって違うことがあります。</p>
+    <p><a href="../about.html">運営者情報</a>・<a href="../contact.html">お問い合わせ</a>・<a href="../privacy.html">プライバシーポリシー</a></p>
+  </footer>
+</div>
+
+<script>
+const A = {
+  sec: ['Appleのアップデート一覧', 'https://support.apple.com/ja-jp/100100'],
+  upd: ['Apple 更新の手順', 'https://support.apple.com/ja-jp/118575'],
+  sdp: ['Apple 盗難デバイスの保護', 'https://support.apple.com/ja-jp/120340'],
+  pass: ['Apple パスコード', 'https://support.apple.com/ja-jp/guide/iphone/iph14a867ae/ios'],
+  find: ['Apple 探す', 'https://support.apple.com/ja-jp/102648'],
+  lost: ['Apple 紛失したとき', 'https://support.apple.com/ja-jp/101593'],
+  ps: ['Apple 個人の安全ユーザガイド(PDF)', 'https://help.apple.com/pdf/personal-safety/ja_JP/personal-safety-user-guide-ja_JP.pdf'],
+  msg: ['Apple メッセージのフィルタ', 'https://support.apple.com/ja-jp/guide/iphone/iph203ab0be4/ios'],
+  wired: ['Apple 有線アクセサリ', 'https://support.apple.com/ja-jp/111806'],
+  alt: ['Apple 代替アプリ配信', 'https://support.apple.com/ja-jp/117767'],
+  sim: ['Apple SIM PIN', 'https://support.apple.com/ja-jp/118228'],
+  adp: ['Apple 高度なデータ保護', 'https://support.apple.com/ja-jp/108756'],
+  ld: ['Apple ロックダウンモード', 'https://support.apple.com/ja-jp/105120'],
+  kids: ['Apple ペアレンタルコントロール', 'https://support.apple.com/ja-jp/105121'],
+  pw: ['Apple パスワードの変更', 'https://support.apple.com/ja-jp/guide/iphone/iphd5d8daf4f/ios'],
+  bk: ['Apple iCloudバックアップ', 'https://support.apple.com/ja-jp/108770'],
+  gver: ['Google バージョンの確認', 'https://support.google.com/android/answer/7680439?hl=ja'],
+  gbul: ['Android 11月の更新', 'https://source.android.com/docs/security/bulletin/2026/2026-11-01'],
+  gbul6: ['Android 6月の更新', 'https://source.android.com/docs/security/bulletin/2026/2026-06-01'],
+  gplay: ['Google Play プロテクト', 'https://support.google.com/googleplay/answer/2812853?hl=ja'],
+  gpix: ['Google アプリのダウンロード', 'https://support.google.com/pixelphone/answer/7391672?hl=ja'],
+  gdev: ['Google 未確認デベロッパー', 'https://support.google.com/android/answer/17588095?hl=ja'],
+  gthe: ['Google 盗難保護', 'https://support.google.com/android/answer/15146908?hl=ja'],
+  gfind: ['Google Find Hub', 'https://support.google.com/android/answer/6160491?hl=ja'],
+  gadv: ['Google 高度な保護機能', 'https://support.google.com/android/answer/16339980?hl=ja'],
+  gres: ['Google 制限付き設定', 'https://support.google.com/android/answer/12623953?hl=ja'],
+  gbk: ['Google バックアップ', 'https://support.google.com/android/answer/2819582?hl=ja'],
+  gpw: ['Google パスワードの確認', 'https://support.google.com/accounts/answer/9457609?hl=ja'],
+  gsec: ['Google アカウントの保護', 'https://support.google.com/accounts/answer/46526?hl=ja'],
+  g2g: ['Google 2Gのオフ', 'https://support.google.com/work/android/answer/14112390?hl=ja'],
+  sam: ['Samsung Auto Blocker(英語)', 'https://www.samsung.com/au/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/'],
+  ipa: ['IPA 10大脅威2026(PDF)', 'https://www.ipa.go.jp/security/10threats/omgdg50000008fi8-att/setsumei_2026_kojin.pdf'],
+  npa: ['警察庁 情勢(PDF)', 'https://www.npa.go.jp/publications/statistics/cybersecurity/data/R8kami/R08_kami_cyber_jousei.pdf'],
+  dcmn: ['ドコモの注意喚起', 'https://www.docomo.ne.jp/info/notice/page/260114_00.html'],
+  dcmd: ['ドコモ 不正アプリの対処', 'https://www.docomo.ne.jp/info/anti-phishing/measure/delete_app/'],
+  soumu: ['総務省', 'https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000604.html'],
+  itm: ['ITmedia', 'https://www.itmedia.co.jp/mobile/articles/2505/02/news107.html'],
+  line: ['LINE 使い方ガイド', 'https://guide.line.me/ja/features-and-columns/line-security.html'],
+  lineh: ['LINE ヘルプ', 'https://help.line.me/line/smartphone/?contentId=20000112&lang=ja'],
+  scam: ['IPA 偽警告の解説', 'https://www.ipa.go.jp/security/anshin/attention/2024/mgdayori20241119.html'],
+  aeon: ['イオン銀行', 'https://www.aeonbank.co.jp/news/2026/1005_02/'],
+  rkt: ['楽天証券', 'https://www.rakuten-sec.co.jp/web/info/info20260406-01.html'],
+  gori: ['g.O.R.i', 'https://gori.me/ios/ios-news/163741'],
+  aloc: ['Apple 位置情報', 'https://support.apple.com/ja-jp/guide/iphone/iph3dd5f9be/ios'],
+  aloc2: ['Apple 位置情報サービス', 'https://support.apple.com/ja-jp/102515'],
+  atrk: ['Apple トラッキング', 'https://support.apple.com/ja-jp/guide/iphone/iph4f4cbd242/ios'],
+  alock: ['Apple ロック画面', 'https://support.apple.com/ja-jp/guide/iphone/iph9a2a69136/ios'],
+  anotif: ['Apple 通知', 'https://support.apple.com/ja-jp/guide/iphone/iph7c3d96bab/ios'],
+  ahot: ['Apple インターネット共有', 'https://support.apple.com/ja-jp/111785'],
+  aair: ['Apple AirDrop', 'https://support.apple.com/ja-jp/119857'],
+  acc: ['Apple コントロールセンター', 'https://support.apple.com/ja-jp/102412'],
+  abss: ['Apple バックグラウンドセキュリティ改善', 'https://support.apple.com/ja-jp/guide/iphone/iph049680987/ios'],
+  adata: ['Apple 省データモード', 'https://support.apple.com/ja-jp/102433'],
+  abat: ['Apple 充電上限', 'https://support.apple.com/ja-jp/108055'],
+  aads: ['Apple 広告', 'https://support.apple.com/ja-jp/guide/iphone/iphf60a6a256/ios'],
+  aana: ['Apple デバイス解析', 'https://www.apple.com/jp/legal/privacy/data/ja/device-analytics/'],
+  arcs: ['Apple RCS', 'https://support.apple.com/ja-jp/122195'],
+  aform: ['Apple 支払い情報の入力', 'https://support.apple.com/ja-jp/guide/iphone/iphf101498e9/ios'],
+  aonly: ['Apple App Storeだけにする', 'https://support.apple.com/ja-jp/118128'],
+  apk: ['Apple パスキー', 'https://support.apple.com/ja-jp/guide/iphone/iphf538ea8d0/ios'],
+  gloc: ['Google 位置情報の許可', 'https://support.google.com/android/answer/6179507?hl=ja'],
+  gperm: ['Google アプリの権限', 'https://support.google.com/android/answer/9431959?hl=ja'],
+  gid: ['Google 広告 ID', 'https://support.google.com/googleplay/android-developer/answer/6048248?hl=ja'],
+  gads: ['Google 広告のプライバシー', 'https://support.google.com/android/answer/13720755?hl=ja'],
+  gdiag: ['Google 使用状況と診断情報', 'https://support.google.com/accounts/answer/6078260?hl=ja'],
+  gupd: ['Google アプリの更新', 'https://support.google.com/googleplay/answer/113412?hl=ja'],
+  gbat: ['Google 電池', 'https://support.google.com/android/answer/7664692?hl=ja'],
+  grcs: ['Google RCS チャット', 'https://support.google.com/messages/answer/7189714?hl=ja'],
+  gaf: ['Google Chromeの自動入力', 'https://support.google.com/chrome/answer/142893?hl=ja&co=GENIE.Platform%3DAndroid'],
+  gterm: ['Google 利用規約', 'https://policies.google.com/terms/update?hl=ja'],
+  swifi: ['総務省 無料Wi-Fi', 'https://www.soumu.go.jp/use_the_internet_wisely/trouble/case/case10_detail.html'],
+  caa: ['消費者庁 注意喚起', 'https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_039'],
+  caa2: ['消費者庁 偽サイト', 'https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_033'],
+  adev: ['Apple Developer', 'https://developer.apple.com/jp/support/alternative-app-marketplace-jp/'],
+  drcs: ['ドコモ RCS', 'https://www.docomo.ne.jp/info/notice/page/260513_00.html'],
+  lfr: ['LINE 友だち追加を拒否', 'https://help.line.me/line/?contentId=20000383&lang=ja'],
+  lau: ['LINE 友だち自動追加', 'https://guide.line.me/ja/friends-and-groups/add-auto.html'],
+  aapp: ['Apple アプリのアップデート', 'https://support.apple.com/ja-jp/guide/iphone/iph98709f167/ios'],
+  aaf: ['Apple パスワードの自動入力', 'https://support.apple.com/ja-jp/guide/iphone/iphf9219d8c9/ios'],
+  akc: ['Apple iCloudキーチェーン', 'https://support.apple.com/ja-jp/109016'],
+  abk2: ['Apple バックアップの作成', 'https://support.apple.com/ja-jp/guide/iphone/iph3ecf67d29/ios'],
+  asub: ['Apple サブスクリプションの解約', 'https://support.apple.com/ja-jp/118428'],
+  gsub: ['Google 定期購入の解約', 'https://support.google.com/googleplay/answer/7018481?hl=ja'],
+  gloc2: ['Google 位置情報の設定', 'https://support.google.com/android/answer/3467281?hl=ja'],
+  gpm: ['Google Chromeのパスワード', 'https://support.google.com/chrome/answer/95606?hl=ja&co=GENIE.Platform%3DAndroid'],
+  saf: ['Apple Safariのアップデート', 'https://support.apple.com/ja-jp/102665'],
+  sell: ['Apple 手放す前にやること', 'https://support.apple.com/ja-jp/109511'],
+  gpixupd: ['Google Pixelの更新期間', 'https://support.google.com/pixelphone/answer/4457705?hl=ja'],
+  gchr: ['Google Chromeの動作環境', 'https://support.google.com/chrome/answer/95346?hl=ja&co=GENIE.Platform%3DAndroid'],
+  greset: ['Google 出荷時の設定にリセット', 'https://support.google.com/android/answer/6088915?hl=ja'],
+  smbc: ['SMBC日興証券の注意喚起', 'https://www.smbcnikko.co.jp/news/customer/2026/n_20261006_01.html'],
+  atit: ['@IT SBI証券の警告', 'https://atmarkit.itmedia.co.jp/ait/articles/2610/09/news034.html'],
+  adev2: ['Apple サインイン中のデバイス', 'https://support.apple.com/ja-jp/102649'],
+  gdev2: ['Google ログインしたデバイス', 'https://support.google.com/accounts/answer/3067630?hl=ja'],
+  lineEnd: ['LINE 旧版のサポート終了', 'https://help.line.me/line/smartphone/sp?contentId=200002720&lang=ja'],
+  lineEnv: ['LINEの利用環境', 'https://help.line.me/line/smartphone/sp?contentId=10002433&lang=ja'],
+  npa18: ['警察庁 不正アプリの注意(PDF)', 'https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.18cpal.pdf'],
+  kspol: ['警視庁 警察官等をかたる詐欺', 'https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/police_officer.html'],
+  npaspoof: ['警察庁 偽装した電話番号', 'https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/250325/01.html'],
+};
+
+const accountItem = (id, dev) => ({
+  id, t: 'Apple Accountの中身を確かめる',
+  why: 'サインイン中の端末と連絡先が正しければ、乗っ取りに早く気づけて、取り戻しやすくなります。',
+  paths: [{ p: ['設定', '自分の名前', 'サインインとセキュリティ'] }],
+  steps: [
+    '信頼できる電話番号とメールアドレスが自分のものか確かめます。',
+    '「復旧用連絡先」を1人追加します。ファミリーのメンバーか、連絡先の人から選びます。',
+    '自分の名前の画面の下にあるデバイス一覧に、知らない端末があれば削除します。',
+  ],
+  src: [A.ps],
+});
+const profileItem = (id) => ({
+  id, t: '知らない構成プロファイルがないか見る',
+  why: '構成プロファイルは、VPNなどの設定をまとめて端末に入れる仕組みです。覚えのないものは外します。',
+  paths: [{ p: ['設定', '一般', 'VPNとデバイス管理'] }],
+  steps: [
+    '項目自体が無ければ、プロファイルは入っていません。',
+    '覚えのないものは選んで「プロファイルを削除」し、再起動します。',
+  ],
+  note: '会社や学校の端末は、消す前に管理者に確認します。',
+  src: [A.ps],
+});
+const wiredItem = (id) => ({
+  id, t: '有線アクセサリの許可を確かめる',
+  why: '知らない機器にケーブルでつないだときの扱いを決める設定です。',
+  paths: [{ p: ['設定', 'プライバシーとセキュリティ', '有線アクセサリ'] }],
+  steps: [
+    'USB-Cの機種は「新しいアクセサリの場合は確認」にすると、初めての機器で確認が出ます。',
+    '「常に許可」になっていたら変更します。既定は「ロックされていない場合は自動的に許可」です。',
+    'USB電源アダプタで充電するだけなら、ロック中でも通常どおり充電されます。',
+  ],
+  src: [A.wired],
+});
+const simItem = (id, t) => ({
+  id, t,
+  why: 'SIMやeSIMを他人に通話やデータ通信に使われるのを防ぎます。',
+  paths: [{ p: ['設定', 'モバイル通信', 'SIM PIN'] }],
+  steps: [
+    '初めてなら通信会社の初期PINを入れます。契約書類か通信会社のサイトで調べます。',
+    '以後は再起動やSIMを抜いたときに入力が必要になります。',
+  ],
+  note: '当て推量で入力しないでください。外し続けるとSIMが完全にロックされ、再発行が必要になります。',
+  src: [A.sim],
+});
+const adpItem = (id) => ({
+  id, t: '高度なデータ保護',
+  why: 'iCloudのバックアップ、写真、メモなどの暗号化キーをAppleが管理しなくなります。',
+  paths: [{ p: ['設定', '自分の名前', 'iCloud', '高度なデータ保護', '高度なデータ保護をオンにする'] }],
+  steps: [
+    '先に復旧用連絡先か復旧キーを用意します。',
+    'サインイン中の端末をすべて更新しておきます。',
+  ],
+  note: 'アカウントに入れなくなると、自分で設定した復旧方法でしかデータを戻せません。Webの iCloud.com からデータを見ることもできなくなります。',
+  src: [A.adp],
+});
+const lockItem = (id) => ({
+  id, t: 'ロックダウンモード',
+  why: 'Appleは「きわめて先鋭化されたデジタル脅威の標的になる可能性のあるごく一部の個人」向けと説明しており、ほとんどの人は使う必要がありません。',
+  paths: [{ p: ['設定', 'プライバシーとセキュリティ', 'ロックダウンモード', 'ロックダウンモードをオンにする'] }],
+  note: 'メッセージの添付やリンク、Webサイトの一部機能、30日以内に発信していない相手からのFaceTime着信などが制限されます。',
+  src: [A.ld],
+});
+/* 機種ごとの最新版。更新の項目と、更新が止まった機種の項目の両方で使う */
+const IPHONE_VERSIONS = { head: ['機種', '最新(2026年11月29日時点)'], rows: [
+  ['iPhone 11以降', 'iOS 27.2.1(iOS 26のままなら 26.7.3)'],
+  ['iPhone XS・XS Max・XR', 'iOS 18.7.12'],
+  ['iPhone 8・8 Plus・X', 'iOS 16.7.16(2026年5月)'],
+  ['iPhone 6s・7・SE(第1世代)', 'iOS 15.8.8(2026年5月)'],
+]};
+const IPAD_VERSIONS = { head: ['機種', '最新(2026年11月29日時点)'], rows: [
+  ['iPad 第9世代以降、Air 第4世代以降、mini 第6世代以降、Pro 11インチ 第2世代以降、Pro 12.9インチ 第4世代以降', 'iPadOS 27.2.1(26のままなら 26.7.3)'],
+  ['iPad 第8世代、Air 第3世代、mini 第5世代、Pro 11インチ 第1世代、Pro 12.9インチ 第3世代', 'iPadOS 26.7.3'],
+  ['iPad 第7世代', 'iPadOS 18.7.12'],
+  ['iPad 第6世代、10.5インチPro、Pro 12.9インチ 第2世代', 'iPadOS 17.7.11(2026年5月)'],
+  ['iPad 第5世代、9.7インチPro、Pro 12.9インチ 第1世代', 'iPadOS 16.7.16(2026年5月)'],
+  ['Air 2、mini 第4世代', 'iPadOS 15.8.8(2026年5月)'],
+]};
+/* 更新が止まった機種の使い方。一問一答で「もう更新が来ない」を選んだときもこれを出す */
+const eolApple = (id, os, dev, tip, table) => ({
+  id, t: '更新が止まった機種を使い続けるなら',
+  table,
+  why: `Appleは、ソフトウェアを最新にしておくことを最も重要な方策の1つとしています。更新が来なくなった機種では、その後に見つかった不具合が直りません。Safariも${os}の更新でしか新しくならないので、ネットを見る部分も古いままになります。`,
+  paths: [{ on: 'まず確かめる', p: ['設定', '一般', 'ソフトウェアアップデート'] }],
+  steps: [
+    `最新の${os}にならない機種にも、古い系統の修正版が届くことがあります。上の表の版になっていれば、その機種で入れられる最新です。表にない、もっと古い機種には、2026年の修正版が出ていません。`,
+    `LINEは2026年11月4日から、${os} 14.8.1以下では使えなくなりました。${os} 15〜17ではLINEが古い版のまま止まり、LINEが推奨するのは${os} 18以上です。長く更新しないと、トーク履歴などを戻せなくなる場合があります。<a href="./line-support/">LINEのサポート終了の詳しい説明</a>`,
+    '銀行、証券、カード、スマホ決済、ふだん使うメールは、更新が届く端末に移します。古い端末ではログアウトしてから、アプリを消します。',
+    'SMSやメールのリンクは開かず、ネットは決まったサイトを見るくらいにとどめます。',
+    'アプリは必要なものだけ残し、パスコードと「探す」はそのまま使います。',
+    `手放すときは、設定 › 自分の名前 から「サインアウト」し、設定 › 一般 › 転送または${dev}をリセット から「すべてのコンテンツと設定を消去」します。`,
+  ],
+  tip,
+  src: [A.sec, A.saf, A.sell, A.lineEnd, A.lineEnv],
+});
+
+const TABS = [
+  { key: 'common', label: '共通',
+    intro: 'どの端末でも同じ内容です。アカウント側の守りなので、端末の設定より先に済ませます。',
+    groups: [
+      { pri: 'a', items: [
+        { id: 'c-reuse', t: 'パスワードの使い回しをなくす',
+          why: '1社から漏れると、同じパスワードを使っている他のサービスにも入られます。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['パスワード アプリ', 'セキュリティ'] },
+            { on: 'Android', p: ['Chrome', '設定', '自動入力とパスワード', 'Google パスワード マネージャー', 'チェックアップ'] },
+          ],
+          steps: [
+            '指摘されたものから変えます。メール、Apple・Googleアカウント、銀行・証券・決済、SNSの順がおすすめです。',
+            'メールを先にするのは、他のサービスの再設定メールが届く先だからです。',
+          ],
+          src: [A.pw, A.gpm, A.gpw, A.ipa] },
+        { id: 'c-2fa', t: 'パスキーか2段階認証を入れる',
+          why: 'パスワードが漏れても、それだけでは入られにくくなります。IPAは、パスキーが使えるなら極力使うよう勧めています。',
+          paths: [
+            { on: 'Apple', p: ['設定', '自分の名前', 'サインインとセキュリティ', '2ファクタ認証'] },
+            { on: 'Google', p: ['myaccount.google.com/security', '2 段階認証プロセス'] },
+          ],
+          steps: [
+            '銀行、証券、決済、メールの各サービスでも、設定画面にあれば同じようにオンにします。',
+            '確認コードは、電話やSNSで聞かれても教えません。',
+          ],
+          src: [A.ipa, A.gsec] },
+        { id: 'c-acct', t: 'パスキーを預けるApple・Googleアカウントを固める',
+          why: 'パスキーやパスワードは、Apple AccountやGoogleアカウントに保存されて端末の間で同期されます。2026年10月、証券会社が、このアカウントを乗っ取られると証券口座にも入られるおそれがあると注意を出しました。パスキー自体が破られたわけではありません。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', '自分の名前', '画面の下のデバイス一覧'] },
+            { on: 'Google', p: ['google.com/devices'] },
+          ],
+          steps: [
+            'Apple AccountとGoogleアカウントの2段階認証をオンにします(上の項目)。',
+            '自分で操作していないときに出たログイン通知や認証の要求は、承認しません。',
+            'パスワードをメモアプリなどに書いているなら、「パスワード」アプリやGoogle パスワード マネージャーに移して、メモは消します。証券会社は、クラウドに保存されたメモも悪用されうるものに挙げています。',
+            '登録されている端末を定期的に見て、使っていない端末や覚えのない端末は削除します。',
+            '何が起きたかと、ほかの対策は<a href="./passkey-shoken/">パスキーと証券口座の乗っ取りの記事</a>にまとめました。',
+          ],
+          src: [A.smbc, A.atit, A.adev2, A.gdev2] },
+        { id: 'c-link', t: '届いたリンクからログインしない',
+          why: '警察庁は、多要素認証などの技術的な対策だけでは十分でなく、リンクを安易に開かず公式サイトや公式アプリから入ることが重要だとしています。',
+          steps: [
+            '銀行、カード、通販、携帯会社は、公式アプリかブックマークから開きます。',
+            '「至急」「停止」「未払い」と書かれていても、一度閉じて公式アプリで確かめます。',
+            '流出のお詫びメールも同じです。メールのリンクを使わず、公式サイトを自分で開きます。',
+          ],
+          src: [A.npa, A.ipa] },
+        { id: 'c-notify', t: '決済とログインの通知をオンにする',
+          why: 'IPAは、被害の早期発見のためにログイン通知、利用通知、明細の定期確認を挙げています。',
+          steps: [
+            'カード、銀行、スマホ決済の各アプリで、利用通知とログイン通知をオンにします。',
+            '月に1回は明細を見ます。携帯料金と合算の支払いも確かめます。',
+          ],
+          src: [A.ipa] },
+      ]},
+      { pri: 'b', items: [
+        { id: 'c-quit', t: '使っていないサービスを退会する',
+          why: '登録先が減るほど、流出の影響を受ける先も減ります。',
+          steps: [
+            '使っていない通販や会員サイトは退会します。',
+            'カード情報は、よく使う先以外には登録しません。',
+          ],
+          src: [A.ipa] },
+        { id: 'c-backup', t: 'バックアップを取る',
+          why: 'バックアップがあれば、なくした端末を遠隔で消去するときにためらわずに済みます。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', '自分の名前', 'iCloud', 'iCloudバックアップ'] },
+            { on: 'Android', p: ['設定', 'Google', 'すべてのサービス', 'バックアップ', '今すぐバックアップ'] },
+          ],
+          src: [A.bk, A.gbk] },
+        { id: 'c-line', t: 'LINEのログイン許可を見直す',
+          why: 'パソコンやタブレットでLINEを使わないなら、他の端末からの入口を閉じられます。',
+          paths: [{ p: ['LINE', 'ホーム', '設定', 'アカウント', 'ログイン許可'] }],
+          steps: [
+            '使わないならオフにします。',
+            '「ログイン中の端末」に知らない端末があればログアウトします。',
+          ],
+          src: [A.line, A.lineh] },
+        { id: 'c-secapp', t: 'セキュリティアプリは公式ストアから選ぶ',
+          why: 'IPAは基本対策の一つにセキュリティソフトを挙げ、危険なサイトを止めるアクセスブロックの活用を勧めています。',
+          steps: [
+            '入れるなら公式ストアから入れます。契約中の携帯会社に同じ機能がないか先に確かめます。',
+            '突然の警告画面から案内されるアプリは入れません。ドコモは、偽の「あんしんセキュリティ」が入っている場合があると案内しています。',
+          ],
+          src: [A.ipa, A.dcmd] },
+        { id: 'c-app', t: 'アプリは提供元を確かめてから入れる',
+          why: '警察庁によると、有名なSNSやアプリを装った不正アプリを入れたことで、スマホ決済を遠隔操作されて送金される被害が出ています。',
+          steps: [
+            '公式ストアでも、提供元と内容をよく確かめてから入れます。',
+            'SNSの広告、メールやSMSのリンク、SNSで知り合った相手から勧められたアプリは、安易に入れません。',
+            '入れてしまったら、すぐに削除します。身に覚えのない送金があれば、決済サービスの窓口と警察に相談します。',
+          ],
+          src: [A.npa18] },
+      ]},
+    ]},
+  { key: 'iphone', label: 'iPhone',
+    intro: '画面の表記はiOS 26以降のAppleの公式ページをもとにしています。iPhoneの実機では確かめていません。古いiOSでは場所が違うことがあります。',
+    groups: [
+      { pri: 'a', items: [
+        { id: 'i-update', t: 'iOSを最新にして、自動インストールをオンにする',
+          why: 'Appleは、更新を最も重要な方策の1つとしています。悪用された不具合もこれで塞がります。',
+          paths: [{ p: ['設定', '一般', 'ソフトウェアアップデート', '自動アップデート', '自動インストール'] }],
+          table: IPHONE_VERSIONS,
+          tip: '下の2行の機種は修正の間隔が空いています。表にない、もっと古い機種も含めて、更新が止まった機種の使い方はこのタブの「必要な人だけ」にあります。',
+          steps: [
+            'ソフトウェアアップデートの画面に新しい版が出ていなければ、その機種で入れられる最新です。表は日付の時点のものです。',
+            '「プライバシーとセキュリティ」の「バックグラウンドセキュリティ改善」も、自動インストールのままにします。',
+          ],
+          src: [A.sec, A.upd, A.abss] },
+        { id: 'i-sdp', t: '盗難デバイスの保護をオンにする',
+          why: 'パスコードを盗み見られたうえで盗まれても、Apple Accountのパスワード変更などに生体認証と1時間の待機が必要になります。',
+          paths: [{ p: ['設定', 'Face IDとパスコード', '盗難デバイスの保護'] }],
+          steps: [
+            '2ファクタ認証、パスコード、Face IDかTouch ID、「探す」、位置情報サービスの「利用頻度の高い場所」が先に必要です。',
+            'Appleは既定でオンの場合があるとしています。iOS 26.4から既定になったと報じられているので、自分の端末がどちらか見ておきます。',
+          ],
+          tip: '「1時間待つ」表示は故障ではありません。自宅や職場などよく知っている場所から離れているときの動きで、この機能をオフにする操作も待機の対象です。急ぐ変更は自宅で行うと待たずに済みます。<a href="./tonan-hogo/">盗難デバイスの保護の詳しい説明</a>',
+          src: [A.sdp, A.gori] },
+        { id: 'i-pass', t: 'パスコードを長くする',
+          why: '端末を開けられると、保存済みのパスワードや決済まで届きます。',
+          paths: [{ p: ['設定', 'Face IDとパスコード', 'パスコードを変更', 'パスコードオプション'] }],
+          steps: [
+            'Appleが最もセキュリティが高いとするのは「カスタムの英数字コード」と「カスタムの数字コード」です。',
+            '人前ではFace IDかTouch IDで開け、パスコードを見られないようにします。',
+          ],
+          src: [A.pass] },
+        { id: 'i-find', t: '「探す」を全部オンにする',
+          why: 'オフラインのときや電池が切れそうなときの位置も追えるようになります。',
+          paths: [{ p: ['設定', '自分の名前', '探す', 'iPhoneを探す'] }],
+          steps: [
+            '「iPhoneを探す」「“探す”ネットワーク」「最後の位置情報を送信」をオンにします。',
+            'なくしたら、別の端末か icloud.com/find で探して「紛失としてマーク」します。',
+          ],
+          src: [A.find, A.lost] },
+        profileItem('i-profile'),
+      ]},
+      { pri: 'b', items: [
+        accountItem('i-account'),
+        { id: 'i-safety', t: '個人情報安全性チェックで共有を見直す',
+          why: '誰に位置情報や写真を共有しているか、どのアプリに権限を渡しているかを順番に確認できます。',
+          paths: [{ p: ['設定', 'プライバシーとセキュリティ', '個人情報安全性チェック', '共有とアクセスの管理'] }],
+          note: '共有を止めると相手に気づかれることがあります。「緊急リセット」はすべての共有を一度に止める機能なので、普段の見直しでは使いません。',
+          src: [A.ps] },
+        { id: 'i-sms', t: '不明な差出人のSMSを分ける',
+          why: '知らない相手からのSMSが通知に出にくくなります。',
+          paths: [{ p: ['メッセージ', 'チャットリストのボタン', 'フィルタリングを管理', '不明な差出人をスクリーニング'] }],
+          steps: ['確認コードなどの通知は「通知を許可」で残せます。'],
+          src: [A.msg] },
+        wiredItem('i-wired'),
+        { id: 'i-alt', t: 'App Store以外からのインストールに気をつける',
+          why: 'Appleは、代替配信のアプリにApp Storeの基準は課されないと説明しています。',
+          steps: [
+            'Webサイトからマーケットプレイスを入れるときは、設定アプリで「許可」を押す手順があります。自分で決めたとき以外は押しません。',
+            '人に勧められて入れるアプリは、公式サイトを自分で開いて確かめます。',
+          ],
+          src: [A.alt, A.ipa] },
+        simItem('i-sim', 'SIM PINをかける'),
+      ]},
+      { pri: 'c', items: [
+        eolApple('i-eol', 'iOS', 'iPhone', 'たとえば家のWi-Fiだけで使う音楽や写真用に回せます。電話番号のSIMを新しい端末に移せば、SMSのリンクを古い端末で開くこともなくなります。', IPHONE_VERSIONS),
+        adpItem('i-adp'), lockItem('i-lock'),
+      ]},
+    ]},
+  { key: 'ipad', label: 'iPad',
+    intro: 'iPhoneとの違いは2つです。Appleの案内では「盗難デバイスの保護」と「個人情報安全性チェック」はiPhoneが対象なので、iPadではパスコードと「探す」が頼りになります。',
+    groups: [
+      { pri: 'a', items: [
+        { id: 'p-update', t: 'iPadOSを最新にして、自動インストールをオンにする',
+          why: 'iPadは長く使われやすいので、機種ごとの最新版を確かめます。',
+          paths: [{ p: ['設定', '一般', 'ソフトウェアアップデート', '自動アップデート', '自動インストール'] }],
+          table: IPAD_VERSIONS,
+          steps: ['ソフトウェアアップデートの画面に新しい版が出ていなければ、その機種で入れられる最新です。表は日付の時点のものです。'],
+          tip: '下の3行の機種は、修正版が半年ほど出ていません。表にない、もっと古い機種も含めて、更新が止まった機種の使い方はこのタブの「必要な人だけ」にあります。',
+          src: [A.sec, A.upd] },
+        { id: 'p-pass', t: 'パスコードを長くする',
+          why: '盗難デバイスの保護が案内されていないぶん、パスコードの強さが頼りです。',
+          paths: [{ p: ['設定', 'Face IDとパスコード', 'パスコードを変更', 'パスコードオプション'] }],
+          steps: [
+            'Touch IDの機種は「Touch IDとパスコード」を開きます。',
+            '家族に教えている短いコードなら、この機会に変えます。',
+          ],
+          src: [A.pass] },
+        { id: 'p-find', t: '「探す」を全部オンにする',
+          why: 'Wi-Fiモデルは通信が切れていることが多いので、オフライン中も探せるようにします。',
+          paths: [{ p: ['設定', '自分の名前', '探す', 'iPadを探す'] }],
+          steps: [
+            '「iPadを探す」「“探す”ネットワーク」「最後の位置情報を送信」をオンにします。',
+            'なくしたら、別の端末か icloud.com/find で探して「紛失としてマーク」します。',
+          ],
+          src: [A.find, A.lost] },
+        profileItem('p-profile'),
+      ]},
+      { pri: 'b', items: [
+        { id: 'p-kids', t: '子どもが使うなら承認制にする',
+          why: 'アプリのダウンロードや購入を、保護者の承認制にできます。13歳未満は既定で有効です。',
+          paths: [{ p: ['設定', 'ファミリー', '子どもの名前', 'アプリとウェブサイト', '機能制限', '承認と購入のリクエスト', '購入の承認を必要にする'] }],
+          steps: [
+            '保護者の端末から設定します。子ども用のアカウントがファミリーに入っていることが前提です。',
+            '子どもの名前の画面にある「コンテンツとプライバシーの制限」で、年齢に合わせた制限もかけられます。',
+          ],
+          src: [A.kids] },
+        accountItem('p-account'),
+        { id: 'p-share', t: '共有と権限を手で見直す',
+          why: 'Appleは、iPhone以外の端末ではチェックリストで確認するよう案内しています。',
+          paths: [{ p: ['設定', 'プライバシーとセキュリティ', '位置情報サービス'] }],
+          steps: [
+            '位置情報、写真、連絡先などを順に開き、覚えのないアプリの権限を外します。',
+            '「探す」とファミリー共有で、誰と共有しているかも確かめます。',
+          ],
+          src: [A.ps] },
+        wiredItem('p-wired'),
+        simItem('p-sim', 'SIM PINをかける(セルラーモデル)'),
+      ]},
+      { pri: 'c', items: [
+        eolApple('p-eol', 'iPadOS', 'iPad', 'たとえば動画や電子書籍を見る用に回せます。買い物やネットバンキングには使わないようにします。', IPAD_VERSIONS),
+        adpItem('p-adp'), lockItem('p-lock'),
+      ]},
+    ]},
+  { key: 'android', label: 'Android',
+    intro: 'Pixelの画面表記が基準です。Galaxy、AQUOS、Xperiaなどでは言葉や場所が違うことがあります。見つからないときは、設定アプリの上の検索に項目名を入れてください。',
+    groups: [
+      { pri: 'a', items: [
+        { id: 'a-update', t: 'セキュリティアップデートの日付を見る',
+          why: 'Androidは機種によって更新の届く時期が違うので、日付を自分の目で確かめます。',
+          paths: [
+            { on: '日付を見る', p: ['設定', 'デバイス情報', 'Android バージョン', 'Android セキュリティ アップデート'] },
+            { on: '更新する', p: ['設定', 'システム', 'ソフトウェア アップデート'] },
+          ],
+          table: { head: ['表示された日付', '意味'], rows: [
+            ['2026-11-05', 'Googleが公開した11月の最新です。機種に届く時期はメーカーによって違います。'],
+            ['2026-06-01より前', '6月に修正された悪用済みの不具合(CVE-2025-48595)が残っています。更新を確かめます。'],
+            ['何か月も変わらない', 'メーカーのサポート期間を確かめます。終わっていたら、このタブの「必要な人だけ」にある、更新が止まった機種の使い方に切り替えます。'],
+          ]},
+          steps: ['同じ画面の「Google Play システム アップデート」も確かめます。'],
+          src: [A.gver, A.gbul, A.gbul6] },
+        { id: 'a-lock', t: '画面ロックを推測されにくいものにする',
+          why: '盗難保護もFind Hubも、画面ロックが設定されていることが前提です。',
+          steps: ['設定の検索に「画面ロック」と入れて開き、推測されにくいPINかパスワードにします。'],
+          src: [A.gthe, A.gfind] },
+        { id: 'a-play', t: 'Play プロテクトを確かめる',
+          why: 'Playストア以外から入れたアプリも含めて、有害なものを調べて警告します。既定でオンです。',
+          paths: [{ p: ['Play ストア', 'プロフィールアイコン', 'Play プロテクト', '設定アイコン', 'Play プロテクトによるアプリのスキャン'] }],
+          src: [A.gplay] },
+        { id: 'a-unknown', t: '不明なアプリのインストールを止める',
+          why: 'メールやSMSのリンクから不正アプリを入れさせる手口が確認されています。ドコモを装った例も注意喚起されています。',
+          paths: [{ p: ['設定', 'アプリ', '特別なアプリアクセス', '不明なアプリのインストール'] }],
+          steps: [
+            '許可になっているアプリを選び、「この提供元のアプリを許可」をオフにします。Chromeなど、ふだん使うアプリが許可になっていないか見ます。',
+          ],
+          note: '電話やSNSで「開発者向けオプションをオンにして」「このアプリを入れて」と言われたら詐欺を疑います。Googleも、銀行や配送業者を装う例を挙げています。',
+          src: [A.gpix, A.gdev, A.dcmn, A.ipa] },
+        { id: 'a-theft', t: '盗難保護をオンにする',
+          why: '持ち去られたときに自動で画面をロックしたり、なくしたときに電話番号だけでロックしたりできます。',
+          paths: [
+            { p: ['設定', 'Google', 'すべてのサービス', '盗難保護'] },
+            { on: 'または', p: ['設定', 'セキュリティとプライバシー', '紛失したデバイスの保護', '盗難保護'] },
+          ],
+          steps: [
+            '「盗難検出ロック」「オフライン デバイスロック」「認証失敗時のロック」をオンにします。グレーで押せないときは非対応の機種です。',
+            '「リモートロック」をオンにすると、なくしたときに android.com/lock からロックできます。',
+            '「ID チェック」をオンにすると、機密性の高い操作に生体認証が必要になります。',
+          ],
+          tip: 'Android Goの機種、タブレット、ウェアラブルは対象外です。一部の機能はAndroid 15以上で動きます。',
+          src: [A.gthe] },
+        { id: 'a-find', t: 'Find Hubに端末が出るか確かめる',
+          why: 'Googleアカウントを入れると自動でオンになりますが、実際に表示されるか一度見ておきます。IPAの資料にある「デバイスを探す」と同じ機能です。',
+          paths: [{ p: ['google.com/android/find'] }],
+          steps: [
+            '自分の端末が表示されるか確かめます。',
+            'なくしたら「音を鳴らす」か「紛失としてマーク」を使います。消去すると以後は探せなくなるので、最後に回します。',
+          ],
+          src: [A.gfind] },
+      ]},
+      { pri: 'b', items: [
+        { id: 'a-perm', t: '「ユーザー補助」と「デバイス管理アプリ」を見る',
+          why: 'Googleは、有害なアプリがこうした設定の変更を求めてくることがあるとして、制限付き設定を設けています。',
+          steps: [
+            '設定の検索に「ユーザー補助」「デバイス管理アプリ」と順に入れて開きます。',
+            '覚えのないアプリがあれば権限を外し、アプリを削除します。',
+          ],
+          src: [A.gres] },
+        { id: 'a-2g', t: '2G接続をオフにする(項目がある機種)',
+          why: '報道によると、偽基地局では日本で提供されていない2G(GSM)の電波が確認されています。',
+          steps: [
+            '設定の検索に「2G」と入れ、「2G を許可」のような項目をオフにします。項目がない機種もあります。',
+          ],
+          tip: 'Googleは、2Gしか使えない地域ではモバイル通信に接続できなくなることがあると案内しています。海外に行くときは思い出してください。',
+          src: [A.g2g, A.gadv, A.itm] },
+        { id: 'a-checkup', t: 'Googleアカウントのセキュリティ診断をする',
+          why: '知らない端末のログインや、古い再設定用の連絡先を見つけられます。',
+          paths: [{ p: ['myaccount.google.com/security-checkup'] }],
+          steps: ['知らない端末はログアウトします。再設定用の電話番号とメールが今も自分のものか確かめます。'],
+          src: [A.gsec] },
+        { id: 'a-galaxy', t: 'Galaxyならオートブロッカーを見る',
+          why: 'USBケーブル経由の不正な操作や、有害なアプリのインストールを防ぐSamsungの機能です。',
+          paths: [{ p: ['設定', 'セキュリティとプライバシー', 'Auto Blocker'] }],
+          tip: '画面の名前はSamsungの海外向け案内によるものです。日本の機種で見つからないときは、検索に「オートブロッカー」と入れてください。最大の制限にすると、一部のアプリや機器に影響します。',
+          src: [A.sam] },
+      ]},
+      { pri: 'c', items: [
+        { id: 'a-eol', t: '更新が止まった機種を使い続けるなら',
+          why: 'Androidのアップデートが届く期間は、機種とメーカーによって決まっています。止まった後に見つかった不具合は直らず、6月に修正された悪用済みの不具合のように、狙われ続けるものもあります。',
+          paths: [{ on: 'まず確かめる', p: ['設定', 'システム', 'ソフトウェア アップデート'] }],
+          steps: [
+            'Googleは、その機種で使える最新のAndroidを入れておくよう案内しています。更新が残っていないか確かめ、機種の提供期間はメーカーか携帯会社のサイトで見ます。Pixelは5a以前の機種の提供が終わっています。',
+            '「Google Play システム アップデート」と、Play ストアのアプリの更新は、届くかぎり続けます。',
+            'LINEは2026年11月4日から、Android 7.1.2以下では使えなくなりました。Android 8〜10ではLINEが古い版のまま止まり、LINEが推奨するのはAndroid 11以上です。長く更新しないと、トーク履歴などを戻せなくなる場合があります。<a href="./line-support/">LINEのサポート終了の詳しい説明</a>',
+            '銀行、証券、カード、スマホ決済、ふだん使うメールは、更新が届く端末に移します。古い端末ではログアウトしてから、アプリを消します。',
+            'ChromeはAndroid 10以降が対象です。それより古い機種ではChromeが新しくならないので、ネットを見る用途に使いません。',
+            'Play プロテクトはオンのまま、「不明なアプリのインストール」は許可しません。',
+            '手放すときは、出荷時の設定にリセットします。',
+          ],
+          tip: 'たとえば家のWi-Fiだけで使う音楽や写真用に回せます。電話番号のSIMを新しい端末に移せば、SMSのリンクを古い端末で開くこともなくなります。',
+          src: [A.gver, A.gpixupd, A.gchr, A.greset, A.lineEnd, A.lineEnv] },
+        { id: 'a-adv', t: '高度な保護機能',
+          why: 'スイッチ一つで、提供元不明のアプリのブロックや2G接続の遮断などをまとめてオンにします。',
+          paths: [{ p: ['設定', 'セキュリティとプライバシー', 'その他の設定', '高度な保護機能', 'デバイス保護'] }],
+          steps: [
+            '項目が出ない機種もあります(Android 16以降が目安)。オンにする前に画面ロックが必要です。',
+            '提供元不明のアプリは入れられず、更新もできなくなります。Play プロテクトも切れなくなります。',
+            'ユーザー補助は検証済みのものだけになり、Chromeの一部の機能が無効になります。',
+          ],
+          tip: 'スマホが苦手な家族の端末で、アプリを勝手に入れられないようにしたいときにも向いています。ユーザー補助のアプリを使っている人は先に確かめてください。',
+          src: [A.gadv] },
+      ]},
+    ]},
+  { key: 'videos', label: 'よく聞く',
+    intro: 'YouTubeで「スマホの設定を変えよう」と勧める動画を、2025年5月以降の再生数上位から約60本集めました。数えたのは題名と章名だけで、動画本体は見ていません。勧められている設定を公式の案内と照らし、3つに分けました。',
+    pre: `<div class="group"><h2>よく出る設定<span>キーワードで数えた本数の目安</span></h2><div class="case"><ul class="counts"><li>アプリの位置情報 14本</li><li>LINE 13本</li><li>電池 13本</li><li>バックグラウンド更新 12本</li><li>端末の名前 10本</li><li>解析・診断データ 10本</li><li>自動更新 8本</li><li>アプリの権限 8本</li><li>広告の個人化 7本</li><li>トラッキング 7本</li></ul></div></div>`,
+    groups: [
+      { pri: 'd', items: [
+        { id: 'v-loc', t: 'アプリの位置情報を「使用中だけ」にする',
+          why: '動画で最も多く挙がる設定です。全体は切らず、アプリごとに絞ります。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', '位置情報サービス', 'アプリ名'] },
+            { on: 'Android', p: ['アプリ情報', '権限', '位置情報', 'アプリの使用中のみ許可'] },
+          ],
+          steps: ['iPhoneは「常に」になっているアプリを、使用中だけの選択肢に変えます。細かい場所が要らないアプリは「正確な位置情報」もオフにします。'],
+          src: [A.aloc, A.gloc] },
+        { id: 'v-perm', t: 'カメラ、マイク、写真、連絡先の権限を見直す',
+          why: '使っていないアプリに渡したままの権限を外します。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', 'カメラ などの項目'] },
+            { on: 'Android', p: ['アプリ情報', '権限'] },
+          ],
+          src: [A.ps, A.gperm] },
+        { id: 'v-track', t: 'アプリをまたいだ追跡を止める',
+          why: 'アプリの外での行動を広告に使われにくくします。広告の数が減る設定ではありません。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', 'トラッキング', 'アプリからのトラッキング要求を許可'] },
+            { on: 'Android', p: ['設定', 'プライバシー', '広告', '広告 ID を削除する'] },
+          ],
+          steps: ['iPhoneはスイッチをオフにします。すでに許可したアプリも同じ画面で確かめます。'],
+          src: [A.atrk, A.gid] },
+        { id: 'v-lock', t: 'ロック画面から見えるものを減らす',
+          why: '拾った人や隣の人に、確認コードやメッセージを読まれにくくなります。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'Face IDとパスコード', 'ロック中にアクセスを許可'] },
+            { on: 'iPhone・iPad', p: ['設定', '通知', 'プレビューを表示', 'ロックされていない時'] },
+          ],
+          steps: [
+            'iPhoneは、使わない項目をオフにします。メディカルIDは緊急時のために入力しておきます。',
+            'Androidは、設定の検索に「ロック画面」と入れ、通知の内容を隠す項目を選びます。',
+          ],
+          src: [A.alock, A.anotif] },
+        { id: 'v-name', t: '端末の名前から本名を外す',
+          why: 'インターネット共有などで、端末の名前が周りの機器に表示されることがあります。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', '一般', '情報', '名前'] },
+            { on: 'Android', p: ['設定', 'デバイス情報', 'デバイス名'] },
+          ],
+          src: [A.ahot] },
+        { id: 'v-air', t: 'AirDropを「連絡先のみ」にする',
+          why: '知らない人から写真などが届くのを防ぎます。「すべての人」は10分で自動的に戻ります。',
+          paths: [{ on: 'iPhone・iPad', p: ['設定', '一般', 'AirDrop', '連絡先のみ'] }],
+          src: [A.aair] },
+        { id: 'v-wifi', t: '公共のWi-Fiの自動接続を切る',
+          why: '総務省は、偽のWi-Fiに備えて自動接続をオフにし、接続先を確かめるよう案内しています。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'Wi-Fi', 'ネットワーク名の横の詳細情報ボタン', '自動接続'] },
+            { on: 'Android', p: ['設定', 'Wi-Fi', 'ネットワーク名', '自動接続'] },
+          ],
+          steps: ['自宅や職場のWi-Fiはそのままで構いません。'],
+          tip: 'iPhoneのコントロールセンターでWi-Fiを切っても、完全なオフにはなりません。完全に切るなら設定アプリから操作します。',
+          src: [A.swifi, A.acc] },
+        { id: 'v-hot', t: 'インターネット共有は使うときだけ開ける',
+          why: 'パスワードを知っている人がつなげる状態を減らします。',
+          paths: [{ on: 'iPhone・iPad', p: ['設定', 'インターネット共有', 'ほかの人の接続を許可'] }],
+          src: [A.ahot] },
+        { id: 'v-bss', t: 'バックグラウンドセキュリティ改善をオンのままにする',
+          why: 'OSの更新の合間に届く小さな修正です。オフにすると、次のアップデートまで届きません。',
+          paths: [{ on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', 'バックグラウンドセキュリティ改善', '自動インストール'] }],
+          src: [A.abss] },
+        { id: 'v-line', t: 'LINEの友だち追加の入口を絞る',
+          why: '動画でも再生数の多い話題です。知らない人から追加されにくくなります。',
+          paths: [
+            { p: ['LINE', 'ホーム', '設定', '友だち'] },
+            { p: ['LINE', 'ホーム', '設定', 'プロフィール', 'IDによる友だち追加を許可'] },
+          ],
+          steps: [
+            '「友だち自動追加」と「友だちへの追加を許可」は、使わないならオフにします。',
+            'ログイン許可は「共通」タブにあります。',
+          ],
+          src: [A.lfr, A.lau, A.line] },
+      ]},
+      { pri: 'e', items: [
+        { id: 'v-data', t: '通信量を減らしたいとき',
+          why: '使い放題のプランなら要りません。Appleも、データ量が制限されている場合などに省データモードを勧めています。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'モバイル通信', '通信のオプション', 'データモード', '省データモード'] },
+            { on: 'iPhone・iPad', p: ['設定', '自分の名前', 'iCloud', 'iCloudバックアップ', 'モバイル通信経由でバックアップ'] },
+            { on: 'Android', p: ['Play ストア', 'プロフィール写真', '設定', 'ネットワーク設定', 'アプリの自動更新', 'Wi-Fi 接続時にのみ更新'] },
+          ],
+          steps: ['Androidは、設定の検索に「データセーバー」と入れると通信を絞れます。'],
+          src: [A.adata, A.gupd] },
+        { id: 'v-bat', t: '電池を長持ちさせたいとき',
+          why: '使い方によって効き方が変わるので、気になる項目だけ試します。セキュリティとは別の話です。',
+          paths: [
+            { on: 'iPhone 15以降', p: ['設定', 'バッテリー', '充電', '充電上限'] },
+            { on: 'iPhone・iPad', p: ['設定', '一般', 'アプリのバックグラウンド更新'] },
+          ],
+          steps: [
+            'バックグラウンド更新は全部切らず、ふだん使わないアプリから切ります。',
+            'Androidは、設定の検索に「バッテリー セーバー」と入れます。',
+          ],
+          src: [A.abat, A.gbat] },
+        { id: 'v-ads', t: '広告の個人化を減らしたいとき',
+          why: 'Appleは、オフにしても広告の数が減るとは限らないと説明しています。',
+          paths: [
+            { on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', 'Appleの広告', 'パーソナライズされた広告'] },
+            { on: 'Android', p: ['設定', 'Google', 'すべてのサービス', '広告', '広告のプライバシー'] },
+          ],
+          src: [A.aads, A.gads] },
+        { id: 'v-diag', t: '解析データを送りたくないとき',
+          why: 'セキュリティ対策というより好みの設定です。Appleは個人を特定しない形で扱うと説明しています。',
+          paths: [{ on: 'iPhone', p: ['設定', 'プライバシーとセキュリティ', '解析と改善', 'iPhone解析を共有'] }],
+          steps: ['Androidは、設定の検索に「使用状況と診断情報」と入れます。'],
+          src: [A.aana, A.gdiag] },
+        { id: 'v-rcs', t: 'RCSを使いたくないとき',
+          why: 'ドコモは月額無料と案内しています。送受信にデータ通信量を使い、相手がRCSでないときはSMSの送信料がかかります。',
+          paths: [
+            { on: 'iPhone', p: ['設定', 'アプリ', 'メッセージ', 'RCSメッセージ'] },
+            { on: 'Android', p: ['Google メッセージ', 'メッセージの設定', 'RCS チャット'] },
+          ],
+          src: [A.drcs, A.arcs, A.grcs] },
+        { id: 'v-geo', t: '写真に撮影場所を残したくないとき',
+          why: 'SNSによく写真を載せる人向けです。写真アプリの地図で探せなくなります。',
+          paths: [{ on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', '位置情報サービス', 'カメラ'] }],
+          steps: ['Androidは、カメラアプリの設定で位置情報の項目を探します。機種によって場所が違います。'],
+          src: [A.aloc] },
+        { id: 'v-card', t: 'カードの自動入力をやめたいとき',
+          why: '端末を人に貸すことがある人向けです。偽サイトに入力しないことの方が先です。',
+          paths: [
+            { on: 'iPhone', p: ['ウォレット', 'メニューのボタン', '自動入力', 'カード', '自動入力から削除'] },
+            { on: 'Android', p: ['Chrome', '設定', '自動入力とパスワード', 'お支払い方法'] },
+          ],
+          steps: ['iPhoneでカードを自動入力から消しても、Apple Payのカードは消えません。'],
+          src: [A.aform, A.gaf] },
+        { id: 'v-only', t: '家族のスマホをApp Storeだけにしたいとき',
+          why: 'Appleが案内している方法です。自分で判断できる大人には必須ではありません。',
+          paths: [{ on: 'iPhone', p: ['設定', 'スクリーンタイム', 'コンテンツとプライバシーの制限', 'アプリのインストールと購入', 'アプリマーケットプレイス'] }],
+          steps: [
+            '「許可しない」を選びます。同じ画面の「Web」も同じようにします。',
+            '入れてしまったものは、設定 › アプリ › アプリのインストール から「デベロッパを削除」で外せます。',
+          ],
+          src: [A.aonly] },
+      ]},
+      { pri: 'f', items: [
+        { id: 'x-sig', nocheck: 1, t: '「利用頻度の高い場所」をオフにする',
+          why: 'Appleは、盗難デバイスの保護を使う条件にこの設定を挙げています。盗難への備えを優先して、残すことをおすすめします。',
+          src: [A.sdp] },
+        { id: 'x-all', nocheck: 1, t: '位置情報サービスを丸ごとオフにする',
+          why: 'すべてのアプリで位置情報が使えなくなります。盗難デバイスの保護にも関わるので、アプリごとに絞ります。',
+          src: [A.aloc2, A.sdp] },
+        { id: 'x-pw', nocheck: 1, t: 'パスワードの保存や同期を全部やめる',
+          why: 'IPAはパスワードマネージャーの利用の検討を勧めています。AppleのパスキーもiCloudキーチェーンが前提です。保存をやめると、短いパスワードや使い回しに戻りやすくなります。',
+          src: [A.ipa, A.apk] },
+        { id: 'x-upd', nocheck: 1, t: 'アプリの自動更新を止める',
+          why: 'IPAは更新を基本対策に挙げています。通信量が気になるなら、止めずに「Wi-Fi 接続時にのみ更新」にします。',
+          src: [A.ipa, A.gupd] },
+        { id: 'x-bk', nocheck: 1, t: 'iCloudバックアップを止める',
+          why: '通信量の節約なら「モバイル通信経由でバックアップ」だけ切ります。なくしたときのために、バックアップ自体は残します。',
+          src: [A.ipa] },
+        { id: 'x-play', nocheck: 1, t: 'Play プロテクトを止める',
+          why: '有害なアプリを調べる機能で、Googleは常に有効にしておくよう勧めています。Googleにアプリを送るのが気になるなら、「有害なアプリの検出精度を改善」だけをオフにできます。',
+          src: [A.gplay] },
+        { id: 'x-clean', nocheck: 1, t: 'クリーナーアプリを入れる',
+          why: 'IPAは不要なアプリを入れないよう勧めています。動画の中にも不要と説明するものがあります。',
+          src: [A.ipa] },
+      ]},
+    ],
+    post: `<div class="group"><h2>よく聞く強い言い回しを、公式と照らしました<span>2026年11月5日時点</span></h2>
+      <article class="case"><h3>「Googleの規約変更で全員から徴収」</h3><p class="claim" style="margin:0">2026年7月30日発効の利用規約に、操作していない間のネット利用と、その通信費は利用者の負担だと書かれているのは事実です。ただ、これは契約中の携帯プランの通信量を使うという話で、Googleが新しく料金を請求するとは読み取れません。気になるなら上の「通信量を減らしたいとき」で足ります。</p>${srcHtml([A.gterm])}</article>
+      <article class="case"><h3>「消費者庁が緊急警告、今すぐオフ」</h3><p class="claim" style="margin:0">消費者庁の注意喚起は実在します。書かれているのは、パスワードの変更と使い回しの回避、多要素認証、パスキー、明細の確認、リンクを開かないことなどです。確認したページには「緊急」や「自動入力をオフ」という言葉はありませんでした。</p>${srcHtml([A.caa, A.caa2])}</article>
+      <article class="case"><h3>「iOS 27で審査なしのアプリが解禁」</h3><p class="claim" style="margin:0">代替アプリマーケットプレイスは、日本ではiOS 26.2以降の仕組みです。Appleは配信経路に関係なく公証という基本審査をすると説明しています。App Storeの基準がかからないのは事実なので注意は要りますが、入れるには設定アプリで自分で「許可」を押す手順があります。</p>${srcHtml([A.alt, A.adev])}</article>
+      <article class="case"><h3>「RCSで月5000円増」</h3><p class="claim" style="margin:0">ドコモの案内では月額無料で、手続きなしで使えるようになります。相手がRCSでないときにSMSの送信料がかかるのは事実ですが、5000円という金額の根拠は確認できませんでした。</p>${srcHtml([A.drcs])}</article>
+      <article class="case"><h3>「10月から勝手にオン」</h3><p class="claim" style="margin:0">公式の案内では確認できませんでした。無かったと言い切ることもできません。設定を自分で確かめて、必要なら変えれば済みます。</p></article>
+    </div>`,
+  },
+];
+
+const CASES = [
+  { h: 'リンク先でIDやパスワードを入れてしまった', ol: [
+      'そのサービスを公式アプリか公式サイトから開き、パスワードを変えます。',
+      '同じパスワードを使っている他のサービスも変えます。',
+      'カード番号を入れたならカード会社へ、銀行の情報なら銀行の窓口へ連絡します。',
+      'ログイン履歴と利用明細を確かめ、2段階認証をオンにします。',
+    ], src: [A.ipa] },
+  { h: '怪しいアプリを入れたかもしれない(Android)',
+    lead: 'ドコモが挙げるサインは、身に覚えのないSMS料金、知らない番号からの着信の増加、SMSが大量に届く、SMSを送れない、勝手にサイレントモードになる、電池の持ちが悪くなる、などです。',
+    ol: [
+      '「不明なアプリのインストール」の許可を外します。',
+      'セキュリティアプリかPlay プロテクトでスキャンし、検出されたアプリを削除します。',
+      'そのアプリに入力した情報があれば、上の手順でパスワードを変えます。',
+      '消せない、判断がつかないときは、携帯会社か下のIPAの窓口に相談します。',
+    ], src: [A.dcmd] },
+  { h: '「ウイルスに感染」と画面に出た', ol: [
+      '慌てずに、ブラウザのタブを閉じます。',
+      '表示された番号に電話しません。サポート料金も払いません。',
+      '案内されるアプリは入れません。',
+      '閉じられないときや不安なときは、信頼できる人か下のIPAの窓口に相談します。',
+    ], tip: 'IPAの案内はパソコンの例が中心です。スマホでも同じ考え方で対応します。', src: [A.ipa, A.scam] },
+  { h: '警察などを名乗る電話がかかってきた',
+    lead: '着信画面に警察署の番号が出ていても、本物とは限りません。実在する警察の番号を偽装して表示させる手口が確認されています。',
+    ol: [
+      '「あなたの口座が犯罪に使われている」「捜査対象になっている」などと言われたら、電話を切ります。警察庁は、警察官が電話で捜査対象だと伝えることはないとしています。',
+      '相手から教えられた番号には折り返しません。不安なときは、警察相談専用電話 #9110 にかけるか、家族に相談します。',
+      '警察官がSNSやビデオ通話で連絡したり、警察手帳や逮捕状の画像を送ったりすることはありません。',
+    ], src: [A.npaspoof, A.kspol] },
+  { h: 'スマホやiPadをなくした、盗まれた', ol: [
+      'iPhone・iPadは、別の端末の「探す」か icloud.com/find から「紛失としてマーク」します。Androidは google.com/android/find か android.com/lock からロックします。',
+      '携帯会社に連絡して回線を止めます。',
+      'カード会社、銀行、スマホ決済の窓口に連絡します。',
+      '警察に届けます。',
+      '戻らないと判断してから遠隔で消去します。Androidは消去すると探せなくなります。',
+    ], src: [A.lost, A.sdp, A.gfind] },
+  { h: '急に圏外になった', ol: [
+      '街中で一時的なら、偽基地局の可能性があります。その間に届いたSMSのリンクは開きません。',
+      '圏外が続き、SIM再発行や番号移転の覚えのない通知が来ていたら、別の電話から携帯会社に連絡して回線を止めます。',
+      'メールのパスワードを変え、銀行や証券の取引履歴を確かめます。',
+    ], src: [A.soumu, A.aeon, A.rkt] },
+  { h: '流出のお知らせが届いた', ol: [
+      'メールのリンクは使わず、公式サイトを自分で開いて本物か確かめます。流出企業を装う偽メールも確認されています。',
+      '案内があればパスワードを変え、同じものを使っている先も変えます。',
+      'カード情報が含まれるなら明細を見て、カード会社に相談します。',
+    ], src: [['piyolog のまとめ', 'https://piyolog.hatenadiary.jp/entry/2026/10/11/004353']] },
+];
+
+const PRI = {
+  a: ['まずここから', '全員におすすめ'],
+  b: ['余裕があれば', '時間のあるときに'],
+  c: ['必要な人だけ', '不便も増えるので、内容を読んでから'],
+  d: ['やって損がない', '不便はほとんど増えません'],
+  e: ['目的があれば', '困っていることがあるときだけ'],
+  f: ['そのまま真似しない', '別の守りが弱くなることがあります'],
+};
+
+const KEY = 'phone-check-v1';
+const NA_LABEL = { false: 'この端末には関係ない', true: '「関係ない」を取り消す' };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+
+function srcHtml(src) {
+  if (!src || !src.length) return '';
+  return '<p class="src">' + src.map(([l, u]) => `<a href="${u.replace(/&/g, '&amp;')}" target="_blank" rel="noopener">${l}</a>`).join('') + '</p>';
+}
+const pathHtml = ({ on, p }) => `<div class="path">${on ? `<span class="on">${on}</span>` : ''}<ol class="crumbs">${p.map((x) => `<li><span>${x}</span></li>`).join('')}</ol></div>`;
+const tableHtml = (t) => `<div class="tbl-wrap"><table><thead><tr>${t.head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+function itemHtml(it) {
+  const body = [
+    `<p class="why">${it.why}</p>`,
+    ...(it.paths || []).map(pathHtml),
+    it.table ? tableHtml(it.table) : '',
+    it.steps ? `<ul class="steps">${it.steps.map((s) => `<li>${s}</li>`).join('')}</ul>` : '',
+    it.tip ? `<p class="tip">${it.tip}</p>` : '',
+    it.note ? `<p class="note">${it.note}</p>` : '',
+    srcHtml(it.src),
+  ].join('');
+  if (it.nocheck) {
+    return `<article class="item nocheck"><h3 class="plain">${it.t}</h3><div class="body">${body}</div></article>`;
+  }
+  const na = state[it.id] === 'na';
+  const cls = state[it.id] === 1 ? ' done' : na ? ' na' : '';
+  return `<article class="item${cls}" data-id="${it.id}">
+    <label class="check"><input type="checkbox" id="chk-${it.id}"${state[it.id] === 1 ? ' checked' : ''}${na ? ' disabled' : ''}><b>${it.t}</b></label>
+    <span class="stamp" aria-hidden="true">${na ? '外' : '済'}</span>
+    <div class="body">${body}<p class="na-row"><button class="na-btn" type="button" data-na="${it.id}" aria-pressed="${na}">${NA_LABEL[na]}</button></p></div>
+  </article>`;
+}
+
+const panels = document.getElementById('panels');
+const tabs = document.getElementById('tabs');
+const ALLTABS = ['quiz', ...TABS.map((t) => t.key), 'help'];
+
+panels.innerHTML = `
+  <section class="panel" id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden><div id="qa"></div></section>` + TABS.map((t) => `
+  <section class="panel" id="panel-${t.key}" role="tabpanel" aria-labelledby="tab-${t.key}" hidden>
+    <p class="intro">${t.intro}</p>
+    ${t.pre || ''}
+    ${t.groups.map((g) => `<div class="group"><h2>${PRI[g.pri][0]}<span>${PRI[g.pri][1]}</span></h2>${g.items.map(itemHtml).join('')}</div>`).join('')}
+    ${t.post || ''}
+  </section>`).join('') + `
+  <section class="panel" id="panel-help" role="tabpanel" aria-labelledby="tab-help" hidden>
+    <p class="intro">被害に気づいたときの順番です。設定の見直しより先に、こちらを進めてください。</p>
+    <div class="group">
+      ${CASES.map((c) => `<article class="case"><h3>${c.h}</h3>${c.lead ? `<p style="margin:0">${c.lead}</p>` : ''}<ol>${c.ol.map((s) => `<li>${s}</li>`).join('')}</ol>${c.tip ? `<p class="tip" style="margin:0">${c.tip}</p>` : ''}${srcHtml(c.src)}</article>`).join('')}
+    </div>
+    <div class="group">
+      <h2>相談先</h2>
+      <div class="case">
+        <div class="tbl-wrap"><table>
+          <thead><tr><th>窓口</th><th>連絡先</th><th>こんなとき</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://www.ipa.go.jp/security/anshin/about.html" target="_blank" rel="noopener">IPA 情報セキュリティ安心相談窓口</a></td><td class="tel">03-5978-7509</td><td>ウイルスや不正アクセスの技術的な相談。10:00〜17:00(土日祝・年末年始を除く)</td></tr>
+            <tr><td><a href="https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/250325/01.html" target="_blank" rel="noopener">警察相談専用電話</a></td><td class="tel">#9110</td><td>警察を名乗る電話など、詐欺かもしれないとき</td></tr>
+            <tr><td><a href="https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/" target="_blank" rel="noopener">消費者ホットライン</a></td><td class="tel">188</td><td>契約や支払いのトラブル</td></tr>
+            <tr><td><a href="https://www.npa.go.jp/bureau/cyber/soudan.html" target="_blank" rel="noopener">都道府県警察のサイバー犯罪相談窓口</a></td><td>リンク先の一覧から</td><td>被害届や捜査の相談</td></tr>
+            <tr><td><a href="https://www.antiphishing.jp/registration.html" target="_blank" rel="noopener">フィッシング対策協議会</a></td><td>Webから</td><td>偽サイトを見つけたときの報告</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>`;
+
+/* 一問一答: 問いは点検項目と1対1。手順は項目の本文をそのまま使い、答えはチェックと同期する */
+const ITEM = {};
+TABS.forEach((t) => t.groups.forEach((g) => g.items.forEach((it) => { ITEM[it.id] = it; })));
+
+const QA = {
+  'c-reuse': { q: '同じパスワードを、いくつものサービスで使い回していますか', ok: '使い回していない', ng: '使い回している' },
+  'c-2fa': { q: 'メールとスマホのアカウントに、パスキーか2段階認証を入れていますか', ok: '入れている', ng: '入れていない' },
+  'c-acct': { q: 'パスワードを、メモアプリなどに書いて保存していますか', ok: '書いていない', ng: '書いている', noidk: 1 },
+  'c-app': { q: 'SNSの広告やメール・SMSのリンクから案内されたアプリを、入れたことがありますか', ok: 'ない', ng: 'ある', noidk: 1 },
+  'c-link': { q: '銀行や通販には、どこからログインしていますか', ok: '公式アプリかブックマークから', ng: '届いたメールやSMSのリンクからのときがある', noidk: 1 },
+  'c-notify': { q: 'カード、銀行、スマホ決済を使ったときに、通知は届きますか', ok: '届く', ng: '届かない' },
+  'c-backup': { q: 'この端末のバックアップは取れていますか', ok: '取れている', ng: '取っていない' },
+  'c-line': { q: 'LINEの「ログイン中の端末」に、知らない端末はありますか', ok: 'ない', ng: 'ある', na: 'LINEを使っていない' },
+  'c-quit': { q: '使っていない通販や会員サイトは、退会してありますか', ok: '整理してある', ng: 'そのまま残っている', noidk: 1 },
+
+  'i-update': { q: 'iOSはその機種の最新で、自動インストールはオンになっていますか', ok: 'なっている', ng: 'なっていない', eol: 'もう更新が来ない古い機種' },
+  'i-sdp': { q: '盗難デバイスの保護はオンですか', ok: 'オン', ng: 'オフ' },
+  'i-pass': { q: 'パスコードは当てにくいものですか', ok: '当てにくいものにしている', ng: '4桁や誕生日など', noidk: 1 },
+  'i-find': { q: '「探す」のスイッチは全部オンですか', ok: '全部オン', ng: 'オフのものがある' },
+  'i-profile': { q: '覚えのない構成プロファイルが入っていますか', ok: '入っていない', ng: '入っている' },
+  'i-account': { q: 'Apple Accountの電話番号、メール、サインイン中の端末を確かめましたか', ok: '確かめた', ng: 'まだ', noidk: 1 },
+  'i-safety': { q: '誰と何を共有しているか、「個人情報安全性チェック」で見ましたか', ok: '見た', ng: 'まだ', noidk: 1 },
+  'i-sms': { q: '知らない相手のSMSを分ける設定はオンですか', ok: 'オン', ng: 'オフ' },
+  'i-wired': { q: '「有線アクセサリ」は「常に許可」になっていますか', ok: 'なっていない', ng: 'なっている', na: '項目がない' },
+  'i-alt': { q: '覚えのないまま、App Store以外からアプリを入れる「許可」を押したことがありますか', ok: 'ない', ng: 'ある', more: ['入れてしまったものは、設定 › アプリ › アプリのインストール から「デベロッパを削除」で外せます。'] },
+  'i-sim': { q: 'SIM PINはかけていますか', ok: 'かけている', ng: 'かけていない' },
+
+  'p-update': { q: 'iPadOSはその機種の最新で、自動インストールはオンになっていますか', ok: 'なっている', ng: 'なっていない', eol: 'もう更新が来ない古い機種' },
+  'p-pass': { q: 'パスコードは当てにくいものですか', ok: '当てにくいものにしている', ng: '4桁や誕生日など', noidk: 1 },
+  'p-find': { q: '「探す」のスイッチは全部オンですか', ok: '全部オン', ng: 'オフのものがある' },
+  'p-profile': { q: '覚えのない構成プロファイルが入っていますか', ok: '入っていない', ng: '入っている' },
+  'p-kids': { q: '子どもが使うiPadで、ダウンロードは承認制になっていますか', ok: 'なっている', ng: 'なっていない', na: '子どもは使わない' },
+  'p-account': { q: 'Apple Accountの電話番号、メール、サインイン中の端末を確かめましたか', ok: '確かめた', ng: 'まだ', noidk: 1 },
+  'p-share': { q: '覚えのないアプリに、位置情報や写真などの権限を渡していますか', ok: '渡していない', ng: '渡している' },
+  'p-wired': { q: '「有線アクセサリ」は「常に許可」になっていますか', ok: 'なっていない', ng: 'なっている', na: '項目がない' },
+  'p-sim': { q: 'SIM PINはかけていますか', ok: 'かけている', ng: 'かけていない', na: 'Wi-Fiモデル' },
+
+  'a-update': { q: 'セキュリティアップデートの日付は、2026年6月以降ですか', ok: '6月以降', ng: 'それより前', eol: 'もう更新が来ない古い機種' },
+  'a-lock': { q: '画面ロックは当てにくいものですか', ok: '当てにくいものにしている', ng: 'ロックなし、または4桁や誕生日など', noidk: 1 },
+  'a-play': { q: 'Play プロテクトのスキャンはオンですか', ok: 'オン', ng: 'オフ' },
+  'a-unknown': { q: '「不明なアプリのインストール」を許可しているアプリはありますか', ok: 'ない', ng: 'ある' },
+  'a-theft': { q: '盗難保護はオンですか', ok: 'オン', ng: 'オフ', na: '項目がない、または押せない' },
+  'a-find': { q: 'Find Hubに自分の端末が出ますか', ok: '出る', ng: '出ない', more: ['出ないときは、電源が入ってネットにつながっている、Googleアカウントにログインしている、Find Hubがオンになっている、Google Play に表示されている、を確かめます。'] },
+  'a-perm': { q: '「ユーザー補助」と「デバイス管理アプリ」に、覚えのないアプリはありますか', ok: 'ない', ng: 'ある' },
+  'a-2g': { q: '「2G を許可」のような項目はオフですか', ok: 'オフ', ng: 'オン', na: '項目がない' },
+  'a-checkup': { q: 'Googleアカウントのセキュリティ診断をしましたか', ok: 'した', ng: 'まだ', noidk: 1 },
+  'a-galaxy': { q: 'Galaxyのオートブロッカーはオンですか', ok: 'オン', ng: 'オフ', na: 'Galaxyではない' },
+
+  'v-loc': { q: '位置情報を「常に」許可しているアプリはありますか', ok: 'ない', ng: 'ある' },
+  'v-perm': { q: '使っていないアプリに、カメラ、マイク、写真、連絡先の権限を渡したままですか', ok: '渡していない', ng: '渡したまま' },
+  'v-track': { q: 'アプリをまたいだ追跡は止めていますか', ok: '止めている', ng: '止めていない' },
+  'v-lock': { q: 'ロック中の画面に、通知の中身が出ますか', ok: '出ない', ng: '出る' },
+  'v-name': { q: '端末の名前に本名が入っていますか', ok: '入っていない', ng: '入っている' },
+  'v-air': { q: 'AirDropは「すべての人」になっていますか', ok: 'なっていない', ng: 'なっている' },
+  'v-wifi': { q: '公共のWi-Fiに自動でつながる設定になっていますか', ok: 'なっていない', ng: 'なっている' },
+  'v-hot': { q: 'インターネット共有を、使わないときも開けたままにしていますか', ok: '使うときだけ', ng: '開けたまま' },
+  'v-bss': { q: '「バックグラウンドセキュリティ改善」の自動インストールはオンですか', ok: 'オン', ng: 'オフ' },
+  'v-line': { q: 'LINEの「友だち自動追加」と「友だちへの追加を許可」はオフですか', ok: 'オフ(または使うのでオン)', ng: 'よく分からないままオン', na: 'LINEを使っていない' },
+
+  'x-sig': { q: '動画などを見て「利用頻度の高い場所」をオフにしましたか', ok: 'オンのまま', ng: 'オフにした',
+    fix: { t: '「利用頻度の高い場所と経路」をオンに戻す',
+      paths: [{ p: ['設定', 'プライバシーとセキュリティ', '位置情報サービス', 'システムサービス', '利用頻度の高い場所と経路'] }],
+      steps: ['「システムサービス」は、「位置情報サービス」の画面を下まで送ると出てきます。'] } },
+  'x-all': { q: '位置情報サービスを丸ごとオフにしましたか', ok: 'オンのまま', ng: 'オフにした',
+    fix: { t: '位置情報サービスをオンに戻す',
+      why: 'すべてのアプリで位置情報が使えなくなります。全体は切らず、アプリごとに絞ります。',
+      paths: [
+        { on: 'iPhone・iPad', p: ['設定', 'プライバシーとセキュリティ', '位置情報サービス'] },
+        { on: 'Android', p: ['設定', '位置情報', '位置情報を使用'] },
+      ],
+      steps: ['戻したら、「動画でよく聞く設定」の組にある最初の問いで、アプリごとに絞ります。'],
+      src: [A.aloc2, A.gloc2] } },
+  'x-upd': { q: 'アプリの自動更新を止めましたか', ok: '止めていない', ng: '止めた',
+    fix: { t: 'アプリの自動更新をオンに戻す',
+      why: 'IPAは更新を基本対策に挙げています。',
+      paths: [
+        { on: 'iPhone・iPad', p: ['設定', 'アプリ', 'App Store', 'アプリのアップデート'] },
+        { on: 'Android', p: ['Play ストア', 'プロフィール写真', '設定', 'ネットワーク設定', 'アプリの自動更新'] },
+      ],
+      steps: ['Androidは、通信量が気になるなら「Wi-Fi 接続時にのみ更新」を選びます。'],
+      src: [A.ipa, A.aapp, A.gupd] } },
+  'x-bk': { q: 'iCloudバックアップを止めましたか', ok: '止めていない', ng: '止めた', na: 'パソコンに取っている',
+    fix: { t: 'iCloudバックアップをオンに戻す',
+      paths: [{ on: 'iPhone・iPad', p: ['設定', '自分の名前', 'iCloud', 'iCloudバックアップ'] }],
+      steps: ['「このiPhoneをバックアップ」(iPadは「このiPadをバックアップ」)をオンにします。', '通信量の節約なら「モバイル通信経由でバックアップ」だけを切ります。'],
+      src: [A.abk2, A.ipa] } },
+  'x-pw': { q: 'パスワードの保存や同期をやめましたか', ok: 'やめていない', ng: 'やめた', noidk: 1,
+    fix: { t: 'パスワードの保存を元に戻す',
+      paths: [
+        { on: 'iPhone・iPad 自動入力', p: ['設定', '一般', '自動入力とパスワード', 'パスワードとパスキーを自動入力'] },
+        { on: 'iPhone・iPad 同期', p: ['設定', '自分の名前', 'iCloud', 'パスワード'] },
+        { on: 'Android', p: ['Chrome', '設定', '自動入力とパスワード', 'Google パスワード マネージャー', '設定', 'パスワードを保存できるようにする'] },
+      ],
+      steps: ['同期は「この[機種名]を同期」をオンにします。', '別のパスワード管理アプリを使っているなら、そのままで構いません。'],
+      src: [A.ipa, A.apk, A.aaf, A.akc, A.gpm] } },
+  'x-clean': { q: 'スマホを掃除するクリーナーアプリを入れましたか', ok: '入れていない', ng: '入れた', noidk: 1,
+    fix: { t: 'クリーナーアプリを消す',
+      paths: [{ on: 'iPhone・iPad 有料の解約', p: ['設定', '自分の名前', 'サブスクリプション'] }],
+      steps: [
+        'ホーム画面でアプリを長押しして削除します。',
+        '有料で契約していたら、解約も忘れずに済ませます。',
+        'Androidは、アプリをアンインストールしても定期購入は解約されません。Google Play の定期購入を開いて解約します。',
+      ],
+      src: [A.ipa, A.asub, A.gsub] } },
+};
+
+const DEVS = ['iphone', 'ipad', 'android'];
+const DEV_NAME = { iphone: 'iPhone', ipad: 'iPad', android: 'Android' };
+const C1 = ['c-reuse', 'c-2fa', 'c-acct', 'c-link', 'c-notify'];
+const C2 = ['c-backup', 'c-line', 'c-quit', 'c-app'];
+const SETS = [
+  { name: 'まずここから', sub: '全員におすすめ', lead: '効きやすいものから順に聞きます。この組だけでも構いません。',
+    by: {
+      iphone: [...C1, 'i-update', 'i-sdp', 'i-pass', 'i-find', 'i-profile'],
+      ipad: [...C1, 'p-update', 'p-pass', 'p-find', 'p-profile'],
+      android: [...C1, 'a-update', 'a-lock', 'a-play', 'a-unknown', 'a-theft', 'a-find'],
+    } },
+  { name: '余裕があれば', sub: '時間のあるときに', lead: 'バックアップと、アカウントの連絡先、細かい入口を見ます。',
+    by: {
+      iphone: [...C2, 'i-account', 'i-safety', 'i-sms', 'i-wired', 'i-alt', 'i-sim'],
+      ipad: [...C2, 'p-kids', 'p-account', 'p-share', 'p-wired', 'p-sim'],
+      android: [...C2, 'a-perm', 'a-2g', 'a-checkup', 'a-galaxy'],
+    } },
+  { name: '動画でよく聞く設定', sub: '不便はほとんど増えません', lead: '動画でよく勧められる設定のうち、やって損がないものです。',
+    by: {
+      iphone: ['v-loc', 'v-perm', 'v-track', 'v-lock', 'v-name', 'v-air', 'v-wifi', 'v-hot', 'v-bss', 'v-line'],
+      ipad: ['v-loc', 'v-perm', 'v-track', 'v-lock', 'v-name', 'v-air', 'v-wifi', 'v-hot', 'v-bss', 'v-line'],
+      android: ['v-loc', 'v-perm', 'v-track', 'v-lock', 'v-name', 'v-wifi', 'v-line'],
+    } },
+  { name: '動画を見て変えた設定', sub: '戻した方がいいもの', lead: '動画を見て変えた設定が、別の守りを弱くしていないか確かめます。変えていなければ、そのまま答えるだけです。',
+    by: {
+      iphone: ['x-sig', 'x-all', 'x-upd', 'x-bk', 'x-pw', 'x-clean'],
+      ipad: ['x-all', 'x-upd', 'x-bk', 'x-pw', 'x-clean'],
+      android: ['x-all', 'x-upd', 'x-pw', 'x-clean'],
+    } },
+];
+const MARK = { ok: ['良', '大丈夫'], fixed: ['直', '直した'], later: ['後', 'あとで'], idk: ['？', '未確認'], na: ['外', '該当なし'], eol: ['終', '更新終了'] };
+const FLASH = {
+  ok: '前の問いは大丈夫です。',
+  na: '前の問いは該当なしにしました。',
+  fixed: '前の問いに「直した」の印を付けました。',
+  later: '前の問いは「あとでやる」に入れました。',
+  eol: '前の問いは「更新終了」として、気をつけることに入れました。',
+};
+/* 「もう更新が来ない」と答えたときに出す項目と、一覧に残し続ける答え */
+const EOL = { iphone: 'i-eol', ipad: 'p-eol', android: 'a-eol' };
+const TODO = ['later', 'idk', 'eol'];
+
+const QKEY = KEY + '-qa';
+const freshAns = (dev) => ({ dev: dev || '', shared: {}, iphone: {}, ipad: {}, android: {} });
+let ans = freshAns();
+try { ans = Object.assign(freshAns(), JSON.parse(localStorage.getItem(QKEY) || '{}')); } catch (e) { ans = freshAns(); }
+const saveQa = () => { try { localStorage.setItem(QKEY, JSON.stringify(ans)); } catch (e) {} };
+
+/* 使い回しや2段階認証は端末によらないので、別の端末で答えていれば聞き直さない */
+const isShared = (id) => id === 'v-line' || (id.startsWith('c-') && id !== 'c-backup');
+const bucketOf = (id, dev) => (isShared(id) ? 'shared' : dev);
+const codeOf = (id, dev) => ans[bucketOf(id, dev)][id];
+const listOf = (s, dev) => SETS[s].by[dev];
+const allOf = (dev) => SETS.flatMap((s) => s.by[dev]);
+const bucketsFor = (id) => (isShared(id) ? ['shared'] : DEVS.filter((d) => allOf(d).includes(id)));
+
+/* 項目の状態: 1 = 済、'na' = この端末には関係ない、なし = 未 */
+function setItem(id, v) {
+  if (v) state[id] = v; else delete state[id];
+  const item = panels.querySelector(`.item[data-id="${id}"]`);
+  if (!item) return;
+  item.classList.toggle('done', v === 1);
+  item.classList.toggle('na', v === 'na');
+  const box = item.querySelector('input[type=checkbox]');
+  if (box) { box.checked = v === 1; box.disabled = v === 'na'; }
+  const st = item.querySelector('.stamp');
+  if (st) st.textContent = v === 'na' ? '外' : '済';
+  const nb = item.querySelector('.na-btn');
+  if (nb) { nb.setAttribute('aria-pressed', String(v === 'na')); nb.textContent = NA_LABEL[v === 'na']; }
+}
+const setDone = (id, on) => setItem(id, on ? 1 : undefined);
+/* 「よく聞く」のチェックは端末で分かれないので、答えた端末がすべて良いときだけ済にする */
+function syncDone(id) {
+  if (!ITEM[id] || ITEM[id].nocheck) return;
+  const codes = bucketsFor(id).map((b) => ans[b][id]).filter(Boolean);
+  if (codes.length && codes.every((c) => c === 'na')) { setItem(id, 'na'); return; }
+  if (!codes.length && state[id] === 'na') return;
+  setDone(id, codes.some((c) => c === 'ok' || c === 'fixed') && !codes.some((c) => TODO.includes(c)));
+}
+function applyTick(id, on) {
+  if (!QA[id]) return;
+  bucketsFor(id).forEach((b) => {
+    const c = ans[b][id];
+    if (on) { if (c !== 'ok' && c !== 'na') ans[b][id] = 'fixed'; }
+    else if (c === 'ok' || c === 'fixed') delete ans[b][id];
+  });
+}
+/* タブで「関係ない」にしたら、一問一答の答えの無い所も「該当なし」にする */
+function applyNa(id, on) {
+  if (!QA[id]) return;
+  bucketsFor(id).forEach((b) => {
+    const c = ans[b][id];
+    if (on) { if (!c || c === 'later' || c === 'idk') ans[b][id] = 'na'; }
+    else if (c === 'na') delete ans[b][id];
+  });
+}
+Object.keys(state).forEach((id) => {
+  if (state[id] === 1 && QA[id] && !bucketsFor(id).some((b) => ans[b][id])) applyTick(id, true);
+});
+
+const onDev = (on, dev) => {
+  if (!on) return true;
+  if (/^Android/.test(on)) return dev === 'android';
+  if (/^iPhone・iPad/.test(on)) return dev !== 'android';
+  if (/^iPhone/.test(on)) return dev === 'iphone';
+  return true;
+};
+const textDev = (s, dev) => !((/^Android/.test(s) && dev !== 'android') || (/^iPhone/.test(s) && dev === 'android'));
+const pathsOf = (id, dev) => ((QA[id].fix && QA[id].fix.paths) || ITEM[id].paths || []).filter((p) => onDev(p.on, dev));
+
+const qa = document.getElementById('qa');
+let view = { s: 'home' };
+
+function topHtml(s, i, dev) {
+  const list = listOf(s, dev);
+  const done = list.filter((id) => codeOf(id, dev)).length;
+  return `<div class="qa-top"><span>${SETS[s].name}</span><span class="qa-no">問${i + 1}<small>/${list.length}</small></span></div>
+    <div class="bar" role="progressbar" aria-label="答えた問の数" aria-valuemin="0" aria-valuemax="${list.length}" aria-valuenow="${done}"><i style="width:${Math.round((done / list.length) * 100)}%"></i></div>`;
+}
+function rowHtml(id, s, dev) {
+  const c = codeOf(id, dev);
+  const m = MARK[c];
+  return `<li><button class="row" type="button" data-act="open" data-q="${id}" data-set="${s}"><span class="mk ${c ? 'mk-' + c : 'mk-none'}" aria-hidden="true">${m ? m[0] : ''}</span><span class="rq">${QA[id].q}</span><span class="rw">${m ? m[1] : '未回答'}</span></button></li>`;
+}
+function homeHtml() {
+  const dev = ans.dev;
+  const intro = `<p class="intro">1問ずつ答えると、直すところの手順だけが出ます。4つの組に分けてあるので、途中でやめても構いません。いま被害に遭っていそうなら、先に<button class="linkish" type="button" data-act="goto" data-v="help">「困ったら」</button>を開いてください。</p>`;
+  const out = [];
+  if (view.done !== undefined) {
+    const later = listOf(view.done, dev).filter((id) => TODO.includes(codeOf(id, dev))).length;
+    const nextSet = view.done + 1 < SETS.length ? view.done + 1 : -1;
+    out.push(`<div class="flash" role="status"><p>「${SETS[view.done].name}」が終わりました。${later ? `あとでやること・気をつけることが${later}件あります。` : '直すところは残っていません。'}</p>${nextSet >= 0 ? `<button class="go" type="button" data-act="start" data-set="${nextSet}">次の組へ: ${SETS[nextSet].name}(${listOf(nextSet, dev).length}問)</button>` : ''}</div>`);
+  } else if (view.flash) {
+    out.push(`<p class="flash" role="status">${view.flash}</p>`);
+  }
+  out.push(intro);
+  out.push(`<div class="group"><h2>${dev ? '点検する端末' : 'どの端末を点検しますか'}<span>答えは端末ごとに残ります</span></h2><div class="qa-block"><div class="seg">${DEVS.map((d) => `<button type="button" data-act="dev" data-v="${d}" aria-pressed="${d === dev}">${DEV_NAME[d]}</button>`).join('')}</div>${dev ? '' : '<p>パスワードなど端末によらない問いは、別の端末で答えていれば飛ばします。</p>'}</div></div>`);
+  if (!dev) return out.join('');
+
+  const all = allOf(dev);
+  const n = (c) => all.filter((id) => codeOf(id, dev) === c).length;
+  const blank = all.filter((id) => !codeOf(id, dev)).length;
+  if (blank < all.length) {
+    const cells = [['大丈夫', n('ok')], ['直した', n('fixed')], ['あとで', n('later')], ['未確認', n('idk')], ...(n('eol') ? [['更新終了', n('eol')]] : []), ['未回答', blank]];
+    out.push(`<dl class="tally">${cells.map(([l, v]) => `<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl>`);
+  }
+  const todo = [];
+  SETS.forEach((set, s) => set.by[dev].forEach((id) => { if (TODO.includes(codeOf(id, dev))) todo.push(rowHtml(id, s, dev)); }));
+  if (todo.length) out.push(`<div class="group"><h2>あとでやる・気をつけること<span>${todo.length}件。押すと手順が出ます</span></h2><div class="qa-block"><ul class="rows">${todo.join('')}</ul></div></div>`);
+
+  SETS.forEach((set, s) => {
+    const list = set.by[dev];
+    const answered = list.filter((id) => codeOf(id, dev)).length;
+    const left = list.length - answered;
+    const label = !answered ? `始める(${list.length}問)` : left ? `続きから(あと${left}問)` : '最初から見直す';
+    out.push(`<div class="group"><h2>${set.name}<span>${set.sub}・${answered}/${list.length}問</span></h2><div class="qa-block"><p>${set.lead}</p><button class="go${left ? '' : ' soft'}" type="button" data-act="start" data-set="${s}">${label}</button><details class="qa-list"${answered ? ' open' : ''}><summary>問の一覧と判定</summary><ul class="rows">${list.map((id) => rowHtml(id, s, dev)).join('')}</ul></details></div></div>`);
+  });
+  return out.join('');
+}
+function qHtml() {
+  const dev = ans.dev;
+  const { set: s, i } = view;
+  const id = listOf(s, dev)[i];
+  const q = QA[id];
+  const sel = { ok: 'ok', fixed: 'ng', later: 'ng', idk: 'idk', na: 'na', eol: 'eol' }[codeOf(id, dev)];
+  const opts = [['ok', q.ok], ['ng', q.ng], ...(q.eol ? [['eol', q.eol]] : []), ...(q.na ? [['na', q.na]] : []), ...(q.noidk ? [] : [['idk', 'わからない']])];
+  const paths = pathsOf(id, dev);
+  return `<div class="qa-card">
+    ${topHtml(s, i, dev)}
+    ${view.flash ? `<p class="flash" role="status">${view.flash}</p>` : ''}
+    <h2 class="qa-q" tabindex="-1">${q.q}</h2>
+    ${paths.length ? `<div class="qa-look"><p class="qa-label">見る場所</p>${paths.map(pathHtml).join('')}</div>` : ''}
+    <div class="opts">${opts.map(([c, l]) => `<button class="opt${c === 'idk' ? ' soft' : ''}" type="button" data-act="ans" data-c="${c}" aria-pressed="${c === sel}">${l}</button>`).join('')}</div>
+    <div class="qa-nav">${i > 0 ? '<button class="linkish" type="button" data-act="prev">前の問いへ</button>' : '<span></span>'}<button class="linkish" type="button" data-act="home">一覧に戻る</button></div>
+  </div>`;
+}
+function aHtml() {
+  const dev = ans.dev;
+  const { set: s, i, kind } = view;
+  const id = listOf(s, dev)[i];
+  const q = QA[id];
+  const eol = kind === 'eol';
+  const it = eol ? ITEM[EOL[dev]] : ITEM[id];
+  const f = eol ? {} : q.fix || {};
+  const paths = eol ? (it.paths || []).filter((p) => onDev(p.on, dev)) : pathsOf(id, dev);
+  const steps = [...(f.steps || it.steps || []), ...(eol ? [] : q.more || [])].filter((x) => textDev(x, dev));
+  const tip = it.tip && textDev(it.tip, dev) ? it.tip : '';
+  const res = eol
+    ? [['fixed', '確かめたら更新できた', ''], ['eol', view.ret ? '一覧に戻る' : '次の問いへ', ' soft']]
+    : kind === 'idk'
+      ? [['ok', '確かめたら大丈夫だった', ''], ['fixed', '直した', ''], ['later', 'あとでやる', ' soft']]
+      : [['fixed', '直した', ''], ['later', 'あとでやる', ' soft']];
+  const echo = kind === 'idk' ? 'わからない' : eol ? q.eol : q.ng;
+  const tag = kind === 'idk' ? '確かめ方' : '答え';
+  return `<div class="qa-card">
+    ${topHtml(s, i, dev)}
+    <p class="qa-echo">${q.q}<br><b>${echo}</b></p>
+    <h2 class="qa-q" tabindex="-1"><span class="ans-tag">${tag}</span>${f.t || it.t}</h2>
+    <div class="qa-body">
+      <p class="why">${f.why || it.why}</p>
+      ${paths.map(pathHtml).join('')}
+      ${it.table ? tableHtml(it.table) : ''}
+      ${steps.length ? `<ul class="steps">${steps.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}
+      ${tip ? `<p class="tip">${tip}</p>` : ''}
+      ${it.note ? `<p class="note">${it.note}</p>` : ''}
+      ${srcHtml(f.src || it.src)}
+    </div>
+    <div class="opts">${res.map(([c, l, k]) => `<button class="opt${k}" type="button" data-act="res" data-c="${c}">${l}</button>`).join('')}</div>
+    <div class="qa-nav"><button class="linkish" type="button" data-act="prev">問いに戻る</button><button class="linkish" type="button" data-act="home">一覧に戻る</button></div>
+  </div>`;
+}
+function renderQa(move) {
+  qa.innerHTML = !ans.dev || view.s === 'home' ? homeHtml() : view.s === 'q' ? qHtml() : aHtml();
+  delete view.flash; delete view.done;
+  if (!move) return;
+  const y = qa.getBoundingClientRect().top + window.scrollY - tabs.offsetHeight - 10;
+  window.scrollTo(0, Math.max(0, y));
+  const h = qa.querySelector('.qa-q');
+  if (h) h.focus({ preventScroll: true });
+}
+function setCode(id, dev, c) {
+  ans[bucketOf(id, dev)][id] = c;
+  syncDone(id);
+  saveQa(); save(); drawTabs();
+}
+function moveOn(c) {
+  const dev = ans.dev;
+  const { set: s, i, ret } = view;
+  const list = listOf(s, dev);
+  if (ret) { view = { s: 'home', flash: FLASH[c] }; renderQa(true); return; }
+  const order = [...list.keys()].slice(i + 1).concat([...list.keys()].slice(0, i + 1));
+  const j = order.find((k) => !codeOf(list[k], dev));
+  view = j === undefined ? { s: 'home', done: s } : { s: 'q', set: s, i: j, flash: FLASH[c] };
+  renderQa(true);
+}
+qa.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-act]');
+  if (!b) return;
+  const d = b.dataset;
+  const dev = ans.dev;
+  const s = Number(d.set);
+  if (d.act === 'dev') { ans.dev = d.v; saveQa(); view = { s: 'home' }; renderQa(false); drawTabs(); }
+  else if (d.act === 'goto') { show(d.v, true); }
+  else if (d.act === 'home') { view = { s: 'home' }; renderQa(true); }
+  else if (d.act === 'start') {
+    const i = listOf(s, dev).findIndex((id) => !codeOf(id, dev));
+    view = { s: 'q', set: s, i: Math.max(i, 0) };
+    renderQa(true);
+  } else if (d.act === 'open') {
+    const i = listOf(s, dev).indexOf(d.q);
+    const c = codeOf(d.q, dev);
+    view = TODO.includes(c)
+      ? { s: 'a', set: s, i, kind: c === 'later' ? 'ng' : c, ret: true }
+      : { s: 'q', set: s, i, ret: true };
+    renderQa(true);
+  } else if (d.act === 'prev') {
+    if (view.s === 'a') view = { s: 'q', set: view.set, i: view.i, ret: view.ret };
+    else view = { s: 'q', set: view.set, i: view.i - 1 };
+    renderQa(true);
+  } else if (d.act === 'ans') {
+    const id = listOf(view.set, dev)[view.i];
+    if (d.c === 'ok' || d.c === 'na') { setCode(id, dev, d.c); moveOn(d.c); return; }
+    setCode(id, dev, d.c === 'ng' ? 'later' : d.c);
+    view = { s: 'a', set: view.set, i: view.i, kind: d.c, ret: view.ret };
+    renderQa(true);
+  } else if (d.act === 'res') {
+    setCode(listOf(view.set, dev)[view.i], dev, d.c);
+    moveOn(d.c);
+  }
+});
+
+function counts(key) {
+  const panel = document.getElementById('panel-' + key);
+  const items = [...panel.querySelectorAll('.item[data-id]')].filter((i) => !i.classList.contains('na'));
+  return [items.filter((i) => i.classList.contains('done')).length, items.length];
+}
+function drawTabs() {
+  const current = tabs.dataset.current;
+  tabs.innerHTML = [['quiz', '一問一答'], ...TABS.map((t) => [t.key, t.label]), ['help', '困ったら']].map(([k, l]) => {
+    let sub = '';
+    if (k === 'help') sub = '被害時';
+    else if (k === 'quiz') {
+      if (ans.dev) { const all = allOf(ans.dev); sub = `${all.filter((id) => codeOf(id, ans.dev)).length}/${all.length}問`; }
+      else sub = '1問ずつ';
+    }
+    else { const [d, n] = counts(k); sub = `${d}/${n}済`; }
+    return `<button class="tab" role="tab" type="button" id="tab-${k}" aria-controls="panel-${k}" aria-selected="${k === current}" data-k="${k}">${l}<small>${sub}</small></button>`;
+  }).join('');
+}
+function show(key, push) {
+  if (!ALLTABS.includes(key)) key = 'quiz';
+  const changed = tabs.dataset.current !== key;
+  tabs.dataset.current = key;
+  ALLTABS.forEach((k) => { document.getElementById('panel-' + k).hidden = k !== key; });
+  if (key === 'quiz' && changed) renderQa(false);
+  drawTabs();
+  if (push && location.hash !== '#' + key) { try { location.hash = key; } catch (e) {} }
+  try { localStorage.setItem(KEY + '-tab', key); } catch (e) {}
+}
+tabs.addEventListener('click', (e) => {
+  const b = e.target.closest('.tab');
+  if (b) show(b.dataset.k, true);
+});
+panels.addEventListener('click', (e) => {
+  const b = e.target.closest('.na-btn');
+  if (!b) return;
+  const id = b.dataset.na;
+  const on = state[id] !== 'na';
+  setItem(id, on ? 'na' : undefined);
+  applyNa(id, on);
+  save(); saveQa(); drawTabs();
+});
+panels.addEventListener('change', (e) => {
+  if (e.target.type !== 'checkbox') return;
+  const item = e.target.closest('.item');
+  const id = item.dataset.id;
+  if (e.target.checked) state[id] = 1; else delete state[id];
+  item.classList.toggle('done', e.target.checked);
+  applyTick(id, e.target.checked);
+  save(); saveQa(); drawTabs();
+});
+const resetBtn = document.getElementById('reset');
+let armed = false;
+resetBtn.addEventListener('click', () => {
+  if (!armed) { armed = true; resetBtn.textContent = 'もう一度押すと消えます'; return; }
+  armed = false; resetBtn.textContent = 'チェックと答えをすべて消す';
+  state = {}; save();
+  ans = freshAns(ans.dev); saveQa();
+  view = { s: 'home' };
+  panels.querySelectorAll('.item[data-id]').forEach((i) => setItem(i.dataset.id, undefined));
+  renderQa(false);
+  drawTabs();
+});
+document.getElementById('jump').addEventListener('click', () => {
+  show('quiz', true);
+  window.scrollTo(0, Math.max(0, tabs.getBoundingClientRect().top + window.scrollY - 4));
+});
+window.addEventListener('hashchange', () => show(location.hash.slice(1), false));
+let start = location.hash.slice(1);
+if (!start) { try { start = localStorage.getItem(KEY + '-tab') || ''; } catch (e) { start = ''; } }
+show(start || 'quiz', false);
+</script>
+</body>
+</html>
